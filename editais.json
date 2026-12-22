@@ -1,5 +1,5 @@
 {
- "versaoDados": 3,
+ "versaoDados": 4,
  "atualizadoEm": "22/12/2026",
  "concursos": [
   {
@@ -373,15 +373,15 @@
          "explicacao": "Deferir é conceder; indeferir é negar o pedido."
         },
         {
-         "pergunta": "A palavra polissêmica é:",
+         "pergunta": "A palavra polissêmica, entre as opções, é:",
          "alternativas": [
-          "mesa",
+          "três",
           "banco",
           "caderno",
-          "janela"
+          "amanhã"
          ],
          "correta": 1,
-         "explicacao": "'Banco' pode ser instituição financeira, assento ou conjunto de dados."
+         "explicacao": "'Banco' pode ser instituição financeira, assento ou conjunto de dados; as demais não apresentam essa multiplicidade de sentidos."
         },
         {
          "pergunta": "Em 'Ele assumiu o cargo ontem', sinônimo adequado de 'assumiu' é:",
@@ -695,7 +695,7 @@
          "pergunta": "A frase correta é:",
          "alternativas": [
           "Havia muitos candidatos na sala.",
-          "Haviam de existir candidatos.",
+          "Existia muitos candidatos na sala.",
           "Fazem dois anos que ele chegou.",
           "Haviam muitos candidatos na sala."
          ],
@@ -1123,10 +1123,10 @@
           "A medida reduz custos e aumenta a eficiência.",
           "O relatório é claro, objetivo e completo.",
           "Ele não só estudou, mas também revisou.",
-          "Ela comprou livros, cadernos e canetas e saiu correndo da loja ontem à noite."
+          "Ela gosta de ler, de escrever e jogos de tabuleiro."
          ],
          "correta": 3,
-         "explicacao": "Enumeração de substantivos mistura-se com oração verbal sem simetria."
+         "explicacao": "Quebra real: 'de ler' e 'de escrever' (preposição + infinitivo) são coordenados a 'jogos de tabuleiro' (substantivo), sem simetria formal."
         },
         {
          "pergunta": "A correlação paralelística correta é:",
@@ -1260,8 +1260,8 @@
           "Ele foi aonde eu moro, sem movimento.",
           "Aonde você está agora?"
          ],
-         "correta": 1,
-         "explicacao": "'Onde' indica lugar fixo; 'aonde', movimento/destino."
+         "correta": 0,
+         "explicacao": "'Chegar' rege a preposição 'a' (chegar a algum lugar); por isso, na norma-padrão, 'Ele chegou aonde eu estava'. 'Onde' indica lugar fixo e 'aonde', destino/movimento."
         }
        ]
       }
@@ -1641,7 +1641,7 @@
          "explicacao": "Negar ∀ gera ∃ com predicado negado."
         },
         {
-         "pergunta": "No domínio dos números naturais, '∀x, x ≥ 1' é:",
+         "pergunta": "No domínio dos números naturais não nulos (ℕ* = {1, 2, 3, ...}), '∀x, x ≥ 1' é:",
          "alternativas": [
           "verdadeira",
           "indefinida",
@@ -1649,7 +1649,7 @@
           "falsa"
          ],
          "correta": 0,
-         "explicacao": "Todo natural (a partir de 1) é maior ou igual a 1."
+         "explicacao": "Declarado o domínio ℕ* (naturais não nulos), todo elemento é maior ou igual a 1. Se 0 fosse incluído, a afirmação seria falsa."
         }
        ]
       },
@@ -2752,12 +2752,12 @@
          "pergunta": "Em um grupo, quem mente sempre mente e quem diz a verdade sempre a diz. João diz: 'Eu sempre minto.' Essa afirmação é:",
          "alternativas": [
           "verdadeira",
-          "falsa, pois se fosse verdadeira ele diria a verdade, contradição",
+          "paradoxal: se for verdadeira, ele mente; se for falsa, ele disse a verdade — não há valor consistente",
           "indiferente",
           "uma pergunta"
          ],
          "correta": 1,
-         "explicacao": "Paradoxo do mentiroso: a afirmação não pode ser verdadeira."
+         "explicacao": "É o paradoxo do mentiroso: a afirmação não pode receber valor verdadeiro nem falso de forma consistente no sistema clássico."
         }
        ]
       },
@@ -3891,11 +3891,11 @@
          "alternativas": [
           "o conjunto dos fatores reais de poder de uma sociedade",
           "a decisão política fundamental sobre a forma de existência do Estado",
-          "a norma fundamental posta que fundamenta a validade das demais normas do ordenamento",
+          "a Constituição positiva suprema, posta pelo poder constituinte, que fundamenta a validade das demais normas do ordenamento",
           "um documento meramente político, sem força normativa"
          ],
          "correta": 2,
-         "explicacao": "É a concepção jurídica de Kelsen; Lassalle é sociológica e Schmitt, política."
+         "explicacao": "Constituição jurídico-positiva é norma posta pelo poder constituinte. Não confundir com a Grundnorm (norma fundamental pressuposta, em sentido lógico-jurídico), que não é posta. Lassalle é sociológico e Schmitt, político."
         },
         {
          "pergunta": "A função limitativa da Constituição consiste em:",
@@ -5613,18 +5613,18 @@
        "id": "rfb-constitucional-20",
        "nome": "20. Das disposições constitucionais gerais e do Ato das Disposições Constitucionais Transitórias (ADCT)",
        "incidencia": "media",
-       "resumo": "As disposições gerais (arts. 233 a 250) tratam de temas variados, como expropriação de terras com cultivo ilegal de plantas psicotrópicas (art. 243), Colégio Pedro II na órbita federal (art. 242, § 2º) e fundos de combate à pobreza. O ADCT regula a transição para a nova ordem, com normas de eficácia exaurida ou ainda vigentes (p.ex., regras de precatórios e de fundos constitucionais), possuindo natureza constitucional e podendo ser emendado observados os limites do art. 60.",
+       "resumo": "As disposições gerais (arts. 233 a 250) tratam de temas variados, como expropriação, sem indenização, de propriedades com cultivo ilegal de plantas psicotrópicas ou exploração de trabalho escravo, destinadas à reforma agrária e a programas de habitação popular (art. 243, redação da EC 81/2014), Colégio Pedro II na órbita federal (art. 242, § 2º) e fundos de combate à pobreza. O ADCT regula a transição para a nova ordem, com normas de eficácia exaurida ou ainda vigentes (p.ex., regras de precatórios e de fundos constitucionais), possuindo natureza constitucional e podendo ser emendado observados os limites do art. 60.",
        "questoes": [
         {
-         "pergunta": "As terras onde forem localizadas culturas ilegais de plantas psicotrópicas:",
+         "pergunta": "Propriedades onde forem localizadas culturas ilegais de plantas psicotrópicas ou exploração de trabalho escravo (art. 243, EC 81/2014):",
          "alternativas": [
-          "serão expropriadas e destinadas ao assentamento de colonos, sem indenização ao proprietário",
+          "serão expropriadas sem indenização ao proprietário e destinadas à reforma agrária e a programas de habitação popular",
           "serão desapropriadas mediante prévia e justa indenização em dinheiro",
           "não podem sofrer qualquer intervenção estatal",
           "serão devolvidas ao proprietário após multa"
          ],
          "correta": 0,
-         "explicacao": "Art. 243 da CF: expropriação sem indenização."
+         "explicacao": "Art. 243 da CF, com redação da EC 81/2014: expropriação sem indenização, com destinação à reforma agrária e à habitação popular, abrangendo também a exploração de trabalho escravo."
         },
         {
          "pergunta": "Sobre o ADCT, é correto afirmar que:",
@@ -8046,18 +8046,18 @@
        "id": "rfb-administrativo-15-1-5",
        "nome": "15.1.5. Alienação — Bens públicos: disposições preliminares",
        "incidencia": "media",
-       "resumo": "A alienação de bens públicos exige, em regra, interesse público devidamente justificado, avaliação prévia e licitação, tratando-se de bem imóvel dominical; para bens móveis, leilão. A Lei 14.133/2021 prevê hipóteses de dispensa, como doação com encargo, permuta, investidura e venda a outro ente público. Doação de imóvel deve prever encargo e cláusula de reversão em caso de descumprimento, sob pena de nulidade.",
+       "resumo": "A alienação de bens públicos exige, em regra, interesse público devidamente justificado, avaliação prévia e licitação; tratando-se de bem imóvel, também autorização legislativa, e a modalidade é o leilão (art. 76 da Lei 14.133/2021); para bens móveis, leilão. A lei prevê hipóteses de dispensa, como doação com encargo, permuta, investidura e venda a outro ente público. Doação de imóvel deve prever encargo e cláusula de reversão em caso de descumprimento, sob pena de nulidade.",
        "questoes": [
         {
          "pergunta": "A alienação de bem imóvel público dominical exige, em regra:",
          "alternativas": [
           "apenas decreto do chefe do Executivo",
           "autorização do Tribunal de Contas e dispensa de avaliação",
-          "interesse público justificado, avaliação prévia e licitação",
+          "interesse público justificado, autorização legislativa, avaliação prévia e licitação na modalidade leilão",
           "venda direta ao primeiro interessado"
          ],
          "correta": 2,
-         "explicacao": "Art. 76 da Lei 14.133/2021."
+         "explicacao": "Art. 76 da Lei 14.133/2021: imóvel público exige autorização legislativa, avaliação prévia e licitação (leilão); bem móvel, leilão."
         },
         {
          "pergunta": "A doação de bem imóvel público deve conter:",
@@ -8580,7 +8580,7 @@
        "id": "rfb-administrativo-18",
        "nome": "18. Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
        "incidencia": "alta",
-       "resumo": "A LGPD disciplina o tratamento de dados pessoais, inclusive pelo poder público, com fundamentos como respeito à privacidade, autodeterminação informativa, liberdade de expressão e desenvolvimento econômico. Exige base legal para cada tratamento (consentimento, obrigação legal, políticas públicas, legítimo interesse etc.), princípios de finalidade, adequação, necessidade, transparência, segurança e responsabilização, direitos do titular e atuação da ANPD. Dados sensíveis têm regime reforçado; incidentes de segurança relevantes devem ser comunicados à ANPD e aos titulares.",
+       "resumo": "A LGPD disciplina o tratamento de dados pessoais, inclusive pelo poder público, com fundamentos como respeito à privacidade, autodeterminação informativa, liberdade de expressão e desenvolvimento econômico. Exige base legal para cada tratamento (consentimento, obrigação legal, políticas públicas, legítimo interesse etc.), princípios de finalidade, adequação, necessidade, transparência, segurança e responsabilização, direitos do titular e atuação da ANPD. Dados sensíveis têm regime reforçado; incidentes de segurança relevantes devem ser comunicados à ANPD em até 3 dias úteis (Resolução CD/ANPD nº 15/2024) e aos titulares afetados.",
        "questoes": [
         {
          "pergunta": "É base legal para tratamento de dados pessoais pela Administração Pública:",
@@ -8607,13 +8607,13 @@
         {
          "pergunta": "O controlador que tomar conhecimento de incidente de segurança com risco ou dano relevante aos titulares deve:",
          "alternativas": [
-          "comunicar à ANPD e aos titulares afetados em prazo razoável, conforme regulamentação",
+          "comunicar à ANPD em até 3 dias úteis e aos titulares afetados",
           "manter sigilo absoluto para evitar pânico",
           "comunicar apenas à imprensa",
           "aguardar determinação judicial"
          ],
          "correta": 0,
-         "explicacao": "Art. 48 da LGPD."
+         "explicacao": "Art. 48 da LGPD, regulamentado pela Resolução CD/ANPD nº 15/2024: comunicação à ANPD em até 3 dias úteis do conhecimento do incidente."
         }
        ],
        "compartilhado": "comp-029"
@@ -8717,7 +8717,7 @@
        "resumo": "A lei da demanda: preço maior, quantidade demandada menor (ceteris paribus); a da oferta é o inverso. Mudança no próprio preço desloca ao longo da curva; mudança em renda, preços de substitutos/complementares, expectativas ou custos desloca a curva inteira. Equilíbrio é onde quantidade demandada iguala a ofertada.",
        "questoes": [
         {
-         "pergunta": "Se o preço da carne bovina sobe e a renda dos consumidores aumenta, o efeito sobre o mercado de frango (substituto) é:",
+         "pergunta": "Se o preço da carne bovina sobe e a renda dos consumidores aumenta, o efeito sobre o mercado de frango (substituto e bem normal) é:",
          "alternativas": [
           "deslocamento da oferta de frango para a esquerda",
           "queda do preço de equilíbrio do frango, necessariamente",
@@ -8725,7 +8725,7 @@
           "deslocamento da demanda de frango para a direita"
          ],
          "correta": 3,
-         "explicacao": "Substituto mais caro e renda maior deslocam a demanda de frango para a direita, elevando preço e quantidade de equilíbrio."
+         "explicacao": "Declarado o frango bem normal: substituto mais caro e renda maior deslocam a demanda de frango para a direita, elevando preço e quantidade de equilíbrio. Se fosse bem inferior, o efeito-renda seria contrário."
         },
         {
          "pergunta": "Um aumento do preço do próprio bem, tudo o mais constante, provoca:",
@@ -14963,7 +14963,7 @@
        "id": "rfb-contabilidade-24",
        "nome": "24. Subvenção e Assistência Governamentais: conceitos, tratamento contábil, avaliação e evidenciação (NBC TG 07 (R2))",
        "incidencia": "media",
-       "resumo": "Pela NBC TG 07, subvenção governamental só é reconhecida quando há razoável segurança de que as condições serão cumpridas e de que a subvenção será recebida, e nunca diretamente no patrimônio líquido: é reconhecida no resultado, de forma sistemática, nos períodos em que os custos relacionados são incorridos. Subvenção relacionada a ativo pode ser apresentada como receita diferida ou deduzida do valor contábil do ativo.",
+       "resumo": "Pela NBC TG 07, subvenção governamental só é reconhecida quando há razoável segurança de que as condições serão cumpridas e de que a subvenção será recebida, e nunca diretamente no patrimônio líquido: é reconhecida no resultado, de forma sistemática, nos períodos em que os custos relacionados são incorridos. Subvenção relacionada a ativo pode ser apresentada como receita diferida ou deduzida do valor contábil do ativo. No plano fiscal, a Lei 14.789/2023 alterou o regime das subvenções para investimento: acabou a exclusão integral anterior e passou a haver crédito fiscal de IRPJ nas condições legais.",
        "questoes": [
         {
          "pergunta": "Uma subvenção governamental deve ser reconhecida:",
@@ -17109,7 +17109,7 @@
        "id": "rfb-dir-tributario-4",
        "nome": "4. Tributos de competência da União",
        "incidencia": "alta",
-       "resumo": "À União competem II, IE, IR, IPI, IOF, ITR e IGF (art. 153), impostos residuais e extraordinários (art. 154), empréstimos compulsórios (art. 148), contribuições especiais (art. 149) e a CBS, contribuição sobre bens e serviços do art. 195, V, instituída pela LC 214/2025 para substituir PIS e Cofins na transição da EC 132/2023, além do Imposto Seletivo sobre bens e serviços prejudiciais à saúde ou ao meio ambiente (art. 153, VIII). O IPI terá alíquotas zeradas na transição, exceto para produtos que tenham industrialização incentivada na Zona Franca de Manaus. O IGF, embora previsto desde 1988, ainda depende de lei complementar para instituição.",
+       "resumo": "À União competem II, IE, IR, IPI, IOF, ITR e IGF (art. 153), impostos residuais e extraordinários (art. 154), empréstimos compulsórios (art. 148), contribuições especiais (art. 149) e a CBS, contribuição sobre bens e serviços do art. 195, V, instituída pela LC 214/2025 para substituir PIS e Cofins na transição da EC 132/2023, além do Imposto Seletivo sobre bens e serviços prejudiciais à saúde ou ao meio ambiente (art. 153, VIII). O IPI terá alíquotas zeradas na transição, exceto para produtos que tenham industrialização incentivada na Zona Franca de Manaus, ressalvada a exceção prevista na EC 143/2026 para o IPI residual. O IGF, embora previsto desde 1988, ainda depende de lei complementar para instituição.",
        "questoes": [
         {
          "pergunta": "O Imposto Seletivo, criado pela EC 132/2023:",
@@ -17150,7 +17150,7 @@
        "id": "rfb-dir-tributario-5",
        "nome": "5. Tributos de competência dos Estados e do Distrito Federal",
        "incidencia": "alta",
-       "resumo": "Estados e DF instituem ITCMD, ICMS e IPVA (art. 155), além de taxas, contribuição de melhoria e contribuição previdenciária de seus servidores (art. 149, §1º). Com a EC 132/2023, partilham com os Municípios a competência do IBS (art. 156-A), tributo não cumulativo, de base ampla, incidência no destino e legislação uniforme nacional, que substituirá o ICMS ao fim da transição (2033). O ITCMD passou a ser expressamente progressivo e devido, nas hipóteses do art. 155, §1º, ao Estado do domicílio do de cujus/doador ou da situação do bem imóvel, cabendo lei complementar regular os casos com elemento de estraneidade.",
+       "resumo": "Estados e DF instituem ITCMD, ICMS e IPVA (art. 155), além de taxas, contribuição de melhoria e contribuição previdenciária de seus servidores (art. 149, §1º). Com a EC 132/2023, partilham com os Municípios a competência do IBS (art. 156-A), tributo não cumulativo, de base ampla, incidência no destino e legislação uniforme nacional, que substituirá o ICMS ao fim da transição (2033). O ITCMD passou a ser expressamente progressivo e devido, nas hipóteses do art. 155, §1º, ao Estado do domicílio do de cujus/doador ou da situação do bem imóvel, cabendo lei complementar regular os casos com elemento de estraneidade. O ITCMD com elemento de estraneidade (herança/doação no exterior) passou a ser regulado pela LC 227/2026.",
        "questoes": [
         {
          "pergunta": "O IBS substituirá, ao final da transição da reforma tributária:",
@@ -17197,7 +17197,7 @@
          "pergunta": "Não incide ITBI, em regra, sobre:",
          "alternativas": [
           "compra e venda de imóvel",
-          "doação de imóvel",
+          "cessão onerosa de direitos relativos à aquisição de imóvel",
           "transmissão de imóvel em integralização de capital social",
           "permuta de imóveis"
          ],
@@ -18398,18 +18398,18 @@
        "id": "rfb-dir-tributario-19",
        "nome": "19. Processo Administrativo Fiscal (Decreto nº 70.235/1972)",
        "incidencia": "alta",
-       "resumo": "O PAF federal, regido pelo Decreto 70.235/1972, compreende a fase litigiosa instaurada pela impugnação tempestiva (30 dias da ciência do auto de infração ou notificação), que suspende a exigibilidade e instaura o contraditório perante as Delegacias de Julgamento da RFB (DRJ), com recurso voluntário ao CARF em 30 dias e, cabível, recurso especial à Câmara Superior por divergência jurisprudencial. Não se exige depósito ou arrolamento prévio para recorrer (Súmula Vinculante 21). Decisões definitivas favoráveis ao contribuinte não podem ser revistas judicialmente pela Fazenda; o processo rege-se por princípios como verdade material, informalismo moderado, oficialidade e ampla defesa.",
+       "resumo": "O PAF federal, regido pelo Decreto 70.235/1972, compreende a fase litigiosa instaurada pela impugnação tempestiva (20 dias úteis da ciência do auto de infração ou notificação, conforme a LC 227/2026 que alterou o art. 15 do Decreto 70.235/1972), que suspende a exigibilidade e instaura o contraditório perante as Delegacias de Julgamento da RFB (DRJ), com recurso voluntário ao CARF em 30 dias e, cabível, recurso especial à Câmara Superior por divergência jurisprudencial. Não se exige depósito ou arrolamento prévio para recorrer (Súmula Vinculante 21). Decisões definitivas favoráveis ao contribuinte não podem ser revistas judicialmente pela Fazenda; o processo rege-se por princípios como verdade material, informalismo moderado, oficialidade e ampla defesa.",
        "questoes": [
         {
          "pergunta": "O prazo para impugnar auto de infração federal é de:",
          "alternativas": [
-          "15 dias",
-          "30 dias da ciência",
-          "90 dias",
+          "15 dias corridos",
+          "20 dias úteis da ciência",
+          "90 dias corridos",
           "5 anos"
          ],
          "correta": 1,
-         "explicacao": "Decreto 70.235/1972, art. 15."
+         "explicacao": "Decreto 70.235/1972, art. 15, com a redação da LC 227/2026: impugnação em 20 dias úteis."
         },
         {
          "pergunta": "Para recorrer administrativamente, exige-se:",
@@ -18678,6 +18678,129 @@
          ],
          "correta": 1,
          "explicacao": "Combate à simulação não viola a legalidade."
+        }
+       ]
+      },
+      {
+       "id": "rfb-dir-tributario-extra-lc225-devedor",
+       "nome": "Extra. Devedor contumaz na LC 225/2026: critérios, processo e medidas",
+       "incidencia": "alta",
+       "resumo": "Na LC 225/2026 (Código de Defesa do Contribuinte), devedor contumaz é quem tem inadimplência substancial, reiterada e injustificada. No âmbito federal, substancial envolve créditos irregulares de pelo menos R$ 15 milhões e acima de 100% do patrimônio conhecido; reiterada é manter créditos irregulares em 4 períodos de apuração consecutivos ou 6 alternados em 12 meses. A caracterização exige processo administrativo com notificação prévia e prazo de 30 dias para defesa/pagamento/negociação. As medidas incluem impedimento de benefícios fiscais, de participar de licitações e de formalizar vínculos com a administração, além de inaptidão cadastral; pagamento integral encerra e negociação integral adimplida suspende o procedimento.",
+       "questoes": [
+        {
+         "pergunta": "No âmbito federal, a inadimplência substancial do devedor contumaz (LC 225/2026) exige créditos irregulares:",
+         "alternativas": [
+          "de qualquer valor, uma única vez",
+          "de pelo menos R$ 15 milhões e superiores a 100% do patrimônio conhecido",
+          "apenas acima de R$ 1 milhão",
+          "somente de tributos municipais"
+         ],
+         "correta": 1,
+         "explicacao": "Critério federal do art. 11 da LC 225/2026: valor mínimo e relação com o patrimônio conhecido."
+        },
+        {
+         "pergunta": "A inadimplência é reiterada, na LC 225/2026, quando há créditos irregulares em:",
+         "alternativas": [
+          "2 períodos alternados em 5 anos",
+          "1 período, se o valor for alto",
+          "4 períodos de apuração consecutivos ou 6 alternados em 12 meses",
+          "todos os meses do ano, sem exceção"
+         ],
+         "correta": 2,
+         "explicacao": "Reiteração: 4 consecutivos ou 6 alternados no prazo de 12 meses."
+        },
+        {
+         "pergunta": "Caracterizado o devedor contumaz após processo com defesa, pode ser-lhe aplicado:",
+         "alternativas": [
+          "impedimento de fruir benefícios fiscais e de participar de licitações públicas",
+          "prisão automática do sócio",
+          "perdão integral da dívida",
+          "isenção de todos os tributos futuros"
+         ],
+         "correta": 0,
+         "explicacao": "Medidas do art. 13 da LC 225/2026, aplicadas isolada ou cumulativamente."
+        }
+       ]
+      },
+      {
+       "id": "rfb-dir-tributario-extra-lc225-conformidade",
+       "nome": "Extra. Programas de conformidade da LC 225/2026 (Confia, Sintonia e OEA)",
+       "incidencia": "alta",
+       "resumo": "A LC 225/2026 estrutura a conformidade cooperativa: o Confia é programa de adesão voluntária de pessoas jurídicas, baseado em boa-fé, transparência e relação de confiança com a RFB, com autorregularização; o Sintonia estimula o cumprimento das obrigações e classifica contribuintes pelo comportamento fiscal, com contrapartidas aos bem classificados; o OEA (Operador Econômico Autorizado) é o programa aduaneiro de conformidade. A lógica comum é prevenir o litígio: orientar, permitir autorregularizar e só então autuar, sem afastar a fiscalização de quem descumpre.",
+       "questoes": [
+        {
+         "pergunta": "O Confia, na LC 225/2026, caracteriza-se por:",
+         "alternativas": [
+          "adesão obrigatória de todas as empresas",
+          "conformidade cooperativa de adesão voluntária, com boa-fé e transparência",
+          "anistia geral de débitos",
+          "dispensa de escrituração fiscal"
+         ],
+         "correta": 1,
+         "explicacao": "Confia: voluntariedade, confiança mútua e autorregularização."
+        },
+        {
+         "pergunta": "O Sintonia tem como função principal:",
+         "alternativas": [
+          "julgar recursos administrativos",
+          "fixar alíquotas do IBS",
+          "estimular o cumprimento das obrigações, classificando o comportamento fiscal do contribuinte",
+          "substituir o CARF"
+         ],
+         "correta": 2,
+         "explicacao": "Sintonia classifica e incentiva bons pagadores/cooperativos."
+        },
+        {
+         "pergunta": "O OEA relaciona-se, sobretudo, a:",
+         "alternativas": [
+          "conformidade aduaneira de operadores do comércio exterior",
+          "aposentadoria especial",
+          "licitação de obras",
+          "crédito rural"
+         ],
+         "correta": 0,
+         "explicacao": "Operador Econômico Autorizado: conformidade e facilitação aduaneira."
+        }
+       ]
+      },
+      {
+       "id": "rfb-dir-tributario-extra-itcmd-ipva-reforma",
+       "nome": "Extra. ITCMD e IPVA após a reforma (EC 132/2023 e LC 227/2026)",
+       "incidencia": "alta",
+       "resumo": "Após a EC 132/2023, o ITCMD é expressamente progressivo em razão do valor do quinhão, do legado ou da doação, com alíquotas máximas do Senado; a competência é do Estado/DF do domicílio do de cujus ou doador, ou da situação do bem imóvel, e os casos com elemento de estraneidade (herança/doação no exterior) são regulados pela LC 227/2026. O IPVA passou a alcançar também aeronaves e embarcações (com exceções constitucionais, como aeronaves de serviços aéreos e embarcações de transporte aquaviário de carga/passageiros e pesca), podendo ter alíquotas diferenciadas por tipo, valor, utilização e impacto ambiental.",
+       "questoes": [
+        {
+         "pergunta": "Após a EC 132/2023, o ITCMD:",
+         "alternativas": [
+          "deixou de ser estadual",
+          "será progressivo em razão do valor do quinhão, legado ou doação",
+          "incide só sobre imóveis urbanos",
+          "tem alíquota única nacional"
+         ],
+         "correta": 1,
+         "explicacao": "Art. 155, §1º, VI, da CF: progressividade expressa."
+        },
+        {
+         "pergunta": "Herança com elemento de estraneidade (bens/de cujus no exterior), para o ITCMD, é regulada por:",
+         "alternativas": [
+          "lei municipal",
+          "decreto do governador",
+          "LC 227/2026",
+          "resolução do CONFAZ apenas"
+         ],
+         "correta": 2,
+         "explicacao": "A LC 227/2026 disciplina o ITCMD com elemento exterior."
+        },
+        {
+         "pergunta": "Com a reforma, o IPVA passou a alcançar, em regra, também:",
+         "alternativas": [
+          "bicicletas",
+          "aeronaves e embarcações, ressalvadas exceções constitucionais",
+          "imóveis rurais",
+          "aplicações financeiras"
+         ],
+         "correta": 1,
+         "explicacao": "EC 132/2023 ampliou o IPVA para aeronaves e embarcações, com exceções."
         }
        ]
       }
@@ -19227,7 +19350,7 @@
        "id": "rfb-dir-previdenciario-5-4-2",
        "nome": "5.4.2. Período de carência (relação jurídica de Previdência Social)",
        "incidencia": "alta",
-       "resumo": "Carência é o número mínimo de contribuições mensais indispensáveis para o beneficiário fazer jus ao benefício (Lei 8.213/1991, art. 24), contadas a partir do primeiro dia dos meses de competência, observadas regras de recolhimento. Exemplos: 12 contribuições para auxílio por incapacidade temporária e aposentadoria por incapacidade permanente (salvo exceções), 180 para aposentadorias programadas e 10 para salário-maternidade de contribuinte individual, facultativa e segurada especial (empregada, doméstica e avulsa independem de carência). Independem de carência, entre outros, pensão por morte, salário-família, auxílio-acidente e benefícios por acidente de qualquer natureza ou doença grave listada.",
+       "resumo": "Carência é o número mínimo de contribuições mensais indispensáveis para o beneficiário fazer jus ao benefício (Lei 8.213/1991, art. 24), contadas a partir do primeiro dia dos meses de competência, observadas regras de recolhimento. Exemplos: 12 contribuições para auxílio por incapacidade temporária e aposentadoria por incapacidade permanente (salvo exceções), 180 para aposentadorias programadas e 10 para salário-maternidade de contribuinte individual e segurada especial (empregada, doméstica, avulsa e, após a ADI 2.110, também a facultativa independem de carência). Independem de carência, entre outros, pensão por morte, salário-família, auxílio-acidente e benefícios por acidente de qualquer natureza ou doença grave listada.",
        "questoes": [
         {
          "pergunta": "A carência da aposentadoria programada por idade é de:",
@@ -19244,12 +19367,12 @@
          "pergunta": "Independe de carência:",
          "alternativas": [
           "aposentadoria por idade",
-          "salário-maternidade da facultativa",
+          "aposentadoria programada",
           "pensão por morte",
           "aposentadoria especial"
          ],
          "correta": 2,
-         "explicacao": "Lei 8.213/1991, art. 26, I."
+         "explicacao": "Pensão por morte independe de carência (Lei 8.213/1991, art. 26, I). Atenção: o salário-maternidade da segurada facultativa também independe de carência, conforme decidido na ADI 2.110."
         },
         {
          "pergunta": "Perdida a qualidade de segurado, para recuperar carência anterior a EC 103/2019 e a Lei 13.846/2019 exigem, em regra, recolher:",
@@ -19719,7 +19842,7 @@
        "id": "rfb-dir-previdenciario-8-5-2",
        "nome": "8.5.2. Parcelas integrantes e parcelas não integrantes (salário de contribuição)",
        "incidencia": "alta",
-       "resumo": "Integram o salário de contribuição remuneração, salário, gratificações habituais, comissões, horas extras, adicional noturno, de insalubridade/periculosidade e décimo terceiro salário (contribuição em separado). Não integram, nos termos do art. 28, §9º, da Lei 8.212/1991, entre outras: benefícios previdenciários (exceto salário-maternidade), ajudas de custo e diárias dentro dos limites legais, indenizações por demissão e férias indenizadas, abono de férias, vale-transporte na forma da lei, alimentação fornecida conforme programa aprovado e prêmios e abonos eventuais desvinculados do salário após a reforma trabalhista, observadas condições legais. Verbas indenizatórias genuínas não sofrem contribuição; verbas remuneratórias habituais sofrem.",
+       "resumo": "Integram o salário de contribuição remuneração, salário, gratificações habituais, comissões, horas extras, adicional noturno, de insalubridade/periculosidade e décimo terceiro salário (contribuição em separado). Não integram, nos termos do art. 28, §9º, da Lei 8.212/1991, entre outras: benefícios previdenciários (exceto salário-maternidade), ajudas de custo e diárias dentro dos limites legais, indenizações por demissão e férias indenizadas, abono de férias, vale-transporte na forma da lei, alimentação fornecida conforme programa aprovado e prêmios e abonos eventuais desvinculados do salário após a reforma trabalhista, observadas condições legais. Verbas indenizatórias genuínas não sofrem contribuição; verbas remuneratórias habituais sofrem. Atenção: embora o salário-maternidade seja salário de contribuição da segurada, o STF declarou inconstitucional a contribuição patronal sobre ele (Tema 72 da repercussão geral).",
        "questoes": [
         {
          "pergunta": "Integra o salário de contribuição:",
@@ -19752,7 +19875,7 @@
           "é considerado salário de contribuição"
          ],
          "correta": 3,
-         "explicacao": "Art. 28, §2º, da Lei 8.212/1991."
+         "explicacao": "Art. 28, §2º, da Lei 8.212/1991: é salário de contribuição da segurada; mas a contribuição patronal sobre o salário-maternidade é inconstitucional (STF, Tema 72)."
         }
        ]
       },
@@ -20876,7 +20999,7 @@
        "id": "rfb-leg-tributaria-1-4-6",
        "nome": "1.4.6. Lucro Presumido (IRPJ)",
        "incidencia": "alta",
-       "resumo": "No lucro presumido, a base do IRPJ é obtida aplicando percentuais sobre a receita bruta conforme a atividade: em regra 8% para comércio e indústria e 32% para serviços, somando-se ganhos de capital e outras receitas integralmente. Podem optar empresas com receita bruta anual de até R$ 78 milhões que não estejam obrigadas ao lucro real. A apuração é trimestral e a opção é manifestada pelo pagamento da primeira quota do ano.",
+       "resumo": "No lucro presumido, a base do IRPJ é obtida aplicando percentuais sobre a receita bruta conforme a atividade: em regra 8% para comércio e indústria e 32% para serviços, somando-se ganhos de capital e outras receitas integralmente. Podem optar empresas com receita bruta anual de até R$ 78 milhões que não estejam obrigadas ao lucro real. A apuração é trimestral e a opção é manifestada pelo pagamento da primeira quota do ano. Desde 2026, os percentuais de presunção são acrescidos de 10% sobre a parcela da receita bruta que exceder R$ 5 milhões no ano (LC 224/2025).",
        "questoes": [
         {
          "pergunta": "O percentual de presunção do IRPJ para atividades comerciais é, em regra:",
@@ -20887,7 +21010,7 @@
           "16% da receita bruta"
          ],
          "correta": 2,
-         "explicacao": "Comércio e indústria: 8%; serviços em geral: 32%; combustíveis: 1,6%."
+         "explicacao": "Comércio e indústria: 8%; serviços em geral: 32%; combustíveis: 1,6%. Atenção: +10% no percentual sobre a parcela da receita acima de R$ 5 milhões/ano (LC 224/2025)."
         },
         {
          "pergunta": "Empresa prestadora de serviços com receita trimestral de R$ 500.000 tem base presumida de IRPJ de:",
@@ -21122,18 +21245,18 @@
        "id": "rfb-leg-tributaria-1-4-12",
        "nome": "1.4.12. Tributação na fonte (IRPJ)",
        "incidencia": "alta",
-       "resumo": "Pagamentos entre pessoas jurídicas sofrem retenções de IR como antecipação, como 1,5% sobre certos serviços profissionais e 1% sobre serviços de limpeza, conservação e locação de mão de obra. Juros sobre capital próprio sofrem retenção de 15%, e remessas ao exterior, como royalties e juros, em regra 15%, elevando-se a 25% para beneficiários em jurisdições de tributação favorecida. Dividendos distribuídos são, em regra, isentos, ressalvada a tributação de altas rendas instituída pela Lei nº 15.270/2025 a partir de 2026.",
+       "resumo": "Pagamentos entre pessoas jurídicas sofrem retenções de IR como antecipação, como 1,5% sobre certos serviços profissionais e 1% sobre serviços de limpeza, conservação e locação de mão de obra. Juros sobre capital próprio sofrem retenção de 17,5% em 2026 (LC 224/2025), e remessas ao exterior, como royalties e juros, em regra 15%, elevando-se a 25% para beneficiários em jurisdições de tributação favorecida. Dividendos distribuídos são, em regra, isentos, ressalvada a tributação de altas rendas instituída pela Lei nº 15.270/2025 a partir de 2026.",
        "questoes": [
         {
-         "pergunta": "A retenção de IR sobre juros sobre capital próprio pagos a pessoa jurídica é de:",
+         "pergunta": "A retenção de IR sobre juros sobre capital próprio pagos a pessoa jurídica, em 2026, é de:",
          "alternativas": [
-          "15%",
+          "17,5%",
           "1,5%",
           "27,5%",
           "9%"
          ],
          "correta": 0,
-         "explicacao": "JCP sofre retenção de 15% na fonte, dedutível para a pagadora nos limites legais."
+         "explicacao": "Desde 2026, o IRRF sobre JCP é de 17,5% (LC 224/2025); a alíquota anterior era 15%."
         },
         {
          "pergunta": "Royalties remetidos a beneficiário em jurisdição de tributação favorecida sofrem IR na fonte de, em regra:",
@@ -23213,7 +23336,7 @@
        "id": "rfb-leg-tributaria-8-13",
        "nome": "8.13. Não Cumulatividade (CBS)",
        "incidencia": "alta",
-       "resumo": "A não cumulatividade da CBS é ampla: o contribuinte credita-se do imposto incidente sobre todas as aquisições de bens e serviços utilizados em sua atividade, ressalvadas as destinadas a uso ou consumo pessoal e hipóteses expressas. O crédito está condicionado, em regra, à extinção do débito correspondente pelo fornecedor, mecanismo reforçado pelo split payment. Créditos de aquisições ligadas a saídas isentas ou imunes, como exportações, são mantidos, gerando saldo compensável ou ressarcível.",
+       "resumo": "A não cumulatividade da CBS é ampla: o contribuinte credita-se do imposto incidente sobre todas as aquisições de bens e serviços utilizados em sua atividade, ressalvadas as destinadas a uso ou consumo pessoal e hipóteses expressas. O crédito está condicionado, em regra, à extinção do débito correspondente pelo fornecedor, mecanismo reforçado pelo split payment. Créditos de aquisições ligadas a saídas isentas ou imunes, como exportações, são mantidos, gerando saldo compensável ou ressarcível. Na transição, o aproveitamento de créditos observa a regra do art. 48 da LC 214/2025.",
        "questoes": [
         {
          "pergunta": "O crédito de CBS abrange, em regra:",
@@ -23574,7 +23697,7 @@
           "terá alíquotas zeradas, exceto para produtos com industrialização incentivada na Zona Franca de Manaus"
          ],
          "correta": 3,
-         "explicacao": "A manutenção residual do IPI protege a competitividade da Zona Franca de Manaus."
+         "explicacao": "A manutenção residual do IPI protege a competitividade da Zona Franca de Manaus. Ressalvada a exceção da EC 143/2026."
         }
        ]
       },
@@ -24190,6 +24313,129 @@
          ],
          "correta": 0,
          "explicacao": "Depósito integral é causa de suspensão da exigibilidade prevista no CTN."
+        }
+       ]
+      },
+      {
+       "id": "rfb-leg-tributaria-extra-lei-15270-altas-rendas",
+       "nome": "Extra. Lei 15.270/2025: isenção até R$ 5 mil e tributação de altas rendas/dividendos",
+       "incidencia": "alta",
+       "resumo": "A Lei 15.270/2025, vigente a partir de 2026, ampliou a isenção do IRPF para rendimentos mensais de até R$ 5.000, com redução gradual do imposto até R$ 7.350, e criou a tributação mínima de altas rendas: quem recebe rendimentos elevados no ano (incluídos dividendos, antes isentos) fica sujeito a alíquota efetiva mínima progressiva, com retenção na fonte sobre dividendos mensais elevados pagos pela mesma pessoa jurídica, compensável no ajuste anual. A lógica é compensar a desoneração da base com contribuição de quem tem renda muito alta.",
+       "questoes": [
+        {
+         "pergunta": "Pela Lei 15.270/2025, a partir de 2026 rendimentos mensais de até R$ 5.000:",
+         "alternativas": [
+          "pagam 27,5%",
+          "ficam isentos do IRPF, com redução gradual até R$ 7.350",
+          "são tributados só na fonte a 15%",
+          "perdem todas as deduções"
+         ],
+         "correta": 1,
+         "explicacao": "Isenção ampliada com faixa de redução gradual."
+        },
+        {
+         "pergunta": "A tributação de altas rendas da Lei 15.270/2025 alcança, entre outros:",
+         "alternativas": [
+          "apenas salários baixos",
+          "dividendos recebidos por pessoa física de alta renda, antes isentos",
+          "somente herança",
+          "apenas aluguéis comerciais"
+         ],
+         "correta": 1,
+         "explicacao": "Dividendos entram no cálculo da alíquota efetiva mínima de altas rendas."
+        },
+        {
+         "pergunta": "A retenção na fonte sobre dividendos elevados, na Lei 15.270/2025, é:",
+         "alternativas": [
+          "definitiva e não compensável",
+          "compensável no ajuste anual da tributação mínima",
+          "multa disfarçada",
+          "contribuição previdenciária"
+         ],
+         "correta": 1,
+         "explicacao": "Retenção antecipa o imposto mínimo anual."
+        }
+       ]
+      },
+      {
+       "id": "rfb-leg-tributaria-extra-lei-15079-pilar2",
+       "nome": "Extra. Lei 15.079/2024: tributação mínima global (Pilar 2 da OCDE)",
+       "incidencia": "media",
+       "resumo": "A Lei 15.079/2024 internalizou o Pilar 2 (regras GloBE da OCDE): grupos multinacionais de grande porte (receita consolidada anual elevada, no padrão internacional de 750 milhões de euros) devem pagar tributação efetiva mínima de 15% sobre o lucro em cada jurisdição. No Brasil, o mecanismo é um adicional da CSLL sobre o lucro de entidades brasileiras do grupo quando a alíquota efetiva local ficar abaixo de 15%, evitando que outro país cobre a diferença. Não é imposto novo sobre pequenas empresas nem sobre pessoa física.",
+       "questoes": [
+        {
+         "pergunta": "O Pilar 2 internalizado pela Lei 15.079/2024 busca assegurar tributação efetiva mínima de:",
+         "alternativas": [
+          "5%",
+          "15% sobre o lucro de grandes grupos multinacionais, por jurisdição",
+          "27,5% sobre salários",
+          "0% para exportadoras"
+         ],
+         "correta": 1,
+         "explicacao": "Padrão GloBE/OCDE: mínimo global de 15%."
+        },
+        {
+         "pergunta": "No Brasil, a cobrança complementar do Pilar 2 dá-se por:",
+         "alternativas": [
+          "adicional da CSLL das entidades brasileiras do grupo",
+          "novo IPTU federal",
+          "taxa municipal",
+          "aumento do IOF de pessoa física"
+         ],
+         "correta": 0,
+         "explicacao": "Adicional da CSLL quando a efetiva local é inferior a 15%."
+        },
+        {
+         "pergunta": "O Pilar 2 alcança, em regra:",
+         "alternativas": [
+          "microempresas do Simples",
+          "apenas pessoas físicas",
+          "grupos multinacionais de grande porte, pela receita consolidada",
+          "somente bancos estatais"
+         ],
+         "correta": 2,
+         "explicacao": "Escopo: grandes grupos multinacionais (padrão de 750 milhões de euros de receita)."
+        }
+       ]
+      },
+      {
+       "id": "rfb-leg-tributaria-extra-reforma-transicao-regimes",
+       "nome": "Extra. Reforma tributária: transição e regimes específicos (EC 132/2023 e LC 214/2025)",
+       "incidencia": "alta",
+       "resumo": "A transição da EC 132/2023/LC 214/2025 vai de 2026 (ano de teste de CBS/IBS, com alíquotas reduzidas compensáveis) a 2027 (CBS plena, extinção de PIS/Cofins e IPI residual), com redução gradual de ICMS/ISS de 2029 a 2032 e IBS pleno em 2033. A LC 214/2025 prevê regimes específicos/diferenciados apenas nas hipóteses constitucionais, como combustíveis (monofásico), serviços financeiros, planos de assistência à saúde, operações com imóveis, sociedades cooperativas, bares/restaurantes e transporte coletivo, além de cesta básica nacional com alíquota zero e cashback para famílias de baixa renda.",
+       "questoes": [
+        {
+         "pergunta": "Na transição da reforma, 2026 é:",
+         "alternativas": [
+          "o ano de extinção do ICMS",
+          "ano de teste de CBS/IBS, com alíquotas reduzidas e compensáveis",
+          "o primeiro ano sem nenhum tributo sobre consumo",
+          "ano de vigência plena do IBS"
+         ],
+         "correta": 1,
+         "explicacao": "2026: teste; 2027: CBS plena; 2033: IBS pleno."
+        },
+        {
+         "pergunta": "São exemplos de regimes específicos da LC 214/2025:",
+         "alternativas": [
+          "combustíveis, serviços financeiros e operações com imóveis",
+          "salários e aposentadorias",
+          "herança e doação",
+          "exportação de serviços pessoais"
+         ],
+         "correta": 0,
+         "explicacao": "Regimes específicos só nas hipóteses constitucionais previstas."
+        },
+        {
+         "pergunta": "ICMS e ISS serão extintos, ao fim da transição, em:",
+         "alternativas": [
+          "2027",
+          "2029",
+          "2033, com redução gradual de 2029 a 2032",
+          "2050"
+         ],
+         "correta": 2,
+         "explicacao": "Redução 2029-2032 e extinção em 2033."
         }
        ]
       }
@@ -24862,7 +25108,7 @@
        "id": "rfb-comercio-internacional-2-2-4",
        "nome": "2.2.4. Acordo entre Mercosul e União Europeia",
        "incidencia": "media",
-       "resumo": "O acordo Mercosul-União Europeia, negociado por mais de duas décadas e com entendimento político anunciado em 2019 e renegociado em aspectos ambientais, prevê liberalização tarifária gradual da maior parte do comércio de bens, além de serviços, compras governamentais, propriedade intelectual e desenvolvimento sustentável. Sua vigência depende de assinatura, ratificação e incorporação, não estando plenamente em vigor.",
+       "resumo": "O acordo Mercosul-União Europeia, negociado por mais de duas décadas, foi assinado em 17/01/2026, com aplicação provisória a partir de 01/05/2026, prevendo liberalização tarifária gradual da maior parte do comércio de bens, além de serviços, compras governamentais, propriedade intelectual e desenvolvimento sustentável. A vigência plena depende de ratificação e incorporação pelas partes.",
        "questoes": [
         {
          "pergunta": "O acordo Mercosul-UE prevê, quanto a bens:",
@@ -24876,15 +25122,15 @@
          "explicacao": "A desgravação é escalonada ao longo de anos."
         },
         {
-         "pergunta": "Para produzir efeitos plenos, o acordo depende de:",
+         "pergunta": "Assinado em 17/01/2026 e com aplicação provisória desde 01/05/2026, para produzir efeitos plenos o acordo Mercosul-UE depende de:",
          "alternativas": [
           "Apenas anúncio político",
-          "Assinatura, ratificação e incorporação pelas partes",
+          "Ratificação e incorporação pelas partes",
           "Aprovação da OMC como parte",
           "Decisão unilateral do Brasil"
          ],
          "correta": 1,
-         "explicacao": "Entendimento político não equivale a vigência."
+         "explicacao": "Assinatura (17/01/2026) e aplicação provisória (01/05/2026) não equivalem à vigência plena, que exige ratificação/incorporação."
         },
         {
          "pergunta": "Um tema sensível nas negociações Mercosul-UE é:",
@@ -27454,29 +27700,29 @@
        "id": "rfb-leg-aduaneira-4-2-3",
        "nome": "4.2.3. Zonas de Processamento de Exportação (ZPE)",
        "incidencia": "media",
-       "resumo": "ZPEs são áreas de livre comércio com o exterior destinadas à instalação de empresas exportadoras, com suspensão de tributos na aquisição de bens e serviços e regime cambial/administrativo simplificado, condicionadas a compromisso de exportação de parcela preponderante da receita. Vendas ao mercado interno sofrem tributação como importação; o regime é administrado com participação do CZPE e da RFB.",
+       "resumo": "ZPEs são áreas de livre comércio com o exterior destinadas à instalação de empresas, com suspensão de tributos na aquisição de bens e serviços e regime cambial/administrativo simplificado. Desde a Lei 14.184/2021 não há percentual mínimo de exportação da receita como condição do regime. Na venda ao mercado interno (art. 6º-C da Lei 11.508/2007), recolhem-se os tributos suspensos, com acréscimos legais, além dos tributos devidos na própria operação de venda. O regime é administrado com participação do CZPE e da RFB.",
        "questoes": [
         {
-         "pergunta": "Empresa instalada em ZPE compromete-se, em regra, a:",
+         "pergunta": "Quanto ao compromisso de exportação de empresa instalada em ZPE, desde a Lei 14.184/2021:",
          "alternativas": [
-          "Vender apenas no mercado interno",
-          "Exportar parcela preponderante de sua receita",
-          "Não contratar trabalhadores locais",
-          "Importar sem qualquer registro"
+          "Exige-se exportar ao menos 80% da receita",
+          "Não há percentual mínimo de exportação da receita como condição do regime",
+          "Exige-se exportar 100% da produção",
+          "É proibido exportar"
          ],
          "correta": 1,
-         "explicacao": "É regime voltado à exportação industrial."
+         "explicacao": "A Lei 14.184/2021 eliminou o percentual mínimo de exportação antes exigido das empresas em ZPE."
         },
         {
-         "pergunta": "Venda de produto de ZPE ao mercado interno brasileiro:",
+         "pergunta": "Na venda de produto de ZPE ao mercado interno brasileiro (art. 6º-C da Lei 11.508/2007):",
          "alternativas": [
-          "É isenta sempre",
+          "É isenta de qualquer tributo",
           "É proibida em qualquer caso",
-          "É tributada como importação, nos termos do regime",
-          "Dispensa despacho"
+          "Recolhem-se os tributos que estavam suspensos, com acréscimos legais, além dos tributos devidos na operação de venda",
+          "Dispensa qualquer recolhimento por ser produção nacional"
          ],
          "correta": 2,
-         "explicacao": "Não pode concorrer com benefício indevido no mercado interno."
+         "explicacao": "Art. 6º-C: a venda interna não mantém o benefício — pagam-se os tributos suspensos com acréscimos e os tributos da venda."
         },
         {
          "pergunta": "A suspensão de tributos na ZPE alcança:",
@@ -27484,10 +27730,10 @@
           "Qualquer compra pessoal dos sócios",
           "Apenas exportações agrícolas",
           "Somente o imposto de renda",
-          "Aquisições de bens e serviços para a planta exportadora, conforme a lei"
+          "Aquisições de bens e serviços para a planta instalada na ZPE, conforme a lei"
          ],
          "correta": 3,
-         "explicacao": "Benefício condicionado ao compromisso exportador."
+         "explicacao": "O benefício alcança as aquisições vinculadas à instalação/operação na ZPE, nos termos da Lei 11.508/2007."
         }
        ]
       },
@@ -27987,7 +28233,7 @@
        "id": "rfb-leg-aduaneira-5-3-1-5",
        "nome": "5.3.1.5. Impactos da Reforma Tributária",
        "incidencia": "alta",
-       "resumo": "A EC 132/2023 e a LC 214/2025 substituem, na transição, PIS/Cofins pela CBS e ICMS/ISS pelo IBS, mantendo o IPI apenas de forma residual para preservar a competitividade da Zona Franca de Manaus, com alíquotas zeradas para os demais produtos a partir de 2027. Na importação, CBS/IBS incidem com não cumulatividade ampla; o Imposto Seletivo passa a tributar bens nocivos, inclusive importados.",
+       "resumo": "A EC 132/2023 e a LC 214/2025 substituem, na transição, PIS/Cofins pela CBS e ICMS/ISS pelo IBS, mantendo o IPI apenas de forma residual para preservar a competitividade da Zona Franca de Manaus, com alíquotas zeradas para os demais produtos a partir de 2027, ressalvada a exceção da EC 143/2026. Na importação, CBS/IBS incidem com não cumulatividade ampla; o Imposto Seletivo passa a tributar bens nocivos, inclusive importados.",
        "questoes": [
         {
          "pergunta": "Na reforma tributária, PIS e Cofins serão substituídos por:",
@@ -28602,7 +28848,7 @@
        "id": "rfb-leg-aduaneira-5-3-5-1",
        "nome": "5.3.5.1. Incidência e Fato Gerador",
        "incidencia": "media",
-       "resumo": "O AFRMM incide sobre o frete da carga transportada por via marítima, fluvial ou lacustre descarregada em porto brasileiro, com fato gerador na descarga da mercadoria. É adicional destinado ao Fundo da Marinha Mercante, para fomento da construção naval e navegação; não incide sobre transporte aéreo nem, em regra, sobre exportações.",
+       "resumo": "O AFRMM incide sobre o frete da carga transportada por via marítima, fluvial ou lacustre descarregada em porto brasileiro, com fato gerador, no longo curso, no registro da declaração de importação (DI), conforme a LC 227/2026. É adicional destinado ao Fundo da Marinha Mercante, para fomento da construção naval e navegação; não incide sobre transporte aéreo nem, em regra, sobre exportações.",
        "questoes": [
         {
          "pergunta": "O AFRMM incide sobre:",
@@ -28616,15 +28862,15 @@
          "explicacao": "Adicional ao frete, não ao valor do bem."
         },
         {
-         "pergunta": "O fato gerador do AFRMM ocorre:",
+         "pergunta": "No transporte de longo curso, o fato gerador do AFRMM ocorre:",
          "alternativas": [
           "No embarque no exterior",
           "Na venda ao consumidor",
-          "Na descarga da mercadoria no porto brasileiro",
+          "No registro da declaração de importação (DI)",
           "No registro da empresa"
          ],
          "correta": 2,
-         "explicacao": "Vinculado à utilização de porto nacional."
+         "explicacao": "No longo curso, o fato gerador do AFRMM é o registro da DI (LC 227/2026)."
         },
         {
          "pergunta": "A receita do AFRMM destina-se:",
@@ -30829,7 +31075,7 @@
          "alternativas": [
           "Ele disse vir ontem",
           "Ele disse que eu virei",
-          "Ele disse que viria no dia seguinte",
+          "Ele disse que viria ontem",
           "Ele disse que virá amanhã"
          ],
          "correta": 3,
@@ -31815,11 +32061,11 @@
          "alternativas": [
           "10",
           "196",
-          "96",
+          "97",
           "25"
          ],
          "correta": 2,
-         "explicacao": "n=(1,96×10/2)²=96,04, logo 97 na prática."
+         "explicacao": "n=(1,96×10/2)²=96,04; como amostra é inteira e deve atingir a precisão, arredonda-se para cima: 97 (não 96)."
         },
         {
          "pergunta": "Reduzir a margem de erro à metade, mantido o resto, exige amostra:",
@@ -43127,7 +43373,7 @@
        "id": "sefaz-direitos-civil-inventario-partilha",
        "nome": "Direito Civil — Sucessões: inventário e partilha",
        "incidencia": "media",
-       "resumo": "O inventário apura bens, direitos e dívidas do falecido para posterior partilha entre herdeiros, podendo ser judicial ou, havendo herdeiros capazes e concordes e sem testamento, por escritura pública em cartório. A partilha atribui a cada herdeiro seu quinhão, respeitada a meação do cônjuge conforme o regime de bens. Dívidas do espólio são pagas antes da partilha, respondendo a herança por elas nos limites de suas forças.",
+       "resumo": "O inventário apura bens, direitos e dívidas do falecido para posterior partilha entre herdeiros, podendo ser judicial ou, em regra havendo herdeiros capazes e concordes e sem testamento, por escritura pública em cartório — a Resolução CNJ nº 571/2024 admitiu o extrajudicial também com herdeiro menor/incapaz (quinhão ideal de cada bem, com manifestação do Ministério Público) e com testamento já registrado judicialmente, nas condições nela previstas. A partilha atribui a cada herdeiro seu quinhão, respeitada a meação do cônjuge conforme o regime de bens. Dívidas do espólio são pagas antes da partilha, respondendo a herança por elas nos limites de suas forças.",
        "questoes": [
         {
          "pergunta": "O inventário extrajudicial, por escritura pública, é admitido quando:",
@@ -43138,7 +43384,7 @@
           "Todos os herdeiros são capazes e concordes e não há testamento"
          ],
          "correta": 3,
-         "explicacao": "Art. 610, §1º, do CPC/2015."
+         "explicacao": "Art. 610, §1º, do CPC/2015, como regra. Ressalva: a Resolução CNJ nº 571/2024 permite o extrajudicial mesmo com menor/incapaz ou testamento, nas condições nela previstas."
         },
         {
          "pergunta": "Antes da partilha, as dívidas do falecido são pagas:",
@@ -44858,7 +45104,7 @@
        "id": "sefaz-direito-tributario-principios",
        "nome": "Sistema Tributário Nacional: Princípios do direito tributário",
        "incidencia": "alta",
-       "resumo": "Legalidade, anterioridade anual e nonagesimal, irretroatividade, isonomia, capacidade contributiva, vedação ao confisco e liberdade de tráfego limitam a tributação (arts. 145, §1º, e 150). Exceções são expressas: II, IE, IPI e IOF escapam, em parte, da anterioridade. Princípio não se confunde com regra de competência.",
+       "resumo": "Legalidade, anterioridade anual e nonagesimal, irretroatividade, isonomia, capacidade contributiva, vedação ao confisco e liberdade de tráfego limitam a tributação (arts. 145, §1º, e 150). Exceções são expressas: há exceções expressas e distintas: o IPI escapa da anterioridade anual, mas respeita a noventena; o IR escapa da noventena, mas respeita a anual; II, IE e IOF escapam de ambas. Princípio não se confunde com regra de competência.",
        "questoes": [
         {
          "pergunta": "Tributo instituído por lei publicada em 10/12 só pode ser cobrado, em regra, no exercício seguinte e após 90 dias. Isso decorre de:",
@@ -44891,7 +45137,7 @@
           "Imposto de renda"
          ],
          "correta": 3,
-         "explicacao": "Art. 150, §1º: IR escapa da noventena, mas respeita o exercício seguinte; II/IE/IPI/IOF escapam de ambas em hipóteses próprias."
+         "explicacao": "Art. 150, §1º: o IR escapa da noventena, mas respeita a anterioridade anual. Já o IPI é o inverso: escapa da anual, mas respeita a noventena (90 dias). II, IE e IOF escapam de ambas."
         }
        ],
        "compartilhado": "comp-097"
@@ -47305,7 +47551,7 @@
        "id": "sefaz-legislacao-tributaria-tributos-estaduais",
        "nome": "Tributos estaduais: ICMS, IPVA, ITCMD e IBS",
        "incidencia": "alta",
-       "resumo": "Estados instituem ICMS (circulação/transporte/comunicação), IPVA (propriedade de veículo automotor) e ITCMD (transmissão causa mortis e doação), art. 155 da CF. Com a reforma, compartilharão o IBS com DF e municípios, substituindo o ICMS até 2033. Cada tributo tem lei paulista própria e regulamento.",
+       "resumo": "Estados instituem ICMS (circulação/transporte/comunicação), IPVA (propriedade de veículo automotor) e ITCMD (transmissão causa mortis e doação), art. 155 da CF. Com a reforma, compartilharão o IBS com DF e municípios, substituindo o ICMS até 2033. Cada tributo tem lei paulista própria e regulamento. O ITCMD com elemento de estraneidade (herança/doação no exterior) passou a ser regulado pela LC 227/2026.",
        "questoes": [
         {
          "pergunta": "É tributo de competência estadual:",
@@ -51327,15 +51573,15 @@
          "explicacao": "Repartição é financeira; a competência tributária permanece com o ente instituidor."
         },
         {
-         "pergunta": "Do Imposto de Renda e do IPI, a União entrega aos fundos de participação de Estados, DF e Municípios, em regra:",
+         "pergunta": "Do Imposto de Renda, do IPI e do Imposto Seletivo, a União entrega aos fundos de participação de Estados, DF e Municípios e demais destinações do art. 159, I, em regra:",
          "alternativas": [
           "10%",
           "25%",
-          "49% do produto da arrecadação",
+          "50% do produto da arrecadação",
           "100%"
          ],
          "correta": 2,
-         "explicacao": "Artigo 159, I: 49% de IR e IPI vão aos fundos e programas ali previstos, incluídos FPE e FPM."
+         "explicacao": "Art. 159, I, da CF: são 50% (não 49%) — percentual elevado pela EC 112/2021 e estendido ao Imposto Seletivo pela EC 132/2023."
         }
        ]
       },
@@ -52445,7 +52691,7 @@
           "Pelo Tribunal de Contas da União"
          ],
          "correta": 1,
-         "explicacao": "A LC 214/2025 estrutura o processo administrativo do IBS junto ao Comitê Gestor."
+         "explicacao": "O processo administrativo/contencioso do IBS junto ao Comitê Gestor é disciplinado pela LC 227/2026 (não pela LC 214/2025, que instituiu o IBS e o Comitê)."
         }
        ]
       },
@@ -52489,6 +52735,88 @@
          "explicacao": "É o desenho do IVA dual: regras comuns, competências e receitas distintas."
         }
        ]
+      },
+      {
+       "id": "sefaz-dta-extra-icms-transicao-ibs",
+       "nome": "Extra. ICMS em transição para o IBS e regimes específicos (LC 214/2025)",
+       "incidencia": "alta",
+       "resumo": "Para a SEFAZ, o ponto central da transição é que o ICMS não acaba de imediato: convive com o IBS, é reduzido gradualmente de 2029 a 2032 e extinto em 2033, quando o IBS (Estados, DF e Municípios, via Comitê Gestor) assume a tributação do consumo no destino, com não cumulatividade ampla e legislação uniforme. Benefícios fiscais de ICMS têm tratamento de transição próprio, e regimes específicos da LC 214/2025 (combustíveis monofásico, serviços financeiros, imóveis, saúde) substituem lógicas setoriais do ICMS/ISS.",
+       "questoes": [
+        {
+         "pergunta": "Durante a transição, o ICMS:",
+         "alternativas": [
+          "é extinto em 2027",
+          "convive com o IBS, reduz de 2029 a 2032 e é extinto em 2033",
+          "vira imposto municipal",
+          "passa a incidir só na origem"
+         ],
+         "correta": 1,
+         "explicacao": "Cronograma da EC 132/2023."
+        },
+        {
+         "pergunta": "O IBS, ao substituir o ICMS, caracteriza-se por:",
+         "alternativas": [
+          "cumulatividade e origem",
+          "não cumulatividade ampla e tributação no destino",
+          "alíquota fixada pela União para todos",
+          "incidência apenas sobre indústria"
+         ],
+         "correta": 1,
+         "explicacao": "IVA dual: destino, crédito amplo, neutralidade."
+        },
+        {
+         "pergunta": "Quem administra arrecadação e distribuição do IBS é:",
+         "alternativas": [
+          "a Receita Federal",
+          "cada município isolado",
+          "o Comitê Gestor do IBS",
+          "o Banco Central"
+         ],
+         "correta": 2,
+         "explicacao": "Entidade interfederativa de Estados, DF e Municípios."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-dta-extra-itcmd-ipva-sp",
+       "nome": "Extra. ITCMD progressivo e IPVA ampliado em SP após a reforma",
+       "incidencia": "alta",
+       "resumo": "Em SP, o ITCMD (Lei 10.705/2000, regulada pelo Decreto 46.655/2002) deve ser lido com a EC 132/2023: progressividade obrigatória em razão do valor do quinhão/legado/doação, competência pelo domicílio do de cujus/doador ou situação do imóvel e disciplina do elemento exterior pela LC 227/2026. O IPVA paulista (Lei 13.296/2008) passa a conviver com a ampliação constitucional para aeronaves e embarcações, com alíquotas diferenciáveis por tipo, valor, utilização e impacto ambiental, observadas as exceções da CF.",
+       "questoes": [
+        {
+         "pergunta": "A lei paulista do ITCMD é a:",
+         "alternativas": [
+          "Lei 6.374/1989",
+          "Lei 10.705/2000, regulada pelo Decreto 46.655/2002",
+          "Lei 13.296/2008",
+          "LCE 939/2003"
+         ],
+         "correta": 1,
+         "explicacao": "ITCMD-SP: Lei 10.705/2000 e RITCMD (Decreto 46.655/2002)."
+        },
+        {
+         "pergunta": "Após a EC 132/2023, o ITCMD paulista deve ser:",
+         "alternativas": [
+          "regressivo",
+          "progressivo em razão do valor do quinhão, legado ou doação",
+          "fixo em 10% para todos",
+          "cobrado pela União"
+         ],
+         "correta": 1,
+         "explicacao": "Progressividade expressa na CF."
+        },
+        {
+         "pergunta": "A lei paulista do IPVA é a:",
+         "alternativas": [
+          "Lei 13.457/2009",
+          "Lei 10.705/2000",
+          "Lei 13.296/2008",
+          "Lei 6.374/1989"
+         ],
+         "correta": 2,
+         "explicacao": "IPVA-SP: Lei 13.296/2008 (RIPVA: Decreto 54.714/2009)."
+        }
+       ]
       }
      ]
     },
@@ -52503,7 +52831,7 @@
        "id": "sefaz-lta-tributos-estaduais",
        "nome": "Tributos Estaduais: ICMS, IPVA, ITCMD e IBS",
        "incidencia": "alta",
-       "resumo": "Os Estados e o DF instituem ICMS, IPVA e ITCMD e, com os Municípios, o IBS da reforma tributária. O ICMS é não cumulativo e seletivo em função da essencialidade, o IPVA incide sobre a propriedade de veículos automotores e o ITCMD sobre transmissões gratuitas e causa mortis, com alíquotas máximas fixadas pelo Senado.",
+       "resumo": "Os Estados e o DF instituem ICMS, IPVA e ITCMD e, com os Municípios, o IBS da reforma tributária. O ICMS é não cumulativo e pode ser seletivo em função da essencialidade (art. 155, §2º, III — faculdade, não obrigação), o IPVA incide sobre a propriedade de veículos automotores e o ITCMD sobre transmissões gratuitas e causa mortis, com alíquotas máximas fixadas pelo Senado.",
        "questoes": [
         {
          "pergunta": "São impostos de competência dos Estados e do DF:",
@@ -52528,7 +52856,7 @@
          "explicacao": "Artigo 155, parágrafo 1º, IV, da Constituição; o teto atual é de 8%."
         },
         {
-         "pergunta": "O ICMS deve ser seletivo:",
+         "pergunta": "O ICMS pode ser seletivo:",
          "alternativas": [
           "Em função da essencialidade das mercadorias e serviços, podendo sê-lo",
           "Em função da origem do produto",
@@ -53236,6 +53564,47 @@
          "explicacao": "Súmulas vinculantes e precedentes qualificados orientam a atuação administrativa e reduzem litígios."
         }
        ]
+      },
+      {
+       "id": "sefaz-lta-extra-devedor-contumaz-sp",
+       "nome": "Extra. Devedor contumaz e conformidade em SP (LCE 1.320/2018 e LC 225/2026)",
+       "incidencia": "alta",
+       "resumo": "Em São Paulo, a conformidade é estruturada pelo programa Nos Conformes (LCE 1.320/2018), que classifica contribuintes do ICMS por perfil de risco (A+ a E), com autorregularização e contrapartidas aos bem classificados e tratamento mais rigoroso aos de maior risco. A LC 225/2026 trouxe o conceito nacional de devedor contumaz (inadimplência substancial, reiterada e injustificada), admitindo que a legislação estadual própria fixe valores distintos para o critério substancial no âmbito estadual. Conformidade não é anistia: quem descumpre de forma contumaz perde benefícios e facilidades.",
+       "questoes": [
+        {
+         "pergunta": "O Nos Conformes (LCE 1.320/2018) classifica contribuintes do ICMS por:",
+         "alternativas": [
+          "porte do capital social apenas",
+          "perfil de risco, em categorias de A+ a E",
+          "número de funcionários",
+          "cidade da sede"
+         ],
+         "correta": 1,
+         "explicacao": "Classificação por risco/comportamento fiscal."
+        },
+        {
+         "pergunta": "Pela LC 225/2026, no âmbito estadual o critério de inadimplência substancial:",
+         "alternativas": [
+          "é sempre idêntico ao federal, sem exceção",
+          "pode ter valores distintos previstos em legislação estadual própria",
+          "não existe",
+          "depende de lei municipal"
+         ],
+         "correta": 1,
+         "explicacao": "A LC 225/2026 admite valores estaduais próprios."
+        },
+        {
+         "pergunta": "Contribuinte bem classificado no Nos Conformes pode receber:",
+         "alternativas": [
+          "isenção geral de ICMS",
+          "contrapartidas e facilidades de conformidade previstas em lei",
+          "dispensa de emitir nota fiscal",
+          "perdão automático de multas antigas"
+         ],
+         "correta": 1,
+         "explicacao": "Contrapartidas conforme a classificação, sem isenção geral."
+        }
+       ]
       }
      ]
     },
@@ -53541,7 +53910,7 @@
        "id": "sefaz-cac-lucros-nao-realizados-dividendos",
        "nome": "Lucros Não Realizados, Dividendos de Coligadas e Controladas e Demonstrações Separadas",
        "incidencia": "alta",
-       "resumo": "Lucros não realizados em transações entre investidora e investida são eliminados proporcionalmente à participação, até a realização com terceiros ou pelo consumo/depreciação do ativo. Dividendos de investimento avaliado por equivalência reduzem o saldo do investimento, e nas demonstrações separadas a controladora pode avaliar controladas ao custo, valor justo ou equivalência, conforme sua política.",
+       "resumo": "Lucros não realizados em transações entre investidora e investida são eliminados até a realização com terceiros ou pelo consumo/depreciação do ativo: na venda descendente (downstream, da controladora para a controlada), a eliminação é integral; na ascendente (upstream), é proporcional à participação. Dividendos de investimento avaliado por equivalência reduzem o saldo do investimento, e nas demonstrações separadas a controladora pode avaliar controladas ao custo, valor justo ou equivalência, conforme sua política.",
        "questoes": [
         {
          "pergunta": "Controladora vende mercadoria à controlada com lucro de R$ 60.000, ainda em estoque na controlada, participação de 80%. A eliminação do lucro não realizado na equivalência é de:",
@@ -53551,8 +53920,8 @@
           "R$ 48.000",
           "Zero"
          ],
-         "correta": 2,
-         "explicacao": "60.000 × 80% = 48.000 eliminados até a venda a terceiros."
+         "correta": 0,
+         "explicacao": "Venda downstream (controladora → controlada): elimina-se integralmente o lucro não realizado, R$ 60.000, sem limitar aos 80% de participação (ICPC 09). A eliminação proporcional é a da venda upstream."
         },
         {
          "pergunta": "Dividendo recebido de coligada avaliada por equivalência patrimonial:",
@@ -53664,7 +54033,7 @@
        "id": "sefaz-cac-subvencao-governamental",
        "nome": "Subvenção e Assistência Governamentais",
        "incidencia": "media",
-       "resumo": "Subvenção governamental é assistência do governo, em troca do cumprimento de condições, reconhecida quando houver segurança razoável de recebimento e de cumprimento das condições. Subvenção relacionada a ativo pode ser apresentada como receita diferida ou deduzida do valor contábil do ativo, e a relacionada a resultado é reconhecida no resultado nos períodos dos custos correspondentes.",
+       "resumo": "Subvenção governamental é assistência do governo, em troca do cumprimento de condições, reconhecida quando houver segurança razoável de recebimento e de cumprimento das condições. Subvenção relacionada a ativo pode ser apresentada como receita diferida ou deduzida do valor contábil do ativo, e a relacionada a resultado é reconhecida no resultado nos períodos dos custos correspondentes. No plano fiscal, a Lei 14.789/2023 alterou o regime das subvenções para investimento: acabou a exclusão integral anterior e passou a haver crédito fiscal de IRPJ nas condições legais.",
        "questoes": [
         {
          "pergunta": "Governo concede R$ 100.000 para compra de máquina de R$ 500.000 com vida útil de 10 anos, método da receita diferida. A receita anual da subvenção é:",
