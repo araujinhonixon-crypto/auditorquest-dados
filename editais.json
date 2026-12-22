@@ -1,5 +1,5 @@
 {
- "versaoDados": 8,
+ "versaoDados": 9,
  "atualizadoEm": "22/12/2026",
  "concursos": [
   {
@@ -45465,6 +45465,58 @@
          ],
          "correta": 1,
          "explicacao": "Lei 10.684/2003, art. 9º, §2º, com a ressalva da LC 225/2026 (arts. 49 a 54) para o devedor contumaz definitivo inscrito no Cadin."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-direito-penal-extra-sonegacao-prova-fraude-stj",
+       "nome": "Extra — Direito Penal: sonegação fiscal e prova da conduta fraudulenta (Lei nº 8.137/1990)",
+       "incidencia": "alta",
+       "resumo": "Extra de jurisprudência: nos crimes materiais da Lei nº 8.137/1990, a Súmula Vinculante 24 resolve o momento da tipificação — só após a constituição definitiva do crédito tributário. Isso não encerra a prova penal. Para condenar por sonegação, a acusação também precisa demonstrar, com elementos positivos, a conduta fraudulenta dolosa prevista no tipo, como omitir informação relevante, prestar declaração falsa, inserir elemento inexato em documento ou utilizar documento falso. O lançamento definitivo comprova a existência e o montante do crédito para fins tributários, mas, sozinho, não demonstra automaticamente quem agiu, com que intenção e por qual meio fraudulento. Da mesma forma, o silêncio ou a falta de comprovação pelo contribuinte no processo administrativo fiscal não substitui a prova da materialidade e da autoria no processo penal: o ônus acusatório não se inverte. Em síntese: lançamento definitivo é condição ligada à consumação/tipicidade temporal; prova positiva da fraude é exigência distinta para a condenação.",
+       "questoes": [
+        {
+         "pergunta": "Em processo por sonegação fiscal da Lei nº 8.137/1990, além do lançamento definitivo, a condenação exige:",
+         "alternativas": [
+          "Apenas a existência de débito tributário elevado",
+          "Prova de fatos positivos que demonstrem a conduta fraudulenta dolosa",
+          "Confissão do contribuinte no processo administrativo",
+          "Presunção absoluta decorrente da autuação fiscal"
+         ],
+         "correta": 1,
+         "explicacao": "O crédito definitivamente constituído não dispensa a demonstração da conduta típica fraudulenta e do dolo."
+        },
+        {
+         "pergunta": "Se o contribuinte não conseguiu comprovar sua versão no processo administrativo fiscal, isso, isoladamente:",
+         "alternativas": [
+          "Prova a materialidade do crime de sonegação",
+          "Inverte o ônus da prova no processo penal",
+          "Não basta para provar a fraude penal; a acusação deve produzir prova positiva",
+          "Dispensa a constituição definitiva do crédito"
+         ],
+         "correta": 2,
+         "explicacao": "A insuficiência defensiva na esfera administrativa não substitui a prova penal da materialidade, da autoria e do dolo."
+        },
+        {
+         "pergunta": "Qual é a diferença entre a Súmula Vinculante 24 e a exigência de prova da fraude?",
+         "alternativas": [
+          "A súmula trata do momento em que o crime material se tipifica; a prova da fraude diz respeito à demonstração da conduta dolosa",
+          "Ambas significam que o lançamento, sozinho, autoriza a condenação",
+          "A súmula elimina a necessidade de provar autoria",
+          "A prova da fraude torna desnecessário o lançamento definitivo"
+         ],
+         "correta": 0,
+         "explicacao": "São planos distintos: constituição definitiva do crédito e comprovação penal do comportamento fraudulento."
+        },
+        {
+         "pergunta": "Assinale a situação que melhor representa prova positiva de conduta fraudulenta:",
+         "alternativas": [
+          "Existir auto de infração com crédito tributário apurado",
+          "O contribuinte deixar de apresentar determinada comprovação administrativa",
+          "Haver divergência interpretativa razoável sobre a incidência do tributo",
+          "Demonstrar-se que foram emitidas notas fiscais falsas para ocultar operações tributáveis"
+         ],
+         "correta": 3,
+         "explicacao": "Notas falsas usadas para ocultar operações são fato positivo indicativo do meio fraudulento; débito, silêncio administrativo ou divergência interpretativa, isolados, não bastam."
         }
        ]
       },
