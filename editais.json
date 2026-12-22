@@ -1,5 +1,5 @@
 {
- "versaoDados": 4,
+ "versaoDados": 5,
  "atualizadoEm": "22/12/2026",
  "concursos": [
   {
@@ -858,7 +858,7 @@
        "resumo": "Acentuam-se proparoxítonas sempre; oxítonas terminadas em a, e, o, em, ens; paroxítonas terminadas em ditongo, l, r, x, n, ps etc.; e hiatos com i/u tônicos. O Acordo eliminou acentos de ditongos abertos 'ei/oi' em paroxítonas (ideia, assembleia) e do 'u' de 'gue/qui' (arguir). Crase não é acento, é fusão de vogais.",
        "questoes": [
         {
-         "pergunta": "A palavra corretamente acentuada é:",
+         "pergunta": "A palavra grafada corretamente é:",
          "alternativas": [
           "ideia",
           "idéa",
@@ -18398,7 +18398,7 @@
        "id": "rfb-dir-tributario-19",
        "nome": "19. Processo Administrativo Fiscal (Decreto nº 70.235/1972)",
        "incidencia": "alta",
-       "resumo": "O PAF federal, regido pelo Decreto 70.235/1972, compreende a fase litigiosa instaurada pela impugnação tempestiva (20 dias úteis da ciência do auto de infração ou notificação, conforme a LC 227/2026 que alterou o art. 15 do Decreto 70.235/1972), que suspende a exigibilidade e instaura o contraditório perante as Delegacias de Julgamento da RFB (DRJ), com recurso voluntário ao CARF em 30 dias e, cabível, recurso especial à Câmara Superior por divergência jurisprudencial. Não se exige depósito ou arrolamento prévio para recorrer (Súmula Vinculante 21). Decisões definitivas favoráveis ao contribuinte não podem ser revistas judicialmente pela Fazenda; o processo rege-se por princípios como verdade material, informalismo moderado, oficialidade e ampla defesa.",
+       "resumo": "O PAF federal, regido pelo Decreto 70.235/1972, compreende a fase litigiosa instaurada pela impugnação tempestiva (20 dias úteis da ciência do auto de infração ou notificação, conforme a LC 227/2026 que alterou o art. 15 do Decreto 70.235/1972), que suspende a exigibilidade e instaura o contraditório perante as Delegacias de Julgamento da RFB (DRJ), com recurso voluntário ao CARF em 20 dias úteis (art. 33 do Decreto 70.235/1972, na redação da LC 227/2026) e, cabível, recurso especial à Câmara Superior, por divergência jurisprudencial, em 15 dias. Os prazos do processo administrativo fiscal ficam suspensos no recesso de 20 de dezembro a 20 de janeiro. Não se exige depósito ou arrolamento prévio para recorrer (Súmula Vinculante 21). Decisões definitivas favoráveis ao contribuinte não podem ser revistas judicialmente pela Fazenda; o processo rege-se por princípios como verdade material, informalismo moderado, oficialidade e ampla defesa.",
        "questoes": [
         {
          "pergunta": "O prazo para impugnar auto de infração federal é de:",
@@ -18439,7 +18439,7 @@
        "id": "rfb-dir-tributario-20",
        "nome": "20. Ilícito tributário: ilícito administrativo tributário, ilícito penal tributário e crimes contra a ordem tributária (Lei nº 8.137/1990 e Lei nº 4.729/1965)",
        "incidencia": "alta",
-       "resumo": "O ilícito administrativo tributário é a infração à legislação tributária punida com multa, independentemente, em regra, de dolo; o ilícito penal tributário é o crime contra a ordem tributária, tipificado principalmente na Lei 8.137/1990 (sonegação, fraude, conluio, apropriação indébita tributária e descaminho), tendo a Lei 4.729/1965, antiga lei de sonegação fiscal, sido em grande parte revogada. Nos crimes materiais contra a ordem tributária, exige-se lançamento definitivo para consumação (Súmula Vinculante 24), e o pagamento integral do débito extingue a punibilidade, enquanto o parcelamento a suspende. A apropriação indébita de contribuição previdenciária é crime do art. 168-A do Código Penal.",
+       "resumo": "O ilícito administrativo tributário é a infração à legislação tributária punida com multa, independentemente, em regra, de dolo; o ilícito penal tributário é o crime contra a ordem tributária, tipificado principalmente na Lei 8.137/1990 (sonegação, fraude, conluio, apropriação indébita tributária e descaminho), tendo a Lei 4.729/1965, antiga lei de sonegação fiscal, sido em grande parte revogada. Nos crimes materiais contra a ordem tributária, exige-se lançamento definitivo para consumação (Súmula Vinculante 24), e o pagamento integral do débito extingue a punibilidade, enquanto o parcelamento a suspende — ressalvado o devedor contumaz definitivo inscrito no Cadin, para quem o pagamento não produz esse efeito extintivo (LC 225/2026, arts. 49 a 54). A apropriação indébita de contribuição previdenciária é crime do art. 168-A do Código Penal.",
        "questoes": [
         {
          "pergunta": "Segundo a Súmula Vinculante 24, crime material contra a ordem tributária só se tipifica:",
@@ -18456,12 +18456,12 @@
          "pergunta": "O pagamento integral do débito tributário, nos crimes da Lei 8.137/1990:",
          "alternativas": [
           "não afeta a punibilidade",
-          "extingue a punibilidade, nos termos da legislação vigente",
+          "extingue a punibilidade, ressalvado o devedor contumaz definitivo inscrito no Cadin",
           "apenas reduz a multa administrativa",
           "depende de perdão judicial"
          ],
          "correta": 1,
-         "explicacao": "Lei 10.684/2003, art. 9º, §2º, e Lei 12.382/2011."
+         "explicacao": "Lei 10.684/2003, art. 9º, §2º, e Lei 12.382/2011, com a ressalva da LC 225/2026 (arts. 49 a 54): o pagamento não extingue a punibilidade do devedor contumaz definitivo inscrito no Cadin."
         },
         {
          "pergunta": "Deixar de recolher contribuição previdenciária descontada dos empregados configura:",
@@ -18685,7 +18685,7 @@
        "id": "rfb-dir-tributario-extra-lc225-devedor",
        "nome": "Extra. Devedor contumaz na LC 225/2026: critérios, processo e medidas",
        "incidencia": "alta",
-       "resumo": "Na LC 225/2026 (Código de Defesa do Contribuinte), devedor contumaz é quem tem inadimplência substancial, reiterada e injustificada. No âmbito federal, substancial envolve créditos irregulares de pelo menos R$ 15 milhões e acima de 100% do patrimônio conhecido; reiterada é manter créditos irregulares em 4 períodos de apuração consecutivos ou 6 alternados em 12 meses. A caracterização exige processo administrativo com notificação prévia e prazo de 30 dias para defesa/pagamento/negociação. As medidas incluem impedimento de benefícios fiscais, de participar de licitações e de formalizar vínculos com a administração, além de inaptidão cadastral; pagamento integral encerra e negociação integral adimplida suspende o procedimento.",
+       "resumo": "Na LC 225/2026 (Código de Defesa do Contribuinte), devedor contumaz é quem tem inadimplência substancial, reiterada e injustificada. No âmbito federal, substancial envolve créditos irregulares de pelo menos R$ 15 milhões e acima de 100% do patrimônio conhecido; reiterada é manter créditos irregulares em 4 períodos de apuração consecutivos ou 6 alternados em 12 meses. A caracterização exige processo administrativo com notificação prévia e prazo de 30 dias para defesa/pagamento/negociação; a defesa tempestiva tem efeito suspensivo, salvo hipótese de fraude, e a ausência de defesa configura revelia, seguindo o processo. Da decisão que caracteriza o devedor contumaz cabe recurso em 10 dias, e o caracterizado fica impedido, inclusive, de requerer recuperação judicial. As medidas incluem impedimento de benefícios fiscais, de participar de licitações e de formalizar vínculos com a administração, além de inaptidão cadastral; pagamento integral encerra e negociação integral adimplida suspende o procedimento.",
        "questoes": [
         {
          "pergunta": "No âmbito federal, a inadimplência substancial do devedor contumaz (LC 225/2026) exige créditos irregulares:",
@@ -18718,7 +18718,7 @@
           "isenção de todos os tributos futuros"
          ],
          "correta": 0,
-         "explicacao": "Medidas do art. 13 da LC 225/2026, aplicadas isolada ou cumulativamente."
+         "explicacao": "Medidas do art. 13 da LC 225/2026, isoladas ou cumulativas, incluído o impedimento de requerer recuperação judicial. No processo, a defesa tem efeito suspensivo salvo fraude, a revelia não o paralisa e o recurso é em 10 dias."
         }
        ]
       },
@@ -18726,7 +18726,7 @@
        "id": "rfb-dir-tributario-extra-lc225-conformidade",
        "nome": "Extra. Programas de conformidade da LC 225/2026 (Confia, Sintonia e OEA)",
        "incidencia": "alta",
-       "resumo": "A LC 225/2026 estrutura a conformidade cooperativa: o Confia é programa de adesão voluntária de pessoas jurídicas, baseado em boa-fé, transparência e relação de confiança com a RFB, com autorregularização; o Sintonia estimula o cumprimento das obrigações e classifica contribuintes pelo comportamento fiscal, com contrapartidas aos bem classificados; o OEA (Operador Econômico Autorizado) é o programa aduaneiro de conformidade. A lógica comum é prevenir o litígio: orientar, permitir autorregularizar e só então autuar, sem afastar a fiscalização de quem descumpre.",
+       "resumo": "A LC 225/2026 estrutura a conformidade cooperativa: o Confia é programa de adesão voluntária de pessoas jurídicas, baseado em boa-fé, transparência e relação de confiança com a RFB, com autorregularização; o Sintonia estimula o cumprimento das obrigações e classifica contribuintes pelo comportamento fiscal, com contrapartidas aos bem classificados; o OEA (Operador Econômico Autorizado) é o programa aduaneiro de conformidade. Os programas conferem selos de conformidade aos participantes bem avaliados, e o bom desempenho no Sintonia pode gerar bônus de adimplência aproveitável na CSLL. A lógica comum é prevenir o litígio: orientar, permitir autorregularizar e só então autuar, sem afastar a fiscalização de quem descumpre. As regras dos programas de conformidade têm vigência após 90 dias da publicação da LC 225/2026.",
        "questoes": [
         {
          "pergunta": "O Confia, na LC 225/2026, caracteriza-se por:",
@@ -18748,7 +18748,7 @@
           "substituir o CARF"
          ],
          "correta": 2,
-         "explicacao": "Sintonia classifica e incentiva bons pagadores/cooperativos."
+         "explicacao": "Sintonia classifica e incentiva bons pagadores/cooperativos, com selo de conformidade e bônus de adimplência relacionado à CSLL; vigência dos programas após 90 dias."
         },
         {
          "pergunta": "O OEA relaciona-se, sobretudo, a:",
@@ -18767,7 +18767,7 @@
        "id": "rfb-dir-tributario-extra-itcmd-ipva-reforma",
        "nome": "Extra. ITCMD e IPVA após a reforma (EC 132/2023 e LC 227/2026)",
        "incidencia": "alta",
-       "resumo": "Após a EC 132/2023, o ITCMD é expressamente progressivo em razão do valor do quinhão, do legado ou da doação, com alíquotas máximas do Senado; a competência é do Estado/DF do domicílio do de cujus ou doador, ou da situação do bem imóvel, e os casos com elemento de estraneidade (herança/doação no exterior) são regulados pela LC 227/2026. O IPVA passou a alcançar também aeronaves e embarcações (com exceções constitucionais, como aeronaves de serviços aéreos e embarcações de transporte aquaviário de carga/passageiros e pesca), podendo ter alíquotas diferenciadas por tipo, valor, utilização e impacto ambiental.",
+       "resumo": "Após a EC 132/2023, a Constituição impõe ITCMD progressivo em razão do valor do quinhão, do legado ou da doação, com alíquotas máximas do Senado, e a LC 227/2026 disciplina a competência e os casos com elemento de estraneidade: imóvel, pelo Estado/DF de sua situação; bens móveis, títulos e créditos, pelo domicílio do de cujus ou do doador; se o transmitente estiver no exterior, pelo domicílio do sucessor ou donatário (arts. 158 e 159 da LC 227/2026). Atenção à eficácia prática: CF e LC impõem/autorizam, mas não cobram por si — em São Paulo o ITCMD segue, por ora, com alíquota única de 4%, até lei estadual que institua a progressividade, respeitada a anterioridade. O mesmo vale para o IPVA: a EC 132/2023 autorizou alcançar aeronaves e embarcações (com exceções constitucionais, como aeronaves de serviços aéreos e embarcações de transporte aquaviário de carga/passageiros e de pesca), com alíquotas diferenciáveis por tipo, valor, utilização e impacto ambiental, mas em SP ainda não há IPVA sobre aeronaves e embarcações, pois falta lei estadual, que ainda deverá observar a anterioridade. Já a EC 137/2025 criou imunidade de IPVA para veículos terrestres de passageiros, caminhonetes e mistos com 20 anos ou mais de fabricação, exceto micro-ônibus, ônibus, reboques e semirreboques.",
        "questoes": [
         {
          "pergunta": "Após a EC 132/2023, o ITCMD:",
@@ -18778,7 +18778,7 @@
           "tem alíquota única nacional"
          ],
          "correta": 1,
-         "explicacao": "Art. 155, §1º, VI, da CF: progressividade expressa."
+         "explicacao": "Art. 155, §1º, VI, da CF impõe a progressividade, mas a cobrança depende de lei estadual: em SP, por ora, segue a alíquota única de 4%."
         },
         {
          "pergunta": "Herança com elemento de estraneidade (bens/de cujus no exterior), para o ITCMD, é regulada por:",
@@ -18789,10 +18789,10 @@
           "resolução do CONFAZ apenas"
          ],
          "correta": 2,
-         "explicacao": "A LC 227/2026 disciplina o ITCMD com elemento exterior."
+         "explicacao": "A LC 227/2026 (arts. 158 e 159) fixa a competência: imóvel pela situação; móveis, títulos e créditos pelo domicílio do de cujus/doador; transmitente no exterior, pelo domicílio do sucessor/donatário. A cobrança ainda exige lei estadual e anterioridade."
         },
         {
-         "pergunta": "Com a reforma, o IPVA passou a alcançar, em regra, também:",
+         "pergunta": "Com a reforma, a Constituição passou a autorizar o IPVA também sobre:",
          "alternativas": [
           "bicicletas",
           "aeronaves e embarcações, ressalvadas exceções constitucionais",
@@ -18800,7 +18800,7 @@
           "aplicações financeiras"
          ],
          "correta": 1,
-         "explicacao": "EC 132/2023 ampliou o IPVA para aeronaves e embarcações, com exceções."
+         "explicacao": "A EC 132/2023 autorizou IPVA sobre aeronaves e embarcações, com exceções, mas a cobrança depende de lei estadual e anterioridade — em SP ainda não é cobrado. E a EC 137/2025 imuniza veículos terrestres de passageiros, caminhonetes e mistos com 20+ anos (exceto micro-ônibus, ônibus, reboques e semirreboques)."
         }
        ]
       }
@@ -20507,7 +20507,7 @@
        "id": "rfb-leg-tributaria-1-3-3",
        "nome": "1.3.3. Base de Cálculo (IRPF)",
        "incidencia": "alta",
-       "resumo": "A base de cálculo mensal do IRPF é o rendimento bruto menos as deduções admitidas, como contribuição previdenciária oficial, dependentes e pensão alimentícia judicial, aplicando-se a tabela progressiva com alíquotas de 0% a 27,5%. Desde 2026, a Lei nº 15.270/2025 ampliou a isenção para rendimentos mensais de até R$ 5.000, com redução gradual do imposto até R$ 7.350. No ajuste anual, somam-se os rendimentos tributáveis do ano e deduzem-se despesas como saúde e educação, nos limites legais.",
+       "resumo": "A base de cálculo mensal do IRPF é o rendimento bruto menos as deduções admitidas, como contribuição previdenciária oficial, dependentes e pensão alimentícia judicial, aplicando-se a tabela progressiva com alíquotas de 0% a 27,5%. Desde 2026, a Lei nº 15.270/2025 criou redução que zera o imposto (redução a zero, não isenção) para rendimentos mensais de até R$ 5.000 (R$ 60.000/ano), com redução gradual até R$ 7.350/mês (R$ 88.200/ano); em contrapartida, há tributação mínima para rendas anuais acima de R$ 600 mil, até 10% a partir de R$ 1,2 milhão, e retenção de 10% sobre dividendos acima de R$ 50 mil/mês da mesma PJ para a mesma PF. No ajuste anual, somam-se os rendimentos tributáveis do ano e deduzem-se despesas como saúde e educação, nos limites legais.",
        "questoes": [
         {
          "pergunta": "A alíquota máxima da tabela progressiva mensal do IRPF é de:",
@@ -20534,13 +20534,13 @@
         {
          "pergunta": "Pela Lei nº 15.270/2025, vigente a partir de 2026, rendimentos mensais de até R$ 5.000:",
          "alternativas": [
-          "ficam isentos do IRPF, com redução gradual do imposto para rendas até R$ 7.350",
+          "têm o imposto reduzido a zero (não é isenção), com redução gradual até R$ 7.350",
           "passam a ser tributados a 10% na fonte",
           "são tributados apenas no ajuste anual",
-          "perdem a isenção e entram na faixa de 7,5%"
+          "perdem a redução e entram integralmente na faixa de 7,5%"
          ],
          "correta": 0,
-         "explicacao": "A reforma do IRPF zerou o imposto até R$ 5.000 mensais e criou redução decrescente até R$ 7.350."
+         "explicacao": "A Lei 15.270/2025 reduz a zero o imposto até R$ 5.000/mês (R$ 60 mil/ano) — redução, não isenção —, com redução decrescente até R$ 7.350/mês (R$ 88.200/ano)."
         }
        ]
       },
@@ -24318,20 +24318,20 @@
       },
       {
        "id": "rfb-leg-tributaria-extra-lei-15270-altas-rendas",
-       "nome": "Extra. Lei 15.270/2025: isenção até R$ 5 mil e tributação de altas rendas/dividendos",
+       "nome": "Extra. Lei 15.270/2025: redução a zero até R$ 5 mil e tributação de altas rendas/dividendos",
        "incidencia": "alta",
-       "resumo": "A Lei 15.270/2025, vigente a partir de 2026, ampliou a isenção do IRPF para rendimentos mensais de até R$ 5.000, com redução gradual do imposto até R$ 7.350, e criou a tributação mínima de altas rendas: quem recebe rendimentos elevados no ano (incluídos dividendos, antes isentos) fica sujeito a alíquota efetiva mínima progressiva, com retenção na fonte sobre dividendos mensais elevados pagos pela mesma pessoa jurídica, compensável no ajuste anual. A lógica é compensar a desoneração da base com contribuição de quem tem renda muito alta.",
+       "resumo": "A Lei 15.270/2025, vigente a partir de 2026, criou uma redução do IRPF que zera o imposto (redução a zero, não isenção) para rendimentos mensais de até R$ 5.000 (R$ 60.000 no ano), com redução gradual e decrescente para rendas mensais de até R$ 7.350 (R$ 88.200 no ano). Em contrapartida, instituiu a tributação mínima de altas rendas: quem recebe mais de R$ 600 mil no ano (incluídos dividendos, antes isentos) fica sujeito a alíquota efetiva mínima progressiva, que chega a 10% para rendas anuais de R$ 1,2 milhão ou mais. Dividendos pagos por uma mesma pessoa jurídica a uma mesma pessoa física acima de R$ 50 mil no mês sofrem retenção na fonte de 10%, compensável no ajuste anual da tributação mínima.",
        "questoes": [
         {
          "pergunta": "Pela Lei 15.270/2025, a partir de 2026 rendimentos mensais de até R$ 5.000:",
          "alternativas": [
           "pagam 27,5%",
-          "ficam isentos do IRPF, com redução gradual até R$ 7.350",
+          "têm o imposto reduzido a zero (não é isenção), com redução gradual até R$ 7.350",
           "são tributados só na fonte a 15%",
           "perdem todas as deduções"
          ],
          "correta": 1,
-         "explicacao": "Isenção ampliada com faixa de redução gradual."
+         "explicacao": "É redução a zero do imposto até R$ 5.000/mês (R$ 60 mil/ano), com redução decrescente até R$ 7.350/mês (R$ 88.200/ano) — tecnicamente, não é isenção."
         },
         {
          "pergunta": "A tributação de altas rendas da Lei 15.270/2025 alcança, entre outros:",
@@ -24342,7 +24342,7 @@
           "apenas aluguéis comerciais"
          ],
          "correta": 1,
-         "explicacao": "Dividendos entram no cálculo da alíquota efetiva mínima de altas rendas."
+         "explicacao": "Dividendos entram na tributação mínima de quem recebe mais de R$ 600 mil/ano, com alíquota efetiva mínima progressiva até 10% a partir de R$ 1,2 milhão/ano."
         },
         {
          "pergunta": "A retenção na fonte sobre dividendos elevados, na Lei 15.270/2025, é:",
@@ -24353,7 +24353,7 @@
           "contribuição previdenciária"
          ],
          "correta": 1,
-         "explicacao": "Retenção antecipa o imposto mínimo anual."
+         "explicacao": "Retenção de 10% sobre dividendos acima de R$ 50 mil/mês pagos pela mesma PJ à mesma PF, como antecipação compensável no ajuste anual."
         }
        ]
       },
@@ -24361,7 +24361,7 @@
        "id": "rfb-leg-tributaria-extra-lei-15079-pilar2",
        "nome": "Extra. Lei 15.079/2024: tributação mínima global (Pilar 2 da OCDE)",
        "incidencia": "media",
-       "resumo": "A Lei 15.079/2024 internalizou o Pilar 2 (regras GloBE da OCDE): grupos multinacionais de grande porte (receita consolidada anual elevada, no padrão internacional de 750 milhões de euros) devem pagar tributação efetiva mínima de 15% sobre o lucro em cada jurisdição. No Brasil, o mecanismo é um adicional da CSLL sobre o lucro de entidades brasileiras do grupo quando a alíquota efetiva local ficar abaixo de 15%, evitando que outro país cobre a diferença. Não é imposto novo sobre pequenas empresas nem sobre pessoa física.",
+       "resumo": "A Lei 15.079/2024 internalizou o Pilar 2 (regras GloBE da OCDE), com vigência a partir de 2025: grupos multinacionais com receita consolidada anual de pelo menos 750 milhões de euros em pelo menos 2 dos 4 anos anteriores devem pagar tributação efetiva mínima de 15% sobre o lucro excedente em cada jurisdição. No Brasil, o mecanismo é um adicional da CSLL sobre o lucro excedente das entidades brasileiras do grupo quando a alíquota efetiva local ficar abaixo de 15%, evitando que outro país cobre a diferença. Não é imposto novo sobre pequenas empresas nem sobre pessoa física.",
        "questoes": [
         {
          "pergunta": "O Pilar 2 internalizado pela Lei 15.079/2024 busca assegurar tributação efetiva mínima de:",
@@ -24372,7 +24372,7 @@
           "0% para exportadoras"
          ],
          "correta": 1,
-         "explicacao": "Padrão GloBE/OCDE: mínimo global de 15%."
+         "explicacao": "Padrão GloBE/OCDE: mínimo global de 15% sobre o lucro excedente, com vigência no Brasil a partir de 2025."
         },
         {
          "pergunta": "No Brasil, a cobrança complementar do Pilar 2 dá-se por:",
@@ -24383,7 +24383,7 @@
           "aumento do IOF de pessoa física"
          ],
          "correta": 0,
-         "explicacao": "Adicional da CSLL quando a efetiva local é inferior a 15%."
+         "explicacao": "Adicional da CSLL sobre o lucro excedente quando a alíquota efetiva local é inferior a 15%."
         },
         {
          "pergunta": "O Pilar 2 alcança, em regra:",
@@ -24394,7 +24394,7 @@
           "somente bancos estatais"
          ],
          "correta": 2,
-         "explicacao": "Escopo: grandes grupos multinacionais (padrão de 750 milhões de euros de receita)."
+         "explicacao": "Escopo: grupos com receita consolidada de pelo menos 750 milhões de euros em pelo menos 2 dos 4 anos anteriores."
         }
        ]
       },
@@ -24402,7 +24402,7 @@
        "id": "rfb-leg-tributaria-extra-reforma-transicao-regimes",
        "nome": "Extra. Reforma tributária: transição e regimes específicos (EC 132/2023 e LC 214/2025)",
        "incidencia": "alta",
-       "resumo": "A transição da EC 132/2023/LC 214/2025 vai de 2026 (ano de teste de CBS/IBS, com alíquotas reduzidas compensáveis) a 2027 (CBS plena, extinção de PIS/Cofins e IPI residual), com redução gradual de ICMS/ISS de 2029 a 2032 e IBS pleno em 2033. A LC 214/2025 prevê regimes específicos/diferenciados apenas nas hipóteses constitucionais, como combustíveis (monofásico), serviços financeiros, planos de assistência à saúde, operações com imóveis, sociedades cooperativas, bares/restaurantes e transporte coletivo, além de cesta básica nacional com alíquota zero e cashback para famílias de baixa renda.",
+       "resumo": "A transição da EC 132/2023/LC 214/2025 vai de 2026, ano de teste com CBS de 0,9% e IBS de 0,1% — em 2026 há dispensa do recolhimento para quem cumprir as obrigações acessórias —, a 2027, com a CBS plena (alíquota reduzida de 0,1 ponto percentual em 2027 e 2028) e IBS de 0,1% (0,05% estadual + 0,05% municipal), e a extinção de PIS/Cofins. O IPI não é extinto: suas alíquotas são reduzidas a zero, exceto para produtos da Zona Franca de Manaus e na hipótese do Imposto Seletivo (EC 143/2026). ICMS e ISS são reduzidos gradualmente de 2029 a 2032 e extintos em 2033, com o IBS pleno. A LC 214/2025 prevê regimes específicos/diferenciados apenas nas hipóteses constitucionais, como combustíveis (monofásico), serviços financeiros, planos de assistência à saúde, operações com imóveis, sociedades cooperativas, bares/restaurantes e transporte coletivo, além de cesta básica nacional com alíquota zero e cashback para famílias de baixa renda.",
        "questoes": [
         {
          "pergunta": "Na transição da reforma, 2026 é:",
@@ -24413,7 +24413,7 @@
           "ano de vigência plena do IBS"
          ],
          "correta": 1,
-         "explicacao": "2026: teste; 2027: CBS plena; 2033: IBS pleno."
+         "explicacao": "2026 é ano de teste: CBS de 0,9% e IBS de 0,1%, com dispensa do recolhimento para quem cumprir as obrigações acessórias. Em 2027 e 2028 a CBS tem redução de 0,1 ponto percentual e o IBS é de 0,05% + 0,05%; o IPI não é extinto (alíquota zero, exceto ZFM e Imposto Seletivo da EC 143/2026)."
         },
         {
          "pergunta": "São exemplos de regimes específicos da LC 214/2025:",
@@ -24436,6 +24436,47 @@
          ],
          "correta": 2,
          "explicacao": "Redução 2029-2032 e extinção em 2033."
+        }
+       ]
+      },
+      {
+       "id": "rfb-leg-tributaria-extra-lc224-2025-beneficios",
+       "nome": "Extra. LC 224/2025: redução de benefícios fiscais federais",
+       "incidencia": "alta",
+       "resumo": "A LC 224/2025 promove um corte linear de 10% nos benefícios fiscais federais (isenções, reduções de alíquota/base, créditos presumidos e regimes favorecidos), com exceções constitucionais e legais, e fixa teto de 2% do PIB para os gastos tributários da União, com mecanismos de controle e transparência quando o limite é superado. No lucro presumido, os percentuais de presunção são majorados em 10%, elevando a base do IRPJ e da CSLL das empresas optantes. E a retenção na fonte sobre juros sobre capital próprio (JCP) passa a 17,5%. A lógica é reduzir renúncias e recompor a arrecadação sem criar tributo novo.",
+       "questoes": [
+        {
+         "pergunta": "A LC 224/2025, quanto aos benefícios fiscais federais, promove:",
+         "alternativas": [
+          "aumento linear de 10% de todos os benefícios",
+          "redução linear de 10% dos benefícios, ressalvadas exceções legais e constitucionais",
+          "extinção imediata do Simples Nacional",
+          "isenção geral do imposto de renda"
+         ],
+         "correta": 1,
+         "explicacao": "Corte linear de 10% nas renúncias federais, com exceções previstas."
+        },
+        {
+         "pergunta": "O teto fixado pela LC 224/2025 para os gastos tributários da União é de:",
+         "alternativas": [
+          "2% do PIB",
+          "10% do PIB",
+          "50% da receita corrente líquida",
+          "não há teto"
+         ],
+         "correta": 0,
+         "explicacao": "Gastos tributários limitados a 2% do PIB, com controle e transparência."
+        },
+        {
+         "pergunta": "Entre as medidas da LC 224/2025 estão:",
+         "alternativas": [
+          "redução dos percentuais do lucro presumido e JCP a 5%",
+          "majoração de 10% dos percentuais de presunção do lucro presumido e retenção de 17,5% sobre JCP",
+          "alíquota zero de IRPJ para todas as empresas",
+          "extinção da CSLL"
+         ],
+         "correta": 1,
+         "explicacao": "Lucro presumido com presunção majorada em 10% e JCP retido a 17,5%."
         }
        ]
       }
@@ -31015,7 +31056,7 @@
        "id": "sefaz-portugues-redacao-reorganizacao",
        "nome": "Redação: organização e reorganização de orações e períodos",
        "incidencia": "media",
-       "resumo": "Reorganizar períodos muda ordem de termos e orações sem alterar o sentido nem quebrar a gramática. Adjuntos adverbiais deslocados pedem vírgula, e pronomes devem continuar referindo-se claramente ao antecedente.",
+       "resumo": "Reorganizar períodos muda ordem de termos e orações sem alterar o sentido nem quebrar a gramática. Adjuntos adverbiais deslocados pedem vírgula, e pronomes devem continuar referindo-se claramente ao antecedente. Na redação oficial, reescrever exige ainda clareza, concisão, impessoalidade, formalidade e padrão culto: frases curtas, ordem direta quando possível, sem coloquialismo, sem ambiguidade e sem mudar o conteúdo do ato.",
        "questoes": [
         {
          "pergunta": "Reorganização correta de 'Ontem, a equipe entregou o relatório' é:",
@@ -31049,6 +31090,17 @@
          ],
          "correta": 1,
          "explicacao": "Só antes do sujeito restringe quem; antes do verbo, restringe a ação."
+        },
+        {
+         "pergunta": "Reescrita adequada, em redação oficial, de 'A gente vai tá enviando o documento pra vocês amanhã' é:",
+         "alternativas": [
+          "Estaremos encaminhando o documento amanhã",
+          "Encaminharemos o documento amanhã",
+          "A gente encaminha o documento amanhã, tá?",
+          "O documento vai ser enviado pela gente amanhã"
+         ],
+         "correta": 1,
+         "explicacao": "Impessoalidade, concisão e padrão culto: futuro simples, sem coloquialismo nem gerundismo."
         }
        ],
        "compartilhado": "comp-009"
@@ -31057,7 +31109,7 @@
        "id": "sefaz-portugues-redacao-equivalencia",
        "nome": "Redação: equivalência e transformação de estruturas",
        "incidencia": "alta",
-       "resumo": "Transformar estruturas preserva sentido com outra forma: ativa vira passiva, discurso direto vira indireto e oração reduzida vira desenvolvida. A equivalência falha se mudarem tempo, agente, negação ou alcance de advérbios como 'só' e 'quase'.",
+       "resumo": "Transformar estruturas preserva sentido com outra forma: ativa vira passiva, discurso direto vira indireto e oração reduzida vira desenvolvida. A equivalência falha se mudarem tempo, agente, negação ou alcance de advérbios como 'só' e 'quase'. Em textos oficiais, a reescrita equivalente deve preservar agente, prazo, condição e alcance das normas citadas: trocar 'deverá' por 'poderá', por exemplo, muda obrigação em faculdade e quebra a equivalência.",
        "questoes": [
         {
          "pergunta": "Equivalente a 'A diretora assinou o ato' é:",
@@ -44972,7 +45024,7 @@
        "id": "sefaz-direitos-penal-crimes-ordem-tributaria-8137",
        "nome": "Direito Penal — Lei Federal nº 8.137/1990: crimes contra a ordem tributária",
        "incidencia": "alta",
-       "resumo": "A Lei 8.137/1990 define crimes contra a ordem tributária praticados por particulares e por funcionários públicos. Suprimir ou reduzir tributo mediante omissão de informação, declaração falsa, falsificação de documento fiscal ou não fornecimento de nota fiscal, entre outras condutas, é crime material: consuma-se, em regra, com a constituição definitiva do crédito tributário (Súmula Vinculante 24). O pagamento integral do débito, nos termos legais, extingue a punibilidade.",
+       "resumo": "A Lei 8.137/1990 define crimes contra a ordem tributária praticados por particulares e por funcionários públicos. Suprimir ou reduzir tributo mediante omissão de informação, declaração falsa, falsificação de documento fiscal ou não fornecimento de nota fiscal, entre outras condutas, é crime material: consuma-se, em regra, com a constituição definitiva do crédito tributário (Súmula Vinculante 24). O pagamento integral do débito, nos termos legais, extingue a punibilidade, ressalvado o devedor contumaz definitivo inscrito no Cadin (LC 225/2026, arts. 49 a 54).",
        "questoes": [
         {
          "pergunta": "Nos crimes materiais contra a ordem tributária, a consumação ocorre, em regra:",
@@ -45000,12 +45052,12 @@
          "pergunta": "O pagamento integral do débito tributário, nos termos da lei:",
          "alternativas": [
           "Não produz qualquer efeito penal",
-          "Extingue a punibilidade do crime contra a ordem tributária",
+          "Extingue a punibilidade, ressalvado o devedor contumaz definitivo inscrito no Cadin",
           "Apenas reduz a pena pela metade, sempre",
           "Exige confissão de outros crimes"
          ],
          "correta": 1,
-         "explicacao": "Lei 10.684/2003, art. 9º, §2º, e jurisprudência consolidada."
+         "explicacao": "Lei 10.684/2003, art. 9º, §2º, com a ressalva da LC 225/2026 (arts. 49 a 54) para o devedor contumaz definitivo inscrito no Cadin."
         }
        ]
       },
@@ -45474,7 +45526,7 @@
        "id": "sefaz-direito-tributario-emprestimo-compulsorio",
        "nome": "Empréstimo compulsório",
        "incidencia": "media",
-       "resumo": "Só a União pode instituí-lo, por lei complementar, para despesas extraordinárias de calamidade/guerra ou investimento público urgente e de relevante interesse nacional (art. 148). É restituível, e a aplicação dos recursos é vinculada à despesa que o fundamentou. Não se confunde com imposto por ser, em tese, devolvido.",
+       "resumo": "Só a União pode instituí-lo, por lei complementar, para despesas extraordinárias de calamidade/guerra ou investimento público urgente e de relevante interesse nacional (art. 148). É restituível, e a aplicação dos recursos é vinculada à despesa que o fundamentou. Na hipótese de investimento público urgente (art. 148, II), aplicam-se a anterioridade anual e a nonagesimal; já calamidade e guerra (art. 148, I) excepcionam ambas. Não se confunde com imposto por ser, em tese, devolvido.",
        "questoes": [
         {
          "pergunta": "Empréstimo compulsório exige:",
@@ -45496,7 +45548,7 @@
           "Investimento público urgente e de relevante interesse nacional"
          ],
          "correta": 3,
-         "explicacao": "Art. 148, II, observada a anterioridade do art. 150, III, b."
+         "explicacao": "Art. 148, II, da CF, observadas a anterioridade anual (art. 150, III, b) e a nonagesimal (art. 150, III, c)."
         },
         {
          "pergunta": "Característica que o distingue do imposto:",
@@ -47756,7 +47808,7 @@
        "id": "sefaz-legislacao-tributaria-lei-13296-2008",
        "nome": "Lei estadual paulista nº 13.296/2008 (IPVA)",
        "incidencia": "alta",
-       "resumo": "Disciplina o IPVA paulista sobre propriedade de veículo automotor, com alíquota de 4% para automóveis de passeio e percentuais menores para outros veículos, base no valor venal e isenções como táxi e pessoa com deficiência nos termos legais. Metade da arrecadação pertence ao município do licenciamento. Fato gerador anual ocorre, em regra, em 1º de janeiro para veículo usado.",
+       "resumo": "Disciplina o IPVA paulista sobre propriedade de veículo automotor, com alíquota de 4% para automóveis de passeio e percentuais menores para outros veículos, base no valor venal e isenções como táxi e pessoa com deficiência nos termos legais. Metade da arrecadação pertence ao município do licenciamento. Fato gerador anual ocorre, em regra, em 1º de janeiro para veículo usado. A EC 137/2025 imuniza do IPVA os veículos terrestres de passageiros, caminhonetes e mistos com 20 anos ou mais de fabricação, exceto micro-ônibus, ônibus, reboques e semirreboques; e aeronaves e embarcações, embora autorizadas pela EC 132/2023, ainda não são tributadas em SP, por falta de lei estadual (com anterioridade).",
        "questoes": [
         {
          "pergunta": "Alíquota do IPVA paulista para automóvel de passeio é de:",
@@ -47767,7 +47819,7 @@
           "6%"
          ],
          "correta": 1,
-         "explicacao": "Lei 13.296/2008."
+         "explicacao": "Lei 13.296/2008: 4% para automóvel de passeio. Pela EC 137/2025, veículo terrestre de passageiros, caminhonete ou misto com 20+ anos é imune (exceto micro-ônibus, ônibus, reboques e semirreboques)."
         },
         {
          "pergunta": "Veículo com valor venal de R$ 80.000 e alíquota de 4% gera IPVA de:",
@@ -48300,7 +48352,7 @@
           "Municípios cobram o imposto"
          ],
          "correta": 2,
-         "explicacao": "RE 851.108, Tema 825; EC 132 trouxe regra transitória/competência até LC."
+         "explicacao": "RE 851.108, Tema 825: sem lei complementar nacional, os Estados não podiam cobrar ITCMD com elemento de exterioridade. A lacuna foi preenchida pela LC 227/2026, mas a cobrança concreta ainda depende de lei estadual instituidora e do respeito à anterioridade (anual e nonagesimal)."
         },
         {
          "pergunta": "Glosa de crédito de ICMS por benefício fiscal concedido por outro estado sem convênio:",
@@ -51754,7 +51806,7 @@
        "id": "sefaz-dta-emprestimo-compulsorio",
        "nome": "Empréstimo Compulsório",
        "incidencia": "media",
-       "resumo": "O empréstimo compulsório é tributo federal, instituído por lei complementar, para despesas extraordinárias de calamidade pública, guerra externa ou sua iminência, ou investimento público urgente e de relevante interesse nacional. A aplicação dos recursos é vinculada à despesa que fundamentou sua instituição e há dever de restituição.",
+       "resumo": "O empréstimo compulsório é tributo federal, instituído por lei complementar, para despesas extraordinárias de calamidade pública, guerra externa ou sua iminência, ou investimento público urgente e de relevante interesse nacional. A aplicação dos recursos é vinculada à despesa que fundamentou sua instituição e há dever de restituição. Na hipótese do art. 148, II (investimento urgente), incidem a anterioridade anual e a nonagesimal; calamidade e guerra (art. 148, I) excepcionam ambas.",
        "questoes": [
         {
          "pergunta": "O empréstimo compulsório somente pode ser instituído pela União mediante:",
@@ -51773,10 +51825,10 @@
           "Cobrança imediata sem anterioridade alguma",
           "Apenas a anterioridade nonagesimal",
           "Nenhuma regra de anterioridade, como na calamidade",
-          "A anterioridade anual (exercício seguinte)"
+          "A anterioridade anual e a nonagesimal (90 dias)"
          ],
          "correta": 3,
-         "explicacao": "Artigo 148, II, remete ao artigo 150, III, b; já calamidade e guerra excepcionam a anterioridade."
+         "explicacao": "O art. 148, II, não está entre as exceções do art. 150, §1º: valem a anterioridade anual (III, b) e a nonagesimal (III, c). Calamidade e guerra (art. 148, I) excepcionam ambas."
         },
         {
          "pergunta": "Característica essencial do empréstimo compulsório é:",
@@ -52587,7 +52639,7 @@
           "Extinção imediata de ICMS e ISS"
          ],
          "correta": 1,
-         "explicacao": "A LC 214/2025 prevê 2026 como ano de teste, sem ônus adicional para quem cumprir as obrigações acessórias."
+         "explicacao": "A LC 214/2025 prevê 2026 como ano de teste (CBS de 0,9% e IBS de 0,1%), com dispensa do recolhimento para quem cumprir as obrigações acessórias."
         },
         {
          "pergunta": "A extinção completa do ICMS e do ISS está prevista para:",
@@ -52740,7 +52792,7 @@
        "id": "sefaz-dta-extra-icms-transicao-ibs",
        "nome": "Extra. ICMS em transição para o IBS e regimes específicos (LC 214/2025)",
        "incidencia": "alta",
-       "resumo": "Para a SEFAZ, o ponto central da transição é que o ICMS não acaba de imediato: convive com o IBS, é reduzido gradualmente de 2029 a 2032 e extinto em 2033, quando o IBS (Estados, DF e Municípios, via Comitê Gestor) assume a tributação do consumo no destino, com não cumulatividade ampla e legislação uniforme. Benefícios fiscais de ICMS têm tratamento de transição próprio, e regimes específicos da LC 214/2025 (combustíveis monofásico, serviços financeiros, imóveis, saúde) substituem lógicas setoriais do ICMS/ISS.",
+       "resumo": "Para a SEFAZ, o ponto central da transição é que o ICMS não acaba de imediato: convive com o IBS, é reduzido gradualmente de 2029 a 2032 e extinto em 2033, quando o IBS (Estados, DF e Municípios, via Comitê Gestor) assume a tributação do consumo no destino, com não cumulatividade ampla e legislação uniforme. Em 2026, ano de teste (CBS de 0,9% e IBS de 0,1%), há dispensa do recolhimento para quem cumprir as obrigações acessórias. Benefícios fiscais de ICMS têm tratamento de transição próprio, e regimes específicos da LC 214/2025 (combustíveis monofásico, serviços financeiros, imóveis, saúde) substituem lógicas setoriais do ICMS/ISS.",
        "questoes": [
         {
          "pergunta": "Durante a transição, o ICMS:",
@@ -52781,7 +52833,7 @@
        "id": "sefaz-dta-extra-itcmd-ipva-sp",
        "nome": "Extra. ITCMD progressivo e IPVA ampliado em SP após a reforma",
        "incidencia": "alta",
-       "resumo": "Em SP, o ITCMD (Lei 10.705/2000, regulada pelo Decreto 46.655/2002) deve ser lido com a EC 132/2023: progressividade obrigatória em razão do valor do quinhão/legado/doação, competência pelo domicílio do de cujus/doador ou situação do imóvel e disciplina do elemento exterior pela LC 227/2026. O IPVA paulista (Lei 13.296/2008) passa a conviver com a ampliação constitucional para aeronaves e embarcações, com alíquotas diferenciáveis por tipo, valor, utilização e impacto ambiental, observadas as exceções da CF.",
+       "resumo": "Em SP, o ITCMD (Lei 10.705/2000, regulada pelo Decreto 46.655/2002) deve ser lido com a EC 132/2023 e a LC 227/2026: a Constituição impõe progressividade em razão do valor do quinhão/legado/doação e a LC disciplina competência e elemento exterior, mas isso não significa cobrança imediata — em São Paulo o ITCMD segue com alíquota única de 4% até que lei estadual institua a progressividade, respeitada a anterioridade. O mesmo cuidado vale para o IPVA paulista (Lei 13.296/2008): a EC 132/2023 autorizou alcançar aeronaves e embarcações, com alíquotas diferenciáveis por tipo, valor, utilização e impacto ambiental e exceções constitucionais, porém em SP ainda não há IPVA sobre aeronaves e embarcações, por falta de lei estadual, que ainda deverá observar a anterioridade. A EC 137/2025, por sua vez, imuniza do IPVA os veículos terrestres de passageiros, caminhonetes e mistos com 20 anos ou mais de fabricação, exceto micro-ônibus, ônibus, reboques e semirreboques.",
        "questoes": [
         {
          "pergunta": "A lei paulista do ITCMD é a:",
@@ -52803,7 +52855,7 @@
           "cobrado pela União"
          ],
          "correta": 1,
-         "explicacao": "Progressividade expressa na CF."
+         "explicacao": "A progressividade é imposição constitucional (EC 132/2023), mas em SP o ITCMD segue, por ora, com alíquota única de 4%, até lei estadual e anterioridade."
         },
         {
          "pergunta": "A lei paulista do IPVA é a:",
@@ -52814,7 +52866,7 @@
           "Lei 6.374/1989"
          ],
          "correta": 2,
-         "explicacao": "IPVA-SP: Lei 13.296/2008 (RIPVA: Decreto 54.714/2009)."
+         "explicacao": "IPVA-SP: Lei 13.296/2008 (RIPVA: Decreto 54.714/2009). Aeronaves e embarcações ainda não são tributadas em SP (falta lei estadual, com anterioridade); veículos terrestres de passageiros, caminhonetes e mistos com 20+ anos são imunes pela EC 137/2025, exceto micro-ônibus, ônibus, reboques e semirreboques."
         }
        ]
       }
@@ -53036,7 +53088,7 @@
        "id": "sefaz-lta-lei-13296-ipva",
        "nome": "Lei Estadual Paulista nº 13.296/2008",
        "incidencia": "alta",
-       "resumo": "A Lei 13.296/2008 disciplina o IPVA em São Paulo, incidente sobre a propriedade de veículo automotor, com alíquota de 4% para automóveis de passeio e percentuais menores para motocicletas, caminhões e outros veículos. Prevê isenções, como para veículos de pessoas com deficiência nas condições legais e veículos antigos, e repartição de 50% da receita com o Município do licenciamento.",
+       "resumo": "A Lei 13.296/2008 disciplina o IPVA em São Paulo, incidente sobre a propriedade de veículo automotor, com alíquota de 4% para automóveis de passeio e percentuais menores para motocicletas, caminhões e outros veículos. Prevê isenções, como para veículos de pessoas com deficiência nas condições legais e veículos antigos, e repartição de 50% da receita com o Município do licenciamento. A EC 137/2025 imuniza do IPVA os veículos terrestres de passageiros, caminhonetes e mistos com 20 anos ou mais de fabricação, exceto micro-ônibus, ônibus, reboques e semirreboques; e aeronaves e embarcações, embora autorizadas pela EC 132/2023, ainda não são tributadas em SP, por falta de lei estadual (com anterioridade).",
        "questoes": [
         {
          "pergunta": "A alíquota do IPVA paulista para automóvel de passeio é de:",
@@ -53069,7 +53121,7 @@
           "A propriedade de veículo automotor"
          ],
          "correta": 3,
-         "explicacao": "O imposto incide anualmente sobre a propriedade, com base no valor venal."
+         "explicacao": "O imposto incide anualmente sobre a propriedade, com base no valor venal — ressalvada a imunidade da EC 137/2025 para veículos terrestres de passageiros, caminhonetes e mistos com 20+ anos (exceto micro-ônibus, ônibus, reboques e semirreboques)."
         }
        ]
       },
@@ -53569,18 +53621,18 @@
        "id": "sefaz-lta-extra-devedor-contumaz-sp",
        "nome": "Extra. Devedor contumaz e conformidade em SP (LCE 1.320/2018 e LC 225/2026)",
        "incidencia": "alta",
-       "resumo": "Em São Paulo, a conformidade é estruturada pelo programa Nos Conformes (LCE 1.320/2018), que classifica contribuintes do ICMS por perfil de risco (A+ a E), com autorregularização e contrapartidas aos bem classificados e tratamento mais rigoroso aos de maior risco. A LC 225/2026 trouxe o conceito nacional de devedor contumaz (inadimplência substancial, reiterada e injustificada), admitindo que a legislação estadual própria fixe valores distintos para o critério substancial no âmbito estadual. Conformidade não é anistia: quem descumpre de forma contumaz perde benefícios e facilidades.",
+       "resumo": "Em São Paulo, a conformidade é estruturada pelo programa Nos Conformes (LCE 1.320/2018), que classifica contribuintes do ICMS por perfil de risco nas categorias A+, A, B, C, D e E, além da categoria NC (não classificado), com autorregularização e contrapartidas aos bem classificados e tratamento mais rigoroso aos de maior risco. A LC 225/2026 trouxe o conceito nacional de devedor contumaz (inadimplência substancial, reiterada e injustificada), admitindo que a legislação estadual própria fixe valores distintos para o critério substancial no âmbito estadual. Conformidade não é anistia: quem descumpre de forma contumaz perde benefícios e facilidades.",
        "questoes": [
         {
          "pergunta": "O Nos Conformes (LCE 1.320/2018) classifica contribuintes do ICMS por:",
          "alternativas": [
           "porte do capital social apenas",
-          "perfil de risco, em categorias de A+ a E",
+          "perfil de risco, nas categorias de A+ a E, além da NC",
           "número de funcionários",
           "cidade da sede"
          ],
          "correta": 1,
-         "explicacao": "Classificação por risco/comportamento fiscal."
+         "explicacao": "Classificação por risco/comportamento fiscal: categorias A+ a E e NC (não classificado)."
         },
         {
          "pergunta": "Pela LC 225/2026, no âmbito estadual o critério de inadimplência substancial:",
@@ -53603,6 +53655,88 @@
          ],
          "correta": 1,
          "explicacao": "Contrapartidas conforme a classificação, sem isenção geral."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-lta-extra-transacao-tributaria-sp",
+       "incidencia": "alta",
+       "nome": "Extra. Transação tributária estadual paulista (Acordo Paulista)",
+       "resumo": "A transação é forma de extinção do crédito tributário (CTN, art. 156, III) em que Fisco e contribuinte, mediante concessões mútuas previstas em lei, encerram litígio ou viabilizam a cobrança de créditos de difícil recuperação. Em São Paulo, a Lei nº 17.843/2023 instituiu a transação tributária estadual, operacionalizada pelo programa Acordo Paulista, com modalidades por adesão (editais para débitos inscritos em dívida ativa, inclusive de ICMS) e proposta individual, podendo envolver descontos em juros e multas conforme a recuperabilidade do crédito e a capacidade de pagamento, parcelamento e uso de precatórios e de créditos acumulados de ICMS nas hipóteses legais. Não é anistia nem parcelamento comum: exige lei autorizadora, contrapartidas e confissão do débito; o descumprimento rescinde o acordo e restabelece a cobrança, e a adesão não alcança, em regra, débitos ainda não inscritos ou o principal de forma indiscriminada.",
+       "questoes": [
+        {
+         "pergunta": "A transação tributária, no CTN, é:",
+         "alternativas": [
+          "causa de suspensão do crédito",
+          "forma de extinção do crédito tributário mediante concessões mútuas previstas em lei",
+          "espécie de imunidade",
+          "garantia do crédito tributário"
+         ],
+         "correta": 1,
+         "explicacao": "CTN, art. 156, III: extingue o crédito nos termos da lei autorizadora."
+        },
+        {
+         "pergunta": "Em São Paulo, a transação de débitos estaduais inscritos em dívida ativa foi instituída pela:",
+         "alternativas": [
+          "Lei nº 17.843/2023, operacionalizada pelo Acordo Paulista",
+          "Lei 6.374/1989",
+          "LCE 939/2003",
+          "Lei 10.705/2000"
+         ],
+         "correta": 0,
+         "explicacao": "Lei paulista da transação tributária; editais de adesão do Acordo Paulista."
+        },
+        {
+         "pergunta": "Descumprido o acordo de transação pelo contribuinte, em regra:",
+         "alternativas": [
+          "o débito é perdoado",
+          "nada acontece",
+          "o acordo é rescindido e a cobrança é restabelecida, com perda dos benefícios",
+          "o Fisco paga multa ao contribuinte"
+         ],
+         "correta": 2,
+         "explicacao": "Rescisão por inadimplemento, com retorno à cobrança integral remanescente."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-lta-extra-credito-acumulado-icms",
+       "incidencia": "alta",
+       "nome": "Extra. Crédito acumulado de ICMS em São Paulo",
+       "resumo": "Crédito acumulado de ICMS surge quando os créditos pelas entradas superam sistematicamente os débitos pelas saídas, por exemplo em exportações (imunes, com manutenção do crédito), saídas com alíquota menor que a das entradas, diferimento ou substituição tributária. Em SP, a Lei 6.374/1989 (arts. 71 a 73) e o RICMS (Decreto 45.490/2000) disciplinam a apropriação do crédito acumulado, que não é automática: depende de apuração e aprovação pela Secretaria da Fazenda, com controle pelo sistema e-CredAc e comprovação da origem e da legitimidade dos créditos. Aprovado e apropriado, o crédito pode ser utilizado, nas hipóteses e limites legais, para pagamento a fornecedor, transferência a outro estabelecimento ou contribuinte, liquidação de débito fiscal e outras destinações autorizadas. Crédito indevido apropriado sujeita o contribuinte a glosa, multa e juros; e crédito acumulado não se confunde com saldo credor comum da apuração mensal.",
+       "questoes": [
+        {
+         "pergunta": "É hipótese típica de formação de crédito acumulado de ICMS:",
+         "alternativas": [
+          "venda interna tributada a 18% com compras sem crédito",
+          "exportação imune com manutenção dos créditos das entradas",
+          "pagamento do imposto em dinheiro",
+          "emissão de nota fiscal de simples remessa"
+         ],
+         "correta": 1,
+         "explicacao": "Saída sem débito e créditos mantidos geram acúmulo sistemático."
+        },
+        {
+         "pergunta": "Em São Paulo, a apropriação do crédito acumulado de ICMS:",
+         "alternativas": [
+          "é automática, basta lançar na apuração",
+          "depende de apuração e aprovação da Fazenda, com controle pelo e-CredAc",
+          "é proibida em qualquer caso",
+          "dispensa comprovação da origem dos créditos"
+         ],
+         "correta": 1,
+         "explicacao": "Lei 6.374/1989 e RICMS: apropriação condicionada à verificação e aprovação."
+        },
+        {
+         "pergunta": "Crédito acumulado aprovado e apropriado pode ser utilizado, nas hipóteses legais, para:",
+         "alternativas": [
+          "pagamento a fornecedor, transferência e liquidação de débito fiscal",
+          "quitar tributos federais de qualquer natureza",
+          "pagar salários sem limite",
+          "substituir a escrituração fiscal"
+         ],
+         "correta": 0,
+         "explicacao": "Destinações previstas na legislação paulista, com limites e autorização."
         }
        ]
       }
@@ -55637,6 +55771,88 @@
          ],
          "correta": 1,
          "explicacao": "Menor privilégio, classificação e logs sustentam confidencialidade e rastreabilidade."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-fd-extra-resolucao-sf-20-2012-sigilo",
+       "incidencia": "alta",
+       "nome": "Extra. Sigilo fiscal e funcional: CTN arts. 198-199 e Resolução SF nº 20/2012",
+       "resumo": "O sigilo fiscal (CTN, art. 198) veda à Fazenda Pública e a seus servidores divulgar informações obtidas em razão do ofício sobre a situação econômica ou financeira do sujeito passivo e sobre a natureza e o estado de seus negócios, ressalvadas hipóteses legais como requisição judicial, solicitação de autoridade administrativa no interesse da administração pública e os casos de publicidade previstos em lei (inscrições em dívida ativa, parcelamentos, benefícios fiscais, representações fiscais para fins penais). O art. 199 permite a permuta de informações entre Fazendas mediante convênio e a assistência mútua para fiscalização. Em São Paulo, a Resolução SF nº 20/2012 (com alterações da Resolução SFP nº 42/2020) disciplina, no âmbito da Secretaria da Fazenda, o tratamento, o acesso e o compartilhamento de dados protegidos por sigilo fiscal, impondo controle de acesso, finalidade específica, registro e responsabilização do servidor (sigilo funcional): quem acessa dado sigiloso sem necessidade do serviço ou o divulga responde administrativa, civil e penalmente. Na prática de dados: mínimo necessário, acesso por perfil, trilha de auditoria e nunca expor dado sigiloso em ferramenta externa sem base legal.",
+       "questoes": [
+        {
+         "pergunta": "O sigilo fiscal do art. 198 do CTN veda, em regra, a divulgação de:",
+         "alternativas": [
+          "informações sobre a situação econômica ou financeira do contribuinte obtidas em razão do ofício",
+          "o valor total arrecadado pelo Estado no mês",
+          "a legislação tributária vigente",
+          "o calendário de vencimento dos tributos"
+         ],
+         "correta": 0,
+         "explicacao": "Protege dados do sujeito passivo obtidos pela fiscalização, com exceções legais expressas."
+        },
+        {
+         "pergunta": "A permuta de informações fiscais entre a Fazenda estadual e a federal:",
+         "alternativas": [
+          "é proibida em qualquer caso",
+          "depende de autorização do contribuinte",
+          "é admitida mediante convênio, na forma do art. 199 do CTN",
+          "só ocorre por ordem do contribuinte"
+         ],
+         "correta": 2,
+         "explicacao": "CTN, art. 199: permuta entre Fazendas por convênio e assistência mútua."
+        },
+        {
+         "pergunta": "Pela disciplina paulista do sigilo (Resolução SF nº 20/2012), o servidor que acessa dados fiscais sigilosos:",
+         "alternativas": [
+          "pode compartilhá-los livremente com colegas de outros órgãos",
+          "deve restringir-se à finalidade do serviço, com acesso controlado e registrado, sob pena de responsabilização",
+          "pode publicá-los se omitir o nome do contribuinte, sempre",
+          "não responde por divulgação culposa"
+         ],
+         "correta": 1,
+         "explicacao": "Sigilo funcional: finalidade, mínimo necessário, controle de acesso e responsabilização."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-fd-extra-llms-ia-generativa",
+       "incidencia": "alta",
+       "nome": "Extra. LLMs e IA generativa: conceitos, usos e riscos no fisco",
+       "resumo": "Modelos de linguagem de grande escala (LLMs) são redes neurais profundas, em geral baseadas na arquitetura transformer, treinadas em grandes volumes de texto para prever o próximo token; disso emergem capacidades de redigir, resumir, traduzir, classificar e gerar código (IA generativa). Técnicas de uso incluem engenharia de prompt, ajuste fino (fine-tuning) e RAG (geração aumentada por recuperação), que conecta o modelo a documentos-fonte para responder com base neles. Limitações decisivas para o serviço público: alucinações (texto fluente e falso, inclusive citações inventadas), viés dos dados de treino, conhecimento desatualizado e vazamento de dados sigilosos inseridos em ferramentas externas. No fisco, LLM apoia triagem, minuta e busca semântica, mas ato oficial exige conferência humana das fontes, cálculo por ferramenta determinística e respeito ao sigilo fiscal e à LGPD.",
+       "questoes": [
+        {
+         "pergunta": "Um LLM gera texto, em essência:",
+         "alternativas": [
+          "consultando uma tabela de verdades oficiais",
+          "prevendo o próximo token a partir de padrões aprendidos no treino",
+          "copiando sempre um documento da base",
+          "aplicando regras gramaticais programadas uma a uma"
+         ],
+         "correta": 1,
+         "explicacao": "Previsão de token em redes transformer treinadas em grandes corpora."
+        },
+        {
+         "pergunta": "Conectar o LLM a uma base documental para responder citando as fontes recuperadas é:",
+         "alternativas": [
+          "overfitting",
+          "tokenização",
+          "RAG (geração aumentada por recuperação)",
+          "aprendizado por reforço"
+         ],
+         "correta": 2,
+         "explicacao": "RAG recupera trechos relevantes e condiciona a geração a eles, sem eliminar a conferência."
+        },
+        {
+         "pergunta": "Para fundamentar ato oficial com texto gerado por IA, o servidor deve:",
+         "alternativas": [
+          "confiar na fluência do texto",
+          "inserir dados sigilosos do contribuinte em chatbot público para 'contextualizar'",
+          "conferir fatos, números e citações nas fontes e preservar o sigilo fiscal",
+          "dispensar a motivação do ato"
+         ],
+         "correta": 2,
+         "explicacao": "Alucinação e sigilo fiscal impõem verificação humana e proteção dos dados."
         }
        ]
       }
