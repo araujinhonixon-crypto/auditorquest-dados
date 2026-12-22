@@ -1,5 +1,5 @@
 {
- "versaoDados": 6,
+ "versaoDados": 7,
  "atualizadoEm": "22/12/2026",
  "concursos": [
   {
@@ -17142,6 +17142,59 @@
        "compartilhado": "comp-096"
       },
       {
+       "id": "rfb-dir-tributario-extra-casos-imunidades",
+       "nome": "Extra. Imunidades: casos clássicos (álbum de figurinhas, listas telefônicas, maçonaria e estatal de serviço essencial)",
+       "incidencia": "alta",
+       "resumo": "Casos clássicos delimitam o art. 150, VI, da CF. Álbum de figurinhas é imune como periódico/veículo de informação e cultura (STF, RE 221.239/SP), ainda que vendido comercialmente; listas telefônicas também são imunes pela alínea d, por difundirem informação. Loja maçônica não é templo de culto, logo não tem imunidade religiosa da alínea b (STF, RE 562.351), sem prejuízo de outra imunidade se preencher requisitos próprios. Empresa pública prestadora de serviço público essencial, em regime não concorrencial, pode gozar da imunidade recíproca sobre patrimônio, renda e serviços vinculados à atividade; exploração econômica em concorrência afasta a proteção (art. 150, § 3º, e art. 173, § 2º).",
+       "questoes": [
+        {
+         "pergunta": "Álbum de figurinhas vendido em banca, segundo o STF no RE 221.239/SP, é:",
+         "alternativas": [
+          "tributável, porque tem finalidade comercial",
+          "imune, como veículo de informação e cultura abrangido pelo art. 150, VI, d, da CF",
+          "isento apenas se distribuído gratuitamente",
+          "imune somente quanto ao papel, nunca quanto ao álbum pronto"
+         ],
+         "correta": 1,
+         "explicacao": "O STF reconheceu a imunidade do álbum de figurinhas como periódico/veículo cultural; a venda comercial não afasta a alínea d."
+        },
+        {
+         "pergunta": "Listas telefônicas impressas, quanto à imunidade do art. 150, VI, d, da CF:",
+         "alternativas": [
+          "são imunes, pois veiculam informação de interesse público",
+          "só são imunes se editadas por órgão público",
+          "não são imunes, porque não são livros nem jornais em sentido estrito",
+          "dependem de lei municipal de isenção"
+         ],
+         "correta": 0,
+         "explicacao": "A jurisprudência do STF estende a imunidade da alínea d às listas telefônicas, pela função informativa."
+        },
+        {
+         "pergunta": "Loja maçônica pretende imunidade religiosa sobre seu imóvel. Segundo o STF:",
+         "alternativas": [
+          "tem direito, pois maçonaria é religião para fins tributários",
+          "tem direito automático pela alínea c, sem requisitos",
+          "não tem imunidade de templo, porque maçonaria não é culto religioso",
+          "só perde a imunidade se cobrar mensalidade dos membros"
+         ],
+         "correta": 2,
+         "explicacao": "No RE 562.351, o STF negou equiparar loja maçônica a templo de qualquer culto; outra imunidade exigiria enquadramento e requisitos próprios."
+        },
+        {
+         "pergunta": "Empresa pública presta serviço público essencial em regime de monopólio, sem concorrer com particulares. Quanto a impostos sobre patrimônio, renda e serviços vinculados a essa atividade:",
+         "alternativas": [
+          "nunca pode ter imunidade, por ter personalidade de direito privado",
+          "pode gozar da imunidade recíproca, justamente por atuar como longa manus do ente público sem concorrência",
+          "só é imune a taxas",
+          "é imune mesmo explorando atividade econômica concorrencial"
+         ],
+         "correta": 1,
+         "explicacao": "A imunidade recíproca alcança estatal de serviço público essencial não concorrencial; a exploração econômica em concorrência é o limite do art. 150, § 3º."
+        }
+       ],
+       "compartilhado": "comp-117"
+      },
+      {
        "id": "rfb-dir-tributario-2-2",
        "nome": "2.2. Princípios constitucionais tributários (limitações constitucionais ao poder de tributar)",
        "incidencia": "alta",
@@ -31683,6 +31736,58 @@
        ]
       },
       {
+       "id": "sefaz-mat-financeira-extra-sacre-sam-perpetuidade-balao",
+       "nome": "Extra. SACRE, SAM, perpetuidades e operação balão",
+       "incidencia": "media",
+       "resumo": "Fora dos sistemas nomeados no edital (Price, SAC e Misto), três variantes aparecem em provas: no SACRE (amortização crescente), as amortizações aumentam ao longo do prazo e as prestações tendem a cair; no SAM (amortização mista), cada prestação é a média aritmética das prestações Price e SAC correspondentes — é o Sistema Misto do edital com outro nome. Perpetuidade é série infinita de pagamentos iguais C: postecipada, vale hoje PV = C/i. Operação balão concentra o principal numa parcela final elevada (balão), com prestações intermediárias menores, muitas vezes só de juros; reduz a prestação corrente, mas cria risco de refinanciamento no vencimento.",
+       "questoes": [
+        {
+         "pergunta": "No SACRE, em comparação com o SAC de mesmo prazo e taxa, a amortização de cada período:",
+         "alternativas": [
+          "é constante, como no SAC",
+          "cresce ao longo do financiamento",
+          "é sempre zero até a última prestação",
+          "decresce até zerar no meio do prazo"
+         ],
+         "correta": 1,
+         "explicacao": "SACRE é sistema de amortização crescente; como os juros caem com o saldo, a prestação tende a diminuir."
+        },
+        {
+         "pergunta": "Num financiamento, a prestação Price do mês é R$ 1.000 e a prestação SAC do mesmo mês é R$ 1.200. No SAM, a prestação desse mês é:",
+         "alternativas": [
+          "R$ 1.000",
+          "R$ 1.200",
+          "R$ 1.100",
+          "R$ 2.200"
+         ],
+         "correta": 2,
+         "explicacao": "O SAM toma a média aritmética das prestações Price e SAC: (1.000 + 1.200)/2 = 1.100."
+        },
+        {
+         "pergunta": "Uma perpetuidade postecipada paga R$ 1.200 ao fim de cada ano, para sempre. À taxa de 12% ao ano, seu valor presente é:",
+         "alternativas": [
+          "R$ 10.000",
+          "R$ 14.400",
+          "R$ 100.000",
+          "R$ 1.344"
+         ],
+         "correta": 0,
+         "explicacao": "PV = C/i = 1.200/0,12 = 10.000."
+        },
+        {
+         "pergunta": "Na operação balão, o traço definidor é:",
+         "alternativas": [
+          "amortização constante e prestação decrescente",
+          "prestações intermediárias menores e parcela final elevada com o principal",
+          "prestação constante do início ao fim",
+          "ausência total de juros"
+         ],
+         "correta": 1,
+         "explicacao": "O balão posterga o principal para o vencimento; o risco é precisar refinanciar ou vender o bem para quitá-lo."
+        }
+       ]
+      },
+      {
        "id": "sefaz-mat-financeira-fluxo-caixa",
        "nome": "Fluxo de caixa, valor presente e valor futuro",
        "incidencia": "alta",
@@ -32790,6 +32895,58 @@
          ],
          "correta": 1,
          "explicacao": "Tendências comuns simulam relação."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-mat-financeira-extra-box-jenkins-normal-multivariada",
+       "nome": "Extra. Metodologia Box-Jenkins e distribuição normal multivariada",
+       "incidencia": "media",
+       "resumo": "Box-Jenkins é o ciclo de construção de modelos ARIMA: identificação (tornar a série estacionária, em geral por diferenciação, e sugerir as ordens p e q pelas funções de autocorrelação e autocorrelação parcial), estimação dos parâmetros e diagnóstico dos resíduos, que devem se comportar como ruído branco (sem autocorrelação relevante; teste de Ljung-Box); se o diagnóstico falha, volta-se à identificação, e só então se prevê. Na normal multivariada, o vetor aleatório é descrito pelo vetor de médias μ e pela matriz de covariâncias Σ: marginais e condicionais são normais e, dentro da normal conjunta, covariância zero equivale a independência.",
+       "questoes": [
+        {
+         "pergunta": "Na metodologia Box-Jenkins, a ordem correta das etapas é:",
+         "alternativas": [
+          "previsão, estimação, identificação e diagnóstico",
+          "identificação, estimação, diagnóstico dos resíduos e previsão",
+          "estimação, previsão e só depois identificação",
+          "diagnóstico, previsão, estimação e identificação"
+         ],
+         "correta": 1,
+         "explicacao": "Identifica-se o modelo (estacionariedade, ACF/PACF), estimam-se parâmetros, checam-se resíduos e então se prevê."
+        },
+        {
+         "pergunta": "No diagnóstico Box-Jenkins, resíduos adequados devem parecer:",
+         "alternativas": [
+          "tendência crescente",
+          "sazonalidade marcada",
+          "ruído branco, sem autocorrelação relevante",
+          "autocorrelação forte em todas as defasagens"
+         ],
+         "correta": 2,
+         "explicacao": "Se resta autocorrelação nos resíduos, o modelo não capturou a estrutura da série e o ciclo recomeça."
+        },
+        {
+         "pergunta": "Uma distribuição normal multivariada fica caracterizada por:",
+         "alternativas": [
+          "apenas pela média de cada variável",
+          "vetor de médias e matriz de covariâncias",
+          "somente pelas variâncias, sem covariâncias",
+          "mediana e moda de cada marginal"
+         ],
+         "correta": 1,
+         "explicacao": "μ e Σ resumem a normal conjunta; as covariâncias carregam a dependência entre componentes."
+        },
+        {
+         "pergunta": "Se (X, Y) tem distribuição normal conjunta e Cov(X, Y) = 0, então X e Y são:",
+         "alternativas": [
+          "sempre dependentes",
+          "independentes",
+          "idênticas",
+          "perfeitamente correlacionadas"
+         ],
+         "correta": 1,
+         "explicacao": "Na normal multivariada, covariância zero equivale a independência — propriedade que não vale para distribuições em geral."
         }
        ]
       },
@@ -46049,6 +46206,58 @@
        ]
       },
       {
+       "id": "sefaz-direito-tributario-extra-imunidades-casos",
+       "nome": "Extra. Imunidades: casos clássicos (figurinhas, listas telefônicas, maçonaria e estatal essencial)",
+       "incidencia": "alta",
+       "resumo": "A imunidade de livros, jornais e periódicos (CF, art. 150, VI, d) é interpretada pela função de difundir informação e cultura: alcança álbum de figurinhas (STF, RE 221.239/SP) e listas telefônicas. Já a imunidade de templos (alínea b) protege culto religioso; loja maçônica não se enquadra (STF, RE 562.351). Na imunidade recíproca (alínea a), estatal que presta serviço público essencial sem concorrência pode ser imune quanto a patrimônio, renda e serviços vinculados; se explora atividade econômica em regime concorrencial, prevalece a tributação para não falsear a livre concorrência.",
+       "questoes": [
+        {
+         "pergunta": "Editora lança álbum de figurinhas de futebol e o Fisco quer cobrar imposto sobre a circulação do álbum. À luz do RE 221.239/SP:",
+         "alternativas": [
+          "a cobrança é válida, porque figurinha é mercadoria comum",
+          "o álbum é imune, por ser veículo de informação e cultura",
+          "só há imunidade se o álbum for educativo e gratuito",
+          "a imunidade depende de convênio do CONFAZ"
+         ],
+         "correta": 1,
+         "explicacao": "O STF reconheceu imunidade ao álbum de figurinhas pela alínea d do art. 150, VI, mesmo com exploração comercial."
+        },
+        {
+         "pergunta": "Empresa distribui listas telefônicas impressas com nomes e números de assinantes. O tratamento correto é:",
+         "alternativas": [
+          "imunidade, pela função informativa da publicação",
+          "tributação integral, por não ser jornal",
+          "isenção automática prevista no CTN",
+          "imunidade apenas do papel em branco"
+         ],
+         "correta": 0,
+         "explicacao": "Listas telefônicas foram reconhecidas imunes pelo STF como publicação informativa abrangida pela alínea d."
+        },
+        {
+         "pergunta": "Município cobra IPTU de imóvel usado exclusivamente como loja maçônica. A tese da imunidade religiosa:",
+         "alternativas": [
+          "procede, porque toda associação filosófica é templo",
+          "procede apenas se houver altar no imóvel",
+          "não procede: maçonaria não é culto religioso para a alínea b",
+          "não procede porque IPTU nunca admite imunidade"
+         ],
+         "correta": 2,
+         "explicacao": "O STF, no RE 562.351, negou imunidade de templo à maçonaria; IPTU admite imunidade quando presente hipótese constitucional."
+        },
+        {
+         "pergunta": "Estatal municipal presta serviço essencial de saneamento em monopólio legal, sem concorrentes. Impostos sobre seu patrimônio vinculado ao serviço:",
+         "alternativas": [
+          "podem ser afastados pela imunidade recíproca",
+          "são sempre devidos, pois estatal nunca é imune",
+          "só seriam afastados por isenção estadual",
+          "são devidos porque serviço essencial é atividade econômica"
+         ],
+         "correta": 0,
+         "explicacao": "Serviço público essencial em regime não concorrencial atrai a imunidade recíproca; o óbice é a exploração econômica concorrencial."
+        }
+       ]
+      },
+      {
        "id": "sefaz-direito-tributario-fontes",
        "nome": "Fontes do direito tributário",
        "incidencia": "media",
@@ -52165,6 +52374,59 @@
         }
        ],
        "compartilhado": "comp-096"
+      },
+      {
+       "id": "sefaz-dta-extra-imunidades-casos",
+       "nome": "Extra. Imunidades em Espécie: casos clássicos e limites jurisprudenciais",
+       "incidencia": "alta",
+       "resumo": "Três fronteiras jurisprudenciais: (1) a alínea d do art. 150, VI, da CF protege a difusão de informação e cultura, abrangendo álbum de figurinhas (RE 221.239/SP) e listas telefônicas, sem exigir gratuidade; (2) a alínea b protege templo de qualquer culto, e loja maçônica não se equipara a templo (RE 562.351), embora possa buscar outra imunidade se cumprir requisitos de entidade de educação/assistência; (3) a imunidade recíproca da alínea a pode alcançar empresa pública de serviço público essencial em regime não concorrencial, limitada a patrimônio, renda e serviços vinculados, e cessa onde houver exploração econômica em concorrência (art. 150, § 3º; art. 173, § 2º).",
+       "questoes": [
+        {
+         "pergunta": "Assinale a afirmação correta sobre a imunidade da alínea d do art. 150, VI, da CF:",
+         "alternativas": [
+          "Exige distribuição gratuita da publicação.",
+          "Abrange álbum de figurinhas e listas telefônicas, pela função informativa e cultural.",
+          "Protege apenas livros didáticos aprovados pelo poder público.",
+          "Não alcança periódicos vendidos com fins lucrativos."
+         ],
+         "correta": 1,
+         "explicacao": "RE 221.239/SP (figurinhas) e a jurisprudência sobre listas telefônicas aplicam a alínea d pela função, não pela gratuidade."
+        },
+        {
+         "pergunta": "Loja maçônica sem fins lucrativos pede imunidade do IPTU invocando, alternativamente, templo e assistência social. O exame correto é:",
+         "alternativas": [
+          "conceder pela alínea b, pois maçonaria é culto",
+          "negar tudo, pois associação nunca é imune",
+          "negar a alínea b e só admitir outra imunidade se comprovados finalidade e requisitos próprios, como os do art. 14 do CTN",
+          "conceder automaticamente pela ausência de lucro"
+         ],
+         "correta": 2,
+         "explicacao": "Maçonaria não é templo (RE 562.351); imunidade de entidade assistencial depende de finalidade essencial e requisitos legais."
+        },
+        {
+         "pergunta": "Estatal federal de serviço postal essencial, sem concorrência no segmento reservado, sofre cobrança de imposto estadual sobre imóvel usado no serviço. A defesa mais consistente é:",
+         "alternativas": [
+          "isenção heterônoma do Estado",
+          "imunidade recíproca, por prestar serviço público essencial em regime não concorrencial",
+          "não incidência, porque imóvel de estatal não é fato gerador de nenhum imposto",
+          "imunidade cultural da alínea d"
+         ],
+         "correta": 1,
+         "explicacao": "A imunidade recíproca protege patrimônio vinculado a serviço público essencial não concorrencial."
+        },
+        {
+         "pergunta": "A mesma estatal passa a explorar, em concorrência com empresas privadas, atividade econômica estranha ao serviço essencial. Sobre essa atividade:",
+         "alternativas": [
+          "mantém imunidade plena, por ser estatal",
+          "a imunidade recíproca não a protege, para preservar a livre concorrência",
+          "só paga taxas, nunca impostos",
+          "passa a ter imunidade de templo"
+         ],
+         "correta": 1,
+         "explicacao": "Art. 150, § 3º, e art. 173, § 2º, da CF: exploração econômica concorrencial não é blindada pela imunidade recíproca."
+        }
+       ],
+       "compartilhado": "comp-117"
       },
       {
        "id": "sefaz-dta-fontes",
