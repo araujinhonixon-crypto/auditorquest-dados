@@ -1,5 +1,5 @@
 {
- "versaoDados": 5,
+ "versaoDados": 6,
  "atualizadoEm": "22/12/2026",
  "concursos": [
   {
@@ -13,6 +13,44 @@
    "salario": "R$ 22.921,71 iniciais",
    "beneficios": "Auxílio-alimentação de R$ 1.192,00 (total inicial de R$ 24.113,71), além dos benefícios da carreira",
    "prova": "21/03/2027 — básicos 8h às 12h (60 questões + discursiva) e específicos 15h às 19h (80 questões, peso 2)",
+   "dataProva": "2027-03-21",
+   "provasResumo": "todas no mesmo dia (domingo, 21/03/2027, data provável), em dois turnos",
+   "provasNota": "Nota final máxima de 280 pontos (220 da objetiva + 60 da discursiva). Não há prova de títulos. Depois vêm Pesquisa de Vida Pregressa, Curso de Formação Profissional presencial em São Paulo (240h, eliminatório) e Investigação Social, sem datas no edital de abertura.",
+   "provas": [
+    {
+     "nome": "Prova objetiva de conhecimentos básicos (Módulo I)",
+     "materias": "Língua Portuguesa (10), Língua Inglesa (6), Raciocínio Lógico-Matemático e Estatística (6), Direito Constitucional (8), Direito Administrativo (8), Economia e Finanças Públicas (6), Administração Geral e Pública (6) e Fluência em Dados (10)",
+     "questoes": "60 questões de 5 alternativas",
+     "pontos": "peso 1 = 60 pontos; mínimo de 50% (30 acertos) e nenhuma disciplina zerada",
+     "carater": "eliminatório e classificatório",
+     "data": "21/03/2027 (domingo)",
+     "horario": "manhã, das 8h às 12h (portões fecham às 7h30)",
+     "duracao": "4 horas, no mesmo bloco da discursiva",
+     "observacao": ""
+    },
+    {
+     "nome": "Prova discursiva (no mesmo bloco da manhã)",
+     "materias": "1 questão de Direito Tributário e 1 questão de Legislação Aduaneira, de 20 a 30 linhas cada",
+     "questoes": "2 questões discursivas",
+     "pontos": "30 pontos cada = 60 pontos; mínimo de 50% (30 pontos)",
+     "carater": "eliminatório e classificatório; só são corrigidas até 4x as vagas (120, por modalidade), mais até 45 correções adicionais de mulheres — quem não tiver a discursiva corrigida está eliminado",
+     "data": "21/03/2027 (domingo)",
+     "horario": "manhã, das 8h às 12h, junto com a objetiva de básicos",
+     "duracao": "dentro das mesmas 4 horas da manhã",
+     "observacao": ""
+    },
+    {
+     "nome": "Prova objetiva de conhecimentos específicos (Módulo II)",
+     "materias": "Contabilidade Geral e Avançada (12), Auditoria (10), Direito Tributário (12), Direito Previdenciário (10), Legislação Tributária (12), Comércio Internacional (12) e Legislação Aduaneira (12)",
+     "questoes": "80 questões de 5 alternativas",
+     "pontos": "peso 2 = 160 pontos; mínimo de 50% (40 acertos) e nenhuma disciplina zerada",
+     "carater": "eliminatório e classificatório",
+     "data": "21/03/2027 (domingo)",
+     "horario": "tarde, das 15h às 19h (portões fecham às 14h30)",
+     "duracao": "4 horas",
+     "observacao": ""
+    }
+   ],
    "formacao": "Ensino superior completo em qualquer área",
    "vagas": "30 (18 ampla concorrência, 8 negros, 1 indígena, 1 quilombola, 2 PCD)",
    "vagasPcd": "2",
@@ -1777,6 +1815,47 @@
        ]
       },
       {
+       "id": "rfb-rlm-estatistica-1-5-1",
+       "nome": "1.5.1. Área — Medidas de comprimento",
+       "incidencia": "media",
+       "resumo": "Área mede superfície e usa unidade quadrada: 1 m² = 100 dm² = 10.000 cm²; 1 km² = 1.000.000 m²; 1 hectare = 10.000 m². Ao converter, o fator linear é elevado ao quadrado: passar de m² para cm² multiplica por 10⁴, não por 100. Área de retângulo é base × altura, sempre com os dois lados na mesma unidade antes de multiplicar.",
+       "questoes": [
+        {
+         "pergunta": "Um terreno retangular de 20 m por 15 m tem área, em hectares, de:",
+         "alternativas": [
+          "0,03 ha",
+          "0,3 ha",
+          "3 ha",
+          "30 ha"
+         ],
+         "correta": 0,
+         "explicacao": "Área = 20 × 15 = 300 m². Como 1 ha = 10.000 m², 300/10.000 = 0,03 ha."
+        },
+        {
+         "pergunta": "2,5 m² equivalem a:",
+         "alternativas": [
+          "250 cm²",
+          "2.500 cm²",
+          "25.000 cm²",
+          "250.000 cm²"
+         ],
+         "correta": 2,
+         "explicacao": "1 m² = 10.000 cm², logo 2,5 m² = 25.000 cm². O fator é 100², não 100."
+        },
+        {
+         "pergunta": "Um piso de 4,5 m por 320 cm será revestido. A área a revestir é:",
+         "alternativas": [
+          "14,4 m²",
+          "1.440 m²",
+          "144 m²",
+          "7,7 m²"
+         ],
+         "correta": 0,
+         "explicacao": "320 cm = 3,2 m; área = 4,5 × 3,2 = 14,4 m². Converta antes de multiplicar."
+        }
+       ]
+      },
+      {
        "id": "rfb-rlm-estatistica-1-5-2",
        "nome": "1.5.2. Volume",
        "incidencia": "media",
@@ -2599,7 +2678,7 @@
       },
       {
        "id": "rfb-rlm-estatistica-1-11-6",
-       "nome": "1.11.6. Perímetro. 1.11.7. área",
+       "nome": "1.11.6. Perímetro",
        "incidencia": "alta",
        "resumo": "Perímetro é a soma dos lados; área mede a superfície: retângulo b·h, quadrado l², triângulo b·h/2, círculo πr², trapézio (B+b)h/2. Figuras com mesmo perímetro podem ter áreas diferentes. Confira as unidades: cm para perímetro, cm² para área.",
        "questoes": [
@@ -2635,6 +2714,47 @@
          ],
          "correta": 0,
          "explicacao": "π × 3² = 9π ≈ 28,26 cm²."
+        }
+       ]
+      },
+      {
+       "id": "rfb-rlm-estatistica-1-11-7",
+       "nome": "1.11.7. Área",
+       "incidencia": "alta",
+       "resumo": "Área das figuras planas: retângulo b·h, quadrado l², triângulo b·h/2, paralelogramo b·h, trapézio (B+b)h/2, losango (D·d)/2 e círculo πr². Figuras com o mesmo perímetro podem ter áreas bem diferentes; entre retângulos de mesmo perímetro, o quadrado tem a maior área. Unidade sempre quadrada (cm², m²).",
+       "questoes": [
+        {
+         "pergunta": "Um triângulo de base 10 cm e altura 6 cm tem área de:",
+         "alternativas": [
+          "60 cm²",
+          "30 cm²",
+          "16 cm²",
+          "36 cm²"
+         ],
+         "correta": 1,
+         "explicacao": "Área do triângulo = b·h/2 = 10·6/2 = 30 cm²."
+        },
+        {
+         "pergunta": "Um círculo de raio 3 cm tem área aproximada de (π = 3,14):",
+         "alternativas": [
+          "18,84 cm²",
+          "9,42 cm²",
+          "28,26 cm²",
+          "113,04 cm²"
+         ],
+         "correta": 2,
+         "explicacao": "Área = πr² = 3,14 × 9 = 28,26 cm². Não confunda com o comprimento 2πr."
+        },
+        {
+         "pergunta": "Entre retângulos de perímetro 20 cm, o de maior área é o:",
+         "alternativas": [
+          "9 cm × 1 cm",
+          "8 cm × 2 cm",
+          "6 cm × 4 cm",
+          "5 cm × 5 cm"
+         ],
+         "correta": 3,
+         "explicacao": "Áreas: 9, 16, 24 e 25 cm². Com perímetro fixo, o quadrado maximiza a área."
         }
        ]
       },
@@ -25229,7 +25349,7 @@
       },
       {
        "id": "rfb-comercio-internacional-2-3-2",
-       "nome": "2.3.2. Acordo Geral sobre Tarifas e Comércio",
+       "nome": "2.3.2. Acordo Geral sobre Tarifas e Comércio - 1994",
        "incidencia": "alta",
        "resumo": "O GATT 1994, incorporado aos acordos da OMC, disciplina o comércio de bens: não discriminação (NMF e tratamento nacional), consolidação tarifária, proibição geral de restrições quantitativas, exceções gerais (art. XX) e de segurança (art. XXI) e exceções para uniões aduaneiras e áreas de livre comércio (art. XXIV). Tarifas consolidadas são tetos que não podem ser superados sem compensação.",
        "questoes": [
@@ -25270,7 +25390,7 @@
       },
       {
        "id": "rfb-comercio-internacional-1994",
-       "nome": "2.3.3. GATT 1994 — distinção do GATT 1947 e incorporação ao sistema OMC",
+       "nome": "Extra. GATT 1994 — distinção do GATT 1947 e incorporação ao sistema OMC",
        "incidencia": "media",
        "resumo": "O GATT 1947 era acordo provisório aplicado por protocolo, sem organização própria. O GATT 1994 é juridicamente distinto: incorpora o texto de 1947 com entendimentos interpretativos e instrumentos da Rodada Uruguai, integrando o pacote único (single undertaking) da OMC, com solução de controvérsias vinculante e abrangência ampliada por acordos correlatos.",
        "questoes": [
@@ -27698,7 +27818,7 @@
       },
       {
        "id": "rfb-leg-aduaneira-4-2-1",
-       "nome": "4.2.1. Zona Franca de Manaus. 4.2.2. Áreas de Livre Comércio",
+       "nome": "4.2.1. Zona Franca de Manaus",
        "incidencia": "alta",
        "resumo": "A Zona Franca de Manaus (ZFM) é área de livre comércio e incentivos fiscais para industrialização na Amazônia Ocidental, com suspensão/isenção de tributos na entrada de mercadorias e benefícios condicionados a processo produtivo básico e aprovação da Suframa; a internação de produtos ao restante do país sofre tributação própria. Áreas de Livre Comércio (ALC), como Tabatinga, Guajará-Mirim e Boa Vista, têm incentivos mais restritos, voltados sobretudo ao comércio local e à integração fronteiriça.",
        "questoes": [
@@ -27734,6 +27854,47 @@
          ],
          "correta": 0,
          "explicacao": "São enclaves comerciais com benefícios limitados."
+        }
+       ]
+      },
+      {
+       "id": "rfb-leg-aduaneira-4-2-2",
+       "nome": "4.2.2. Áreas de Livre Comércio",
+       "incidencia": "media",
+       "resumo": "As Áreas de Livre Comércio (ALC), como Tabatinga (AM), Guajará-Mirim (RO), Boa Vista e Bonfim (RR), Macapá-Santana (AP) e Brasiléia/Epitaciolândia e Cruzeiro do Sul (AC), são enclaves de fronteira com incentivos fiscais mais restritos que os da Zona Franca de Manaus, voltados sobretudo ao comércio e ao abastecimento local, com suspensão de tributos na entrada de mercadorias destinadas à comercialização na área e tributação na internação para o restante do país. A administração cabe à Suframa nas ALC da Amazônia Ocidental e de Macapá-Santana.",
+       "questoes": [
+        {
+         "pergunta": "Comparadas à Zona Franca de Manaus, as Áreas de Livre Comércio têm incentivos:",
+         "alternativas": [
+          "mais amplos, focados em industrialização com PPB",
+          "mais restritos, voltados sobretudo ao comércio e ao abastecimento local",
+          "idênticos, pois são o mesmo regime",
+          "inexistentes, pois ALC é só conceito geográfico"
+         ],
+         "correta": 1,
+         "explicacao": "ALC têm regime mais enxuto que a ZFM, sem o aparato de industrialização condicionada a processo produtivo básico."
+        },
+        {
+         "pergunta": "Mercadoria que entra numa Área de Livre Comércio com suspensão de tributos e depois é internada para o restante do país:",
+         "alternativas": [
+          "mantém a suspensão definitivamente",
+          "sofre a tributação própria da internação",
+          "é tratada como exportação",
+          "fica isenta por ser produto nacional"
+         ],
+         "correta": 1,
+         "explicacao": "O benefício é territorial: sair da área para o restante do país atrai a tributação da internação."
+        },
+        {
+         "pergunta": "Tabatinga (AM) e Guajará-Mirim (RO) são exemplos de:",
+         "alternativas": [
+          "Zonas de Processamento de Exportação",
+          "Áreas de Livre Comércio",
+          "portos secos",
+          "recintos alfandegados de zona secundária apenas"
+         ],
+         "correta": 1,
+         "explicacao": "Ambas são ALC de fronteira na Amazônia Ocidental, administradas com participação da Suframa."
         }
        ]
       },
@@ -30171,6 +30332,43 @@
    "salario": "R$ 21.177,10 iniciais (fixo de R$ 13.008,79 + prêmio de produtividade de R$ 8.168,31)",
    "beneficios": "Prêmio de produtividade incluído na remuneração inicial acima, além dos benefícios do cargo",
    "prova": "Foram em 28/02/2026 e 01/03/2026 (P1 Gerais, P2 Básicos e P3 Específicos peso 2)",
+   "provasResumo": "não foram no mesmo dia: 2 dias, 3 turnos (sábado à tarde; domingo de manhã e à tarde)",
+   "provasNota": "Formato do último edital (nº 02/2025, FCC), já realizado e homologado em 02/07/2026 — referência até sair novo edital, sem garantia de repetir o formato. Não houve prova discursiva. Total de 260 questões e 340 pontos; mínimos cumulativos de 50% em cada prova e 60% do total ponderado (204/340). O horário exato de cada turno não constava do edital de abertura, só o turno.",
+   "provas": [
+    {
+     "nome": "Prova 1 — Conhecimentos Gerais",
+     "materias": "Língua Portuguesa (30), Matemática Financeira/Estatística (15), Raciocínio Crítico (15), Inglês (10), Administração Geral e Pública (15) e Economia e Finanças Públicas (15)",
+     "questoes": "100 questões de 5 alternativas",
+     "pontos": "peso 1 = 100 pontos; mínimo de 50%",
+     "carater": "eliminatório e classificatório",
+     "data": "28/02/2026 (sábado)",
+     "horario": "tarde",
+     "duracao": "4 horas",
+     "observacao": ""
+    },
+    {
+     "nome": "Prova 2 — Conhecimentos Básicos",
+     "materias": "Direito Constitucional, Administrativo, Civil, Empresarial, Financeiro e Penal (25), Direito Tributário (15), Legislação Tributária (15), Contabilidade Geral (15) e Auditoria (10)",
+     "questoes": "80 questões de 5 alternativas",
+     "pontos": "peso 1 = 80 pontos; mínimo de 50%",
+     "carater": "eliminatório e classificatório",
+     "data": "01/03/2026 (domingo)",
+     "horario": "manhã",
+     "duracao": "4 horas",
+     "observacao": ""
+    },
+    {
+     "nome": "Prova 3 — Conhecimentos Específicos (Gestão Tributária)",
+     "materias": "Direito Tributário Avançado (25), Legislação Tributária Avançada (25), Contabilidade Avançada e de Custos (20) e Fluência de Dados (10)",
+     "questoes": "80 questões de 5 alternativas",
+     "pontos": "peso 2 = 160 pontos; mínimo de 50% (80 pontos ponderados)",
+     "carater": "eliminatório e classificatório",
+     "data": "01/03/2026 (domingo)",
+     "horario": "tarde",
+     "duracao": "4 horas",
+     "observacao": ""
+    }
+   ],
    "formacao": "Ensino superior completo em qualquer área",
    "vagas": "200 no total (150 Gestão Tributária + 50 TIC; 189 ampla concorrência)",
    "vagasPcd": "11 no total (8 em Gestão Tributária + 3 em TIC)",
@@ -45024,7 +45222,7 @@
        "id": "sefaz-direitos-penal-crimes-ordem-tributaria-8137",
        "nome": "Direito Penal — Lei Federal nº 8.137/1990: crimes contra a ordem tributária",
        "incidencia": "alta",
-       "resumo": "A Lei 8.137/1990 define crimes contra a ordem tributária praticados por particulares e por funcionários públicos. Suprimir ou reduzir tributo mediante omissão de informação, declaração falsa, falsificação de documento fiscal ou não fornecimento de nota fiscal, entre outras condutas, é crime material: consuma-se, em regra, com a constituição definitiva do crédito tributário (Súmula Vinculante 24). O pagamento integral do débito, nos termos legais, extingue a punibilidade, ressalvado o devedor contumaz definitivo inscrito no Cadin (LC 225/2026, arts. 49 a 54).",
+       "resumo": "A Lei 8.137/1990 define crimes contra a ordem tributária praticados por particulares e por funcionários públicos. Suprimir ou reduzir tributo mediante omissão de informação, declaração falsa, falsificação de documento fiscal ou não fornecimento de nota fiscal, entre outras condutas, é crime material: consuma-se, em regra, com a constituição definitiva do crédito tributário (Súmula Vinculante 24). O pagamento integral do débito, nos termos legais, extingue a punibilidade, ressalvado o devedor contumaz definitivo inscrito no Cadin (LC 225/2026, arts. 49 a 54). Atenção: LC 225/2026 e LC 227/2026 são posteriores ao corte de 27/11/2025 do Edital SEFAZ-SP 02/2025 (retificação do Edital 02/2026) — não caíam naquele edital; ficam como preparação para o próximo.",
        "questoes": [
         {
          "pergunta": "Nos crimes materiais contra a ordem tributária, a consumação ocorre, em regra:",
@@ -47596,14 +47794,14 @@
      "id": "sefaz-leg-tributaria",
      "nome": "Legislação Tributária",
      "bloco": "Prova 2 — Conhecimentos Básicos",
-     "questoesProva": 10,
+     "questoesProva": 15,
      "peso": 1,
      "assuntos": [
       {
        "id": "sefaz-legislacao-tributaria-tributos-estaduais",
        "nome": "Tributos estaduais: ICMS, IPVA, ITCMD e IBS",
        "incidencia": "alta",
-       "resumo": "Estados instituem ICMS (circulação/transporte/comunicação), IPVA (propriedade de veículo automotor) e ITCMD (transmissão causa mortis e doação), art. 155 da CF. Com a reforma, compartilharão o IBS com DF e municípios, substituindo o ICMS até 2033. Cada tributo tem lei paulista própria e regulamento. O ITCMD com elemento de estraneidade (herança/doação no exterior) passou a ser regulado pela LC 227/2026.",
+       "resumo": "Estados instituem ICMS (circulação/transporte/comunicação), IPVA (propriedade de veículo automotor) e ITCMD (transmissão causa mortis e doação), art. 155 da CF. Com a reforma, compartilharão o IBS com DF e municípios, substituindo o ICMS até 2033. Cada tributo tem lei paulista própria e regulamento. O ITCMD com elemento de estraneidade (herança/doação no exterior) passou a ser regulado pela LC 227/2026. Atenção: LC 225/2026 e LC 227/2026 são posteriores ao corte de 27/11/2025 do Edital SEFAZ-SP 02/2025 (retificação do Edital 02/2026) — não caíam naquele edital; ficam como preparação para o próximo.",
        "questoes": [
         {
          "pergunta": "É tributo de competência estadual:",
@@ -52833,7 +53031,7 @@
        "id": "sefaz-dta-extra-itcmd-ipva-sp",
        "nome": "Extra. ITCMD progressivo e IPVA ampliado em SP após a reforma",
        "incidencia": "alta",
-       "resumo": "Em SP, o ITCMD (Lei 10.705/2000, regulada pelo Decreto 46.655/2002) deve ser lido com a EC 132/2023 e a LC 227/2026: a Constituição impõe progressividade em razão do valor do quinhão/legado/doação e a LC disciplina competência e elemento exterior, mas isso não significa cobrança imediata — em São Paulo o ITCMD segue com alíquota única de 4% até que lei estadual institua a progressividade, respeitada a anterioridade. O mesmo cuidado vale para o IPVA paulista (Lei 13.296/2008): a EC 132/2023 autorizou alcançar aeronaves e embarcações, com alíquotas diferenciáveis por tipo, valor, utilização e impacto ambiental e exceções constitucionais, porém em SP ainda não há IPVA sobre aeronaves e embarcações, por falta de lei estadual, que ainda deverá observar a anterioridade. A EC 137/2025, por sua vez, imuniza do IPVA os veículos terrestres de passageiros, caminhonetes e mistos com 20 anos ou mais de fabricação, exceto micro-ônibus, ônibus, reboques e semirreboques.",
+       "resumo": "Em SP, o ITCMD (Lei 10.705/2000, regulada pelo Decreto 46.655/2002) deve ser lido com a EC 132/2023 e a LC 227/2026: a Constituição impõe progressividade em razão do valor do quinhão/legado/doação e a LC disciplina competência e elemento exterior, mas isso não significa cobrança imediata — em São Paulo o ITCMD segue com alíquota única de 4% até que lei estadual institua a progressividade, respeitada a anterioridade. O mesmo cuidado vale para o IPVA paulista (Lei 13.296/2008): a EC 132/2023 autorizou alcançar aeronaves e embarcações, com alíquotas diferenciáveis por tipo, valor, utilização e impacto ambiental e exceções constitucionais, porém em SP ainda não há IPVA sobre aeronaves e embarcações, por falta de lei estadual, que ainda deverá observar a anterioridade. A EC 137/2025, por sua vez, imuniza do IPVA os veículos terrestres de passageiros, caminhonetes e mistos com 20 anos ou mais de fabricação, exceto micro-ônibus, ônibus, reboques e semirreboques. Atenção: LC 225/2026 e LC 227/2026 são posteriores ao corte de 27/11/2025 do Edital SEFAZ-SP 02/2025 (retificação do Edital 02/2026) — não caíam naquele edital; ficam como preparação para o próximo.",
        "questoes": [
         {
          "pergunta": "A lei paulista do ITCMD é a:",
@@ -53621,7 +53819,7 @@
        "id": "sefaz-lta-extra-devedor-contumaz-sp",
        "nome": "Extra. Devedor contumaz e conformidade em SP (LCE 1.320/2018 e LC 225/2026)",
        "incidencia": "alta",
-       "resumo": "Em São Paulo, a conformidade é estruturada pelo programa Nos Conformes (LCE 1.320/2018), que classifica contribuintes do ICMS por perfil de risco nas categorias A+, A, B, C, D e E, além da categoria NC (não classificado), com autorregularização e contrapartidas aos bem classificados e tratamento mais rigoroso aos de maior risco. A LC 225/2026 trouxe o conceito nacional de devedor contumaz (inadimplência substancial, reiterada e injustificada), admitindo que a legislação estadual própria fixe valores distintos para o critério substancial no âmbito estadual. Conformidade não é anistia: quem descumpre de forma contumaz perde benefícios e facilidades.",
+       "resumo": "Em São Paulo, a conformidade é estruturada pelo programa Nos Conformes (LCE 1.320/2018), que classifica contribuintes do ICMS por perfil de risco nas categorias A+, A, B, C, D e E, além da categoria NC (não classificado), com autorregularização e contrapartidas aos bem classificados e tratamento mais rigoroso aos de maior risco. A LC 225/2026 trouxe o conceito nacional de devedor contumaz (inadimplência substancial, reiterada e injustificada), admitindo que a legislação estadual própria fixe valores distintos para o critério substancial no âmbito estadual. Conformidade não é anistia: quem descumpre de forma contumaz perde benefícios e facilidades. Atenção: LC 225/2026 e LC 227/2026 são posteriores ao corte de 27/11/2025 do Edital SEFAZ-SP 02/2025 (retificação do Edital 02/2026) — não caíam naquele edital; ficam como preparação para o próximo.",
        "questoes": [
         {
          "pergunta": "O Nos Conformes (LCE 1.320/2018) classifica contribuintes do ICMS por:",
@@ -55777,7 +55975,7 @@
       {
        "id": "sefaz-fd-extra-resolucao-sf-20-2012-sigilo",
        "incidencia": "alta",
-       "nome": "Extra. Sigilo fiscal e funcional: CTN arts. 198-199 e Resolução SF nº 20/2012",
+       "nome": "Sigilo fiscal e funcional: CTN arts. 198-199 e Resolução SF nº 20/2012",
        "resumo": "O sigilo fiscal (CTN, art. 198) veda à Fazenda Pública e a seus servidores divulgar informações obtidas em razão do ofício sobre a situação econômica ou financeira do sujeito passivo e sobre a natureza e o estado de seus negócios, ressalvadas hipóteses legais como requisição judicial, solicitação de autoridade administrativa no interesse da administração pública e os casos de publicidade previstos em lei (inscrições em dívida ativa, parcelamentos, benefícios fiscais, representações fiscais para fins penais). O art. 199 permite a permuta de informações entre Fazendas mediante convênio e a assistência mútua para fiscalização. Em São Paulo, a Resolução SF nº 20/2012 (com alterações da Resolução SFP nº 42/2020) disciplina, no âmbito da Secretaria da Fazenda, o tratamento, o acesso e o compartilhamento de dados protegidos por sigilo fiscal, impondo controle de acesso, finalidade específica, registro e responsabilização do servidor (sigilo funcional): quem acessa dado sigiloso sem necessidade do serviço ou o divulga responde administrativa, civil e penalmente. Na prática de dados: mínimo necessário, acesso por perfil, trilha de auditoria e nunca expor dado sigiloso em ferramenta externa sem base legal.",
        "questoes": [
         {
@@ -55853,6 +56051,88 @@
          ],
          "correta": 2,
          "explicacao": "Alucinação e sigilo fiscal impõem verificação humana e proteção dos dados."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-fd-anonimizacao-retencao",
+       "nome": "Anonimização, mascaramento e políticas de retenção de dados",
+       "incidencia": "alta",
+       "resumo": "Anonimização torna o dado não associável a uma pessoa, de forma irreversível nos meios disponíveis — dado anonimizado sai do âmbito da LGPD (art. 12), salvo reversão com esforço razoável. Pseudonimização mantém possibilidade de reidentificação com informação adicional guardada separadamente, e o dado continua pessoal. Mascaramento oculta parte do dado na exibição ou em ambientes de teste (ex.: CPF 123.***.***-45). Política de retenção define por quanto tempo cada dado fica guardado e quando é eliminado: a LGPD manda eliminar após o término do tratamento (art. 16), ressalvadas hipóteses como obrigação legal, estudo por órgão de pesquisa e uso exclusivo anonimizado.",
+       "questoes": [
+        {
+         "pergunta": "Dado anonimizado de forma irreversível, sem meios razoáveis de reversão:",
+         "alternativas": [
+          "continua sendo dado pessoal sensível",
+          "não é considerado dado pessoal para fins da LGPD",
+          "só pode ser tratado com consentimento",
+          "deve ser eliminado em 30 dias"
+         ],
+         "correta": 1,
+         "explicacao": "LGPD, art. 12: dado anonimizado não é dado pessoal, salvo se o processo puder ser revertido com esforços razoáveis."
+        },
+        {
+         "pergunta": "Na pseudonimização, o dado:",
+         "alternativas": [
+          "deixa de ser dado pessoal",
+          "continua dado pessoal, pois pode ser reidentificado com informação adicional",
+          "é automaticamente eliminado",
+          "só existe em ambiente de teste"
+         ],
+         "correta": 1,
+         "explicacao": "Pseudonimização reduz risco, mas a reidentificação continua possível com a chave guardada à parte; segue sendo dado pessoal."
+        },
+        {
+         "pergunta": "Encerrado o tratamento, a regra da LGPD é eliminar os dados pessoais, EXCETO quando houver:",
+         "alternativas": [
+          "interesse comercial do controlador",
+          "obrigação legal ou regulatória de conservação",
+          "espaço sobrando no servidor",
+          "pedido verbal de um funcionário"
+         ],
+         "correta": 1,
+         "explicacao": "Art. 16 da LGPD lista hipóteses de conservação, como cumprimento de obrigação legal/regulatória."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-fd-conformidade-lgpd-marco-civil",
+       "nome": "Conformidade legal e regulatória (LGPD, Marco Civil da Internet)",
+       "incidencia": "alta",
+       "resumo": "Conformidade em dados combina LGPD (Lei nº 13.709/2018) e Marco Civil da Internet (Lei nº 12.965/2014). Na LGPD: bases legais do art. 7º (e art. 11 para sensíveis), princípios do art. 6º, direitos do titular, encarregado (DPO), relatório de impacto e comunicação de incidente à ANPD e ao titular em prazo razoável. No Marco Civil: neutralidade de rede, guarda de registros de conexão por 1 ano pelo provedor de conexão e de acesso a aplicações por 6 meses pelo provedor de aplicações, sigilo das comunicações e responsabilidade do provedor de aplicações por conteúdo de terceiros, em regra, só após descumprir ordem judicial específica de remoção (art. 19).",
+       "questoes": [
+        {
+         "pergunta": "Pelo Marco Civil da Internet, os registros de conexão devem ser guardados pelo provedor de conexão por:",
+         "alternativas": [
+          "6 meses",
+          "1 ano",
+          "2 anos",
+          "5 anos"
+         ],
+         "correta": 1,
+         "explicacao": "Art. 13 do Marco Civil: guarda de registros de conexão por 1 ano. Registros de acesso a aplicações: 6 meses (art. 15)."
+        },
+        {
+         "pergunta": "Em regra, o provedor de aplicações só responde civilmente por conteúdo gerado por terceiros se:",
+         "alternativas": [
+          "o conteúdo for ofensivo",
+          "descumprir ordem judicial específica de remoção do conteúdo",
+          "não tiver encarregado de dados",
+          "cobrar pelo serviço"
+         ],
+         "correta": 1,
+         "explicacao": "Art. 19 do Marco Civil: responsabilidade, em regra, após ordem judicial específica não cumprida."
+        },
+        {
+         "pergunta": "Na LGPD, a comunicação de incidente de segurança com risco relevante deve ser feita:",
+         "alternativas": [
+          "só ao titular, em até 5 anos",
+          "à ANPD e ao titular, em prazo razoável",
+          "apenas internamente, sem registro",
+          "ao Marco Civil, por petição"
+         ],
+         "correta": 1,
+         "explicacao": "Art. 48 da LGPD: comunicar à autoridade nacional e ao titular em prazo razoável."
         }
        ]
       }

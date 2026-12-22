@@ -1,1 +1,5 @@
-{"versaoDados": 5, "urlDados": "https://raw.githubusercontent.com/araujinhonixon-crypto/auditorquest-dados/main/editais.json", "sha256": "e7ca778918371923c85bd1291ba5e2a7a5d3d29df3dffe5df1d9ca66e2039b10"}
+{
+  "versaoDados": 6,
+  "urlDados": "https://raw.githubusercontent.com/araujinhonixon-crypto/auditorquest-dados/main/editais.json",
+  "sha256": "e5993efc9e119c26983b82a2249004960baa7ec2676909539a84adbc7908cd39"
+}
