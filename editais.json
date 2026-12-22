@@ -1,5 +1,5 @@
 {
- "versaoDados": 2,
+ "versaoDados": 3,
  "atualizadoEm": "22/12/2026",
  "concursos": [
   {
@@ -64,7 +64,8 @@
          "correta": 2,
          "explicacao": "Editorial é gênero opinativo: defende tese para convencer."
         }
-       ]
+       ],
+       "compartilhado": "comp-001"
       },
       {
        "id": "rfb-portugues-2-1",
@@ -269,7 +270,8 @@
          "correta": 1,
          "explicacao": "'A fim de que' indica propósito; 'desde que' indica condição."
         }
-       ]
+       ],
+       "compartilhado": "comp-002"
       },
       {
        "id": "rfb-portugues-3-1-3",
@@ -433,7 +435,8 @@
          "correta": 1,
          "explicacao": "Textos técnicos buscam denotação e precisão."
         }
-       ]
+       ],
+       "compartilhado": "comp-003"
       },
       {
        "id": "rfb-portugues-5-1",
@@ -679,7 +682,8 @@
          "correta": 3,
          "explicacao": "'Que todos compareçam' é o sujeito de 'é necessário'."
         }
-       ]
+       ],
+       "compartilhado": "comp-004"
       },
       {
        "id": "rfb-portugues-6-4",
@@ -720,7 +724,8 @@
          "correta": 2,
          "explicacao": "'Se' apassivador: 'casas são vendidas', verbo no plural."
         }
-       ]
+       ],
+       "compartilhado": "comp-005"
       },
       {
        "id": "rfb-portugues-6-5",
@@ -761,7 +766,8 @@
          "correta": 1,
          "explicacao": "Obedecer é transitivo indireto: obedecer a; a + as = às."
         }
-       ]
+       ],
+       "compartilhado": "comp-006"
       },
       {
        "id": "rfb-portugues-6-6",
@@ -925,7 +931,8 @@
          "correta": 1,
          "explicacao": "Referir-se a + as informações = às informações."
         }
-       ]
+       ],
+       "compartilhado": "comp-007"
       },
       {
        "id": "rfb-portugues-9-1",
@@ -966,7 +973,8 @@
          "correta": 0,
          "explicacao": "Vírgula após oração adverbial anteposta."
         }
-       ]
+       ],
+       "compartilhado": "comp-008"
       },
       {
        "id": "rfb-portugues-9-2",
@@ -1089,7 +1097,8 @@
          "correta": 1,
          "explicacao": "'Entregaram-se os documentos' = os documentos foram entregues."
         }
-       ]
+       ],
+       "compartilhado": "comp-009"
       },
       {
        "id": "rfb-portugues-10-3",
@@ -1171,7 +1180,8 @@
          "correta": 3,
          "explicacao": "'Somente' exclui os não aprovados."
         }
-       ]
+       ],
+       "compartilhado": "comp-010"
       },
       {
        "id": "rfb-portugues-11-1",
@@ -1344,7 +1354,8 @@
          "correta": 3,
          "explicacao": "Resume o tema e a afirmação central com o dado principal."
         }
-       ]
+       ],
+       "compartilhado": "comp-011"
       },
       {
        "id": "rfb-ingles-1-3",
@@ -2296,7 +2307,8 @@
          "correta": 0,
          "explicacao": "25% de 400 = 100."
         }
-       ]
+       ],
+       "compartilhado": "comp-012"
       },
       {
        "id": "rfb-rlm-estatistica-1-9",
@@ -3075,7 +3087,8 @@
          "correta": 1,
          "explicacao": "0,8 × 0,5 / 0,4 = 0,4/0,4 = 1,0."
         }
-       ]
+       ],
+       "compartilhado": "comp-013"
       },
       {
        "id": "rfb-rlm-estatistica-2-2-4-1",
@@ -3280,7 +3293,8 @@
          "correta": 0,
          "explicacao": "Erro-padrão cai com √n; viés de seleção não some só com n."
         }
-       ]
+       ],
+       "compartilhado": "comp-014"
       },
       {
        "id": "rfb-rlm-estatistica-2-3-2",
@@ -3403,7 +3417,8 @@
          "correta": 1,
          "explicacao": "Ausência de evidência não é prova de H0."
         }
-       ]
+       ],
+       "compartilhado": "comp-015"
       },
       {
        "id": "rfb-rlm-estatistica-2-3-5",
@@ -4437,7 +4452,8 @@
          "correta": 0,
          "explicacao": "São as ações de controle abstrato de competência originária do STF."
         }
-       ]
+       ],
+       "compartilhado": "comp-022"
       },
       {
        "id": "rfb-constitucional-8-4",
@@ -4642,7 +4658,8 @@
          "correta": 1,
          "explicacao": "Art. 4º, II e X, da CF."
         }
-       ]
+       ],
+       "compartilhado": "comp-016"
       },
       {
        "id": "rfb-constitucional-12",
@@ -4765,7 +4782,8 @@
          "correta": 0,
          "explicacao": "Art. 37, § 6º, da CF."
         }
-       ]
+       ],
+       "compartilhado": "comp-017"
       },
       {
        "id": "rfb-constitucional-13-3",
@@ -4806,7 +4824,8 @@
          "correta": 1,
          "explicacao": "MI 670, 708 e 712; militares não têm direito de greve nem sindicalização (art. 142, § 3º, IV)."
         }
-       ]
+       ],
+       "compartilhado": "comp-018"
       },
       {
        "id": "rfb-constitucional-14-1-1",
@@ -4847,7 +4866,8 @@
          "correta": 2,
          "explicacao": "Art. 71, caput, da CF."
         }
-       ]
+       ],
+       "compartilhado": "comp-019"
       },
       {
        "id": "rfb-constitucional-14-1-2",
@@ -4970,7 +4990,8 @@
          "correta": 1,
          "explicacao": "Art. 66, § 4º; apreciado em 30 dias do recebimento."
         }
-       ]
+       ],
+       "compartilhado": "comp-020"
       },
       {
        "id": "rfb-constitucional-14-2-1",
@@ -5339,7 +5360,8 @@
          "correta": 2,
          "explicacao": "Art. 134, com autonomia reforçada pela EC 80/2014."
         }
-       ]
+       ],
+       "compartilhado": "comp-021"
       },
       {
        "id": "rfb-constitucional-16",
@@ -5676,7 +5698,8 @@
          "correta": 1,
          "explicacao": "Legalidade estrita para a Administração; autonomia da vontade para o particular."
         }
-       ]
+       ],
+       "compartilhado": "comp-023"
       },
       {
        "id": "rfb-administrativo-2-1",
@@ -5881,7 +5904,8 @@
          "correta": 2,
          "explicacao": "Art. 5º, LXIX: MS contra ilegalidade ou abuso de poder de autoridade."
         }
-       ]
+       ],
+       "compartilhado": "comp-024"
       },
       {
        "id": "rfb-administrativo-3-1",
@@ -5963,7 +5987,8 @@
          "correta": 0,
          "explicacao": "Finalidade e objeto ilícitos não se convalidam; competência delegável e forma não essencial, sim."
         }
-       ]
+       ],
+       "compartilhado": "comp-025"
       },
       {
        "id": "rfb-administrativo-3-3",
@@ -7439,7 +7464,8 @@
          "correta": 0,
          "explicacao": "Art. 23 da Lei 8.429/1992, com a redação da Lei 14.230/2021."
         }
-       ]
+       ],
+       "compartilhado": "comp-026"
       },
       {
        "id": "rfb-administrativo-13",
@@ -7480,7 +7506,8 @@
          "correta": 1,
          "explicacao": "Art. 174 da Lei 14.133/2021; publicidade no PNCP é condição de eficácia do contrato."
         }
-       ]
+       ],
+       "compartilhado": "comp-027"
       },
       {
        "id": "rfb-administrativo-14-1-1",
@@ -8546,7 +8573,8 @@
          "correta": 3,
          "explicacao": "Termo de fomento: proposta da OSC; acordo de cooperação: sem transferência de recursos."
         }
-       ]
+       ],
+       "compartilhado": "comp-028"
       },
       {
        "id": "rfb-administrativo-18",
@@ -8587,7 +8615,8 @@
          "correta": 0,
          "explicacao": "Art. 48 da LGPD."
         }
-       ]
+       ],
+       "compartilhado": "comp-029"
       },
       {
        "id": "rfb-administrativo-19",
@@ -8628,7 +8657,8 @@
          "correta": 1,
          "explicacao": "Art. 8º da LAI; transparência passiva é a resposta a pedidos."
         }
-       ]
+       ],
+       "compartilhado": "comp-030"
       }
      ]
     },
@@ -8719,7 +8749,8 @@
          "correta": 1,
          "explicacao": "Custo maior reduz a oferta a cada preço: equilíbrio com preço mais alto e quantidade menor."
         }
-       ]
+       ],
+       "compartilhado": "comp-031"
       },
       {
        "id": "rfb-economia-1-3",
@@ -8760,7 +8791,8 @@
          "correta": 0,
          "explicacao": "Com |elasticidade|<1, o efeito preço domina o efeito quantidade sobre a receita."
         }
-       ]
+       ],
+       "compartilhado": "comp-032"
       },
       {
        "id": "rfb-economia-1-4",
@@ -8801,7 +8833,8 @@
          "correta": 3,
          "explicacao": "Excedente do consumidor é disposição a pagar menos preço pago, área sob a demanda acima do preço."
         }
-       ]
+       ],
+       "compartilhado": "comp-033"
       },
       {
        "id": "rfb-economia-1-5",
@@ -9088,7 +9121,8 @@
          "correta": 0,
          "explicacao": "Somar intermediários e finais contaria o mesmo valor várias vezes."
         }
-       ]
+       ],
+       "compartilhado": "comp-034"
       },
       {
        "id": "rfb-economia-2-2",
@@ -9170,7 +9204,8 @@
          "correta": 2,
          "explicacao": "Reajustes automáticos pelo passado reproduzem a inflação corrente: inércia."
         }
-       ]
+       ],
+       "compartilhado": "comp-035"
       },
       {
        "id": "rfb-economia-2-4",
@@ -9252,7 +9287,8 @@
          "correta": 0,
          "explicacao": "O CMN define a meta; o BC conduz a política monetária para cumpri-la."
         }
-       ]
+       ],
+       "compartilhado": "comp-036"
       },
       {
        "id": "rfb-economia-2-6",
@@ -9293,7 +9329,8 @@
          "correta": 3,
          "explicacao": "Na equivalência ricardiana, o setor privado internaliza o imposto futuro e poupa o corte."
         }
-       ]
+       ],
+       "compartilhado": "comp-037"
       },
       {
        "id": "rfb-economia-2-7",
@@ -9375,7 +9412,8 @@
          "correta": 1,
          "explicacao": "Com juros no piso e LM horizontal, expandir moeda não reduz juros; fiscal eleva produto sem crowding out."
         }
-       ]
+       ],
+       "compartilhado": "comp-038"
       },
       {
        "id": "rfb-economia-2-9",
@@ -9621,7 +9659,8 @@
          "correta": 3,
          "explicacao": "Timing errado transforma remédio contracíclico em combustível do ciclo."
         }
-       ]
+       ],
+       "compartilhado": "comp-039"
       },
       {
        "id": "rfb-economia-3-2-1",
@@ -10163,7 +10202,8 @@
          "correta": 2,
          "explicacao": "Missão é propósito; visão é o futuro desejado."
         }
-       ]
+       ],
+       "compartilhado": "comp-040"
       },
       {
        "id": "rfb-adm-publica-1-1-3-2",
@@ -10204,7 +10244,8 @@
          "correta": 1,
          "explicacao": "Ele converte diretrizes em compromissos gerenciais mensuráveis."
         }
-       ]
+       ],
+       "compartilhado": "comp-041"
       },
       {
        "id": "rfb-adm-publica-1-1-3-3",
@@ -10245,7 +10286,8 @@
          "correta": 0,
          "explicacao": "Operacional detalha a execução concreta da diretriz."
         }
-       ]
+       ],
+       "compartilhado": "comp-042"
       },
       {
        "id": "rfb-adm-publica-1-2-1-1",
@@ -10286,7 +10328,8 @@
          "correta": 3,
          "explicacao": "Socialização é o processo de aprender 'como as coisas são feitas aqui'."
         }
-       ]
+       ],
+       "compartilhado": "comp-043"
       },
       {
        "id": "rfb-adm-publica-1-2-1-2",
@@ -10327,7 +10370,8 @@
          "correta": 2,
          "explicacao": "Transacional troca; transformacional eleva motivação e propósito."
         }
-       ]
+       ],
+       "compartilhado": "comp-044"
       },
       {
        "id": "rfb-adm-publica-1-2-1-3",
@@ -10368,7 +10412,8 @@
          "correta": 1,
          "explicacao": "Riqueza do canal deve acompanhar complexidade e sensibilidade da mensagem."
         }
-       ]
+       ],
+       "compartilhado": "comp-045"
       },
       {
        "id": "rfb-adm-publica-1-2-1-4",
@@ -10409,7 +10454,8 @@
          "correta": 0,
          "explicacao": "Conflito inicial é etapa normal rumo a normas e desempenho."
         }
-       ]
+       ],
+       "compartilhado": "comp-046"
       },
       {
        "id": "rfb-adm-publica-1-2-2-1",
@@ -10491,7 +10537,8 @@
          "correta": 2,
          "explicacao": "Aproveitar competências onde geram mais valor é objetivo do modelo."
         }
-       ]
+       ],
+       "compartilhado": "comp-047"
       },
       {
        "id": "rfb-adm-publica-1-2-2-3",
@@ -10532,7 +10579,8 @@
          "correta": 1,
          "explicacao": "Critérios tipo SMART tornam a pactuação e a avaliação objetivas."
         }
-       ]
+       ],
+       "compartilhado": "comp-048"
       },
       {
        "id": "rfb-adm-publica-1-3-1-1",
@@ -10696,7 +10744,8 @@
          "correta": 1,
          "explicacao": "Responsabilidade ponta a ponta é marca da abordagem por processos."
         }
-       ]
+       ],
+       "compartilhado": "comp-049"
       },
       {
        "id": "rfb-adm-publica-1-3-2-2",
@@ -10737,7 +10786,8 @@
          "correta": 0,
          "explicacao": "Melhorar etapas não-gargalo não aumenta a vazão total."
         }
-       ]
+       ],
+       "compartilhado": "comp-050"
       },
       {
        "id": "rfb-adm-publica-1-3-2-3",
@@ -10983,7 +11033,8 @@
          "correta": 2,
          "explicacao": "Prebenda é o cargo como fonte de renda e favor, não função pública impessoal."
         }
-       ]
+       ],
+       "compartilhado": "comp-051"
       },
       {
        "id": "rfb-adm-publica-2-1-1-2",
@@ -11024,7 +11075,8 @@
          "correta": 1,
          "explicacao": "Seleção por mérito rompe com nomeações patrimonialistas."
         }
-       ]
+       ],
+       "compartilhado": "comp-052"
       },
       {
        "id": "rfb-adm-publica-2-1-1-3",
@@ -11065,7 +11117,8 @@
          "correta": 0,
          "explicacao": "Autonomia em troca de resultados mensuráveis é a lógica do contrato de gestão."
         }
-       ]
+       ],
+       "compartilhado": "comp-053"
       },
       {
        "id": "rfb-adm-publica-2-1-2-1",
@@ -12222,7 +12275,8 @@
          "correta": 0,
          "explicacao": "INNER JOIN mantém só linhas com correspondência dos dois lados."
         }
-       ]
+       ],
+       "compartilhado": "comp-054"
       },
       {
        "id": "rfb-fluencia-dados-7-2",
@@ -12796,7 +12850,8 @@
          "correta": 2,
          "explicacao": "Mudança de comportamento e de contexto exige reavaliação periódica."
         }
-       ]
+       ],
+       "compartilhado": "comp-055"
       },
       {
        "id": "rfb-fluencia-dados-11-3",
@@ -14199,7 +14254,8 @@
          "correta": 0,
          "explicacao": "Só a mudança do modelo de negócios, rara e demonstrável, permite reclassificar."
         }
-       ]
+       ],
+       "compartilhado": "comp-056"
       },
       {
        "id": "rfb-contabilidade-7",
@@ -14240,7 +14296,8 @@
          "correta": 3,
          "explicacao": "Ativo contingente só vira ativo quando a realização é praticamente certa."
         }
-       ]
+       ],
+       "compartilhado": "comp-057"
       },
       {
        "id": "rfb-contabilidade-8",
@@ -14363,7 +14420,8 @@
          "correta": 0,
          "explicacao": "Valor em uso é o valor presente dos fluxos futuros do uso contínuo e da alienação final."
         }
-       ]
+       ],
+       "compartilhado": "comp-058"
       },
       {
        "id": "rfb-contabilidade-11",
@@ -14732,7 +14790,8 @@
          "correta": 3,
          "explicacao": "Descontam-se os pagamentos pela taxa implícita ou incremental de empréstimo."
         }
-       ]
+       ],
+       "compartilhado": "comp-059"
       },
       {
        "id": "rfb-contabilidade-20",
@@ -14814,7 +14873,8 @@
          "correta": 1,
          "explicacao": "Sem amortização; teste de recuperabilidade ao menos anual."
         }
-       ]
+       ],
+       "compartilhado": "comp-060"
       },
       {
        "id": "rfb-contabilidade-22",
@@ -14896,7 +14956,8 @@
          "correta": 3,
          "explicacao": "Valor justo não é ajustado por custos de transação (estes podem afetar o reconhecimento inicial)."
         }
-       ]
+       ],
+       "compartilhado": "comp-061"
       },
       {
        "id": "rfb-contabilidade-24",
@@ -14937,7 +14998,8 @@
          "correta": 2,
          "explicacao": "A devolução ajusta o saldo diferido e o excesso vai ao resultado."
         }
-       ]
+       ],
+       "compartilhado": "comp-062"
       },
       {
        "id": "rfb-contabilidade-25-1",
@@ -14978,7 +15040,8 @@
          "correta": 1,
          "explicacao": "Critério temporal de classificação do balanço."
         }
-       ]
+       ],
+       "compartilhado": "comp-063"
       },
       {
        "id": "rfb-contabilidade-25-2",
@@ -15019,7 +15082,8 @@
          "correta": 0,
          "explicacao": "Deduções que levam da receita bruta à receita líquida."
         }
-       ]
+       ],
+       "compartilhado": "comp-064"
       },
       {
        "id": "rfb-contabilidade-25-3",
@@ -15060,7 +15124,8 @@
          "correta": 3,
          "explicacao": "Hedge de fluxo de caixa: ORA, com reclassificação posterior ao resultado."
         }
-       ]
+       ],
+       "compartilhado": "comp-065"
       },
       {
        "id": "rfb-contabilidade-25-4",
@@ -15101,7 +15166,8 @@
          "correta": 2,
          "explicacao": "Faculdade do art. 186, §2º, da Lei nº 6.404/1976."
         }
-       ]
+       ],
+       "compartilhado": "comp-066"
       },
       {
        "id": "rfb-contabilidade-25-5",
@@ -15224,7 +15290,8 @@
          "correta": 3,
          "explicacao": "Critério da NBC TG 23 para mudança voluntária de política."
         }
-       ]
+       ],
+       "compartilhado": "comp-067"
       },
       {
        "id": "rfb-contabilidade-27",
@@ -15315,7 +15382,8 @@
          "correta": 1,
          "explicacao": "Convergência às normas internacionais de auditoria (ISA/IAASB)."
         }
-       ]
+       ],
+       "compartilhado": "comp-068"
       },
       {
        "id": "rfb-auditoria-1-2",
@@ -15356,7 +15424,8 @@
          "correta": 0,
          "explicacao": "Projeção e avaliação são exigidas pela NBC TA 530."
         }
-       ]
+       ],
+       "compartilhado": "comp-069"
       },
       {
        "id": "rfb-auditoria-1-3",
@@ -15397,7 +15466,8 @@
          "correta": 3,
          "explicacao": "Hipótese típica da NBC TA 330."
         }
-       ]
+       ],
+       "compartilhado": "comp-070"
       },
       {
        "id": "rfb-auditoria-1-4",
@@ -15438,7 +15508,8 @@
          "correta": 2,
          "explicacao": "Busca evidência sobre existência e direitos do saldo."
         }
-       ]
+       ],
+       "compartilhado": "comp-071"
       },
       {
        "id": "rfb-auditoria-1-5",
@@ -15479,7 +15550,8 @@
          "correta": 1,
          "explicacao": "Do registro para a fonte: existência."
         }
-       ]
+       ],
+       "compartilhado": "comp-072"
       },
       {
        "id": "rfb-auditoria-1-6",
@@ -15520,7 +15592,8 @@
          "correta": 0,
          "explicacao": "Representação não substitui evidência de outras fontes."
         }
-       ]
+       ],
+       "compartilhado": "comp-073"
       },
       {
        "id": "rfb-auditoria-1-7",
@@ -15561,7 +15634,8 @@
          "correta": 3,
          "explicacao": "Indagação isolada não fornece evidência suficiente para itens relevantes."
         }
-       ]
+       ],
+       "compartilhado": "comp-074"
       },
       {
        "id": "rfb-auditoria-1-8",
@@ -15684,7 +15758,8 @@
          "correta": 0,
          "explicacao": "Superação de controles pela administração é risco clássico."
         }
-       ]
+       ],
+       "compartilhado": "comp-075"
       },
       {
        "id": "rfb-auditoria-2-2-1",
@@ -15725,7 +15800,8 @@
          "correta": 3,
          "explicacao": "Origem não comprovada de recursos é presunção clássica de omissão."
         }
-       ]
+       ],
+       "compartilhado": "comp-076"
       },
       {
        "id": "rfb-auditoria-2-2-2",
@@ -15766,7 +15842,8 @@
          "correta": 2,
          "explicacao": "Receita omitida não alimenta o caixa que paga as despesas registradas."
         }
-       ]
+       ],
+       "compartilhado": "comp-077"
       },
       {
        "id": "rfb-auditoria-2-2-3",
@@ -15807,7 +15884,8 @@
          "correta": 1,
          "explicacao": "Valor suprido sem origem é tratado como receita omitida."
         }
-       ]
+       ],
+       "compartilhado": "comp-078"
       },
       {
        "id": "rfb-auditoria-2-2-4",
@@ -15848,7 +15926,8 @@
          "correta": 0,
          "explicacao": "Compra documentada pelo fornecedor e ausente na escrita do comprador."
         }
-       ]
+       ],
+       "compartilhado": "comp-079"
       },
       {
        "id": "rfb-auditoria-2-2-5",
@@ -15889,7 +15968,8 @@
          "correta": 3,
          "explicacao": "Desconto fictício mascara o recebimento pelo valor cheio."
         }
-       ]
+       ],
+       "compartilhado": "comp-080"
       },
       {
        "id": "rfb-auditoria-2-2-6",
@@ -15930,7 +16010,8 @@
          "correta": 2,
          "explicacao": "Receita sem lastro pode ser fictícia."
         }
-       ]
+       ],
+       "compartilhado": "comp-081"
       },
       {
        "id": "rfb-auditoria-2-2-7",
@@ -15971,7 +16052,8 @@
          "correta": 1,
          "explicacao": "Procedimento analítico clássico na auditoria fiscal."
         }
-       ]
+       ],
+       "compartilhado": "comp-082"
       },
       {
        "id": "rfb-auditoria-2-3-1-1",
@@ -16094,7 +16176,8 @@
          "correta": 2,
          "explicacao": "Substância sobre a forma: uso e custeio pela empresa."
         }
-       ]
+       ],
+       "compartilhado": "comp-083"
       },
       {
        "id": "rfb-auditoria-2-3-2-2",
@@ -16135,7 +16218,8 @@
          "correta": 1,
          "explicacao": "Sem pagamento e sem transferência, a venda é fictícia."
         }
-       ]
+       ],
+       "compartilhado": "comp-084"
       },
       {
        "id": "rfb-auditoria-2-3-2-3",
@@ -16299,7 +16383,8 @@
          "correta": 1,
          "explicacao": "Passivo circulante menor eleva a liquidez aparente."
         }
-       ]
+       ],
+       "compartilhado": "comp-085"
       },
       {
        "id": "rfb-auditoria-2-4-2",
@@ -16340,7 +16425,8 @@
          "correta": 0,
          "explicacao": "Confirma se a obrigação registrada realmente existe."
         }
-       ]
+       ],
+       "compartilhado": "comp-086"
       },
       {
        "id": "rfb-auditoria-2-4-3",
@@ -16381,7 +16467,8 @@
          "correta": 3,
          "explicacao": "Confronta saídas bancárias reais com as baixas contábeis."
         }
-       ]
+       ],
+       "compartilhado": "comp-087"
       },
       {
        "id": "rfb-auditoria-2-5-1",
@@ -16422,7 +16509,8 @@
          "correta": 2,
          "explicacao": "Capacidade financeira do sócio sustenta ou derruba a operação."
         }
-       ]
+       ],
+       "compartilhado": "comp-088"
       },
       {
        "id": "rfb-auditoria-2-5-2",
@@ -16463,7 +16551,8 @@
          "correta": 1,
          "explicacao": "Ordem do art. 189 da Lei nº 6.404/1976."
         }
-       ]
+       ],
+       "compartilhado": "comp-089"
       },
       {
        "id": "rfb-auditoria-2-5-3",
@@ -16545,7 +16634,8 @@
          "correta": 3,
          "explicacao": "Corte assegura a competência em torno do encerramento."
         }
-       ]
+       ],
+       "compartilhado": "comp-090"
       },
       {
        "id": "rfb-auditoria-2-6-2",
@@ -16586,7 +16676,8 @@
          "correta": 2,
          "explicacao": "Recursos geridos paralelamente, sem registro."
         }
-       ]
+       ],
+       "compartilhado": "comp-091"
       },
       {
        "id": "rfb-auditoria-2-6-3",
@@ -16668,7 +16759,8 @@
          "correta": 0,
          "explicacao": "Necessidade, comprovação e efetividade são os requisitos."
         }
-       ]
+       ],
+       "compartilhado": "comp-092"
       },
       {
        "id": "rfb-auditoria-2-7-1",
@@ -16791,7 +16883,8 @@
          "correta": 1,
          "explicacao": "Confronto entre DI, transporte, câmbio, nota de entrada e estoque."
         }
-       ]
+       ],
+       "compartilhado": "comp-093"
       },
       {
        "id": "rfb-auditoria-3",
@@ -16832,7 +16925,8 @@
          "correta": 0,
          "explicacao": "Concorrente não tem acesso a dados bancários alheios."
         }
-       ]
+       ],
+       "compartilhado": "comp-094"
       }
      ]
     },
@@ -16882,7 +16976,8 @@
          "correta": 2,
          "explicacao": "CF, art. 156-A: IBS de Estados, DF e Municípios, com regras uniformes e Comitê Gestor."
         }
-       ]
+       ],
+       "compartilhado": "comp-095"
       },
       {
        "id": "rfb-dir-tributario-2-1",
@@ -16923,7 +17018,8 @@
          "correta": 1,
          "explicacao": "O STF reconheceu imunidade de e-books e suportes exclusivos de leitura (RE 330.817)."
         }
-       ]
+       ],
+       "compartilhado": "comp-096"
       },
       {
        "id": "rfb-dir-tributario-2-2",
@@ -16964,7 +17060,8 @@
          "correta": 0,
          "explicacao": "São os princípios do art. 145, §3º, da CF, incluídos pela reforma tributária."
         }
-       ]
+       ],
+       "compartilhado": "comp-097"
       },
       {
        "id": "rfb-dir-tributario-3",
@@ -17005,7 +17102,8 @@
          "correta": 3,
          "explicacao": "Taxas e contribuições de melhoria são vinculadas; impostos financiam despesas gerais."
         }
-       ]
+       ],
+       "compartilhado": "comp-098"
       },
       {
        "id": "rfb-dir-tributario-4",
@@ -17169,7 +17267,8 @@
          "correta": 3,
          "explicacao": "Art. 146, I a III: conflitos, limitações e normas gerais (fato gerador, base, contribuintes, lançamento, prescrição etc.)."
         }
-       ]
+       ],
+       "compartilhado": "comp-099"
       },
       {
        "id": "rfb-dir-tributario-7-2",
@@ -17333,7 +17432,8 @@
          "correta": 3,
          "explicacao": "CTN, art. 113, §1º."
         }
-       ]
+       ],
+       "compartilhado": "comp-100"
       },
       {
        "id": "rfb-dir-tributario-9",
@@ -17374,7 +17474,8 @@
          "correta": 2,
          "explicacao": "CTN, art. 118, I: irrelevância da validade jurídica (pecunia non olet)."
         }
-       ]
+       ],
+       "compartilhado": "comp-101"
       },
       {
        "id": "rfb-dir-tributario-10-1",
@@ -17415,7 +17516,8 @@
          "correta": 1,
          "explicacao": "CTN, art. 125, I."
         }
-       ]
+       ],
+       "compartilhado": "comp-102"
       },
       {
        "id": "rfb-dir-tributario-10-2",
@@ -17456,7 +17558,8 @@
          "correta": 0,
          "explicacao": "CTN, art. 123: convenções particulares não são oponíveis ao Fisco."
         }
-       ]
+       ],
+       "compartilhado": "comp-103"
       },
       {
        "id": "rfb-dir-tributario-11",
@@ -17497,7 +17600,8 @@
          "correta": 3,
          "explicacao": "CTN, art. 127, II."
         }
-       ]
+       ],
+       "compartilhado": "comp-104"
       },
       {
        "id": "rfb-dir-tributario-12-1",
@@ -17579,7 +17683,8 @@
          "correta": 1,
          "explicacao": "CTN, art. 132."
         }
-       ]
+       ],
+       "compartilhado": "comp-105"
       },
       {
        "id": "rfb-dir-tributario-12-3",
@@ -17620,7 +17725,8 @@
          "correta": 0,
          "explicacao": "São os pressupostos do caput do art. 134."
         }
-       ]
+       ],
+       "compartilhado": "comp-106"
       },
       {
        "id": "rfb-dir-tributario-12-4",
@@ -17661,7 +17767,8 @@
          "correta": 3,
          "explicacao": "CTN, art. 138, parágrafo único."
         }
-       ]
+       ],
+       "compartilhado": "comp-107"
       },
       {
        "id": "rfb-dir-tributario-12-5",
@@ -17784,7 +17891,8 @@
          "correta": 0,
          "explicacao": "Decadência: constituição; prescrição: cobrança do crédito constituído."
         }
-       ]
+       ],
+       "compartilhado": "comp-108"
       },
       {
        "id": "rfb-dir-tributario-13-3-1",
@@ -17825,7 +17933,8 @@
          "correta": 3,
          "explicacao": "CTN, art. 150, §1º."
         }
-       ]
+       ],
+       "compartilhado": "comp-109"
       },
       {
        "id": "rfb-dir-tributario-13-3-2",
@@ -17907,7 +18016,8 @@
          "correta": 1,
          "explicacao": "CTN, art. 151, parágrafo único."
         }
-       ]
+       ],
+       "compartilhado": "comp-110"
       },
       {
        "id": "rfb-dir-tributario-13-5-1",
@@ -17948,7 +18058,8 @@
          "correta": 0,
          "explicacao": "CTN, art. 174, parágrafo único, I."
         }
-       ]
+       ],
+       "compartilhado": "comp-111"
       },
       {
        "id": "rfb-dir-tributario-13-6-1",
@@ -17989,7 +18100,8 @@
          "correta": 3,
          "explicacao": "Proteção à confiança e ao direito adquirido."
         }
-       ]
+       ],
+       "compartilhado": "comp-112"
       },
       {
        "id": "rfb-dir-tributario-14",
@@ -18071,7 +18183,8 @@
          "correta": 1,
          "explicacao": "CTN, art. 204: presunção relativa (juris tantum)."
         }
-       ]
+       ],
+       "compartilhado": "comp-113"
       },
       {
        "id": "rfb-dir-tributario-16-1",
@@ -18112,7 +18225,8 @@
          "correta": 0,
          "explicacao": "CTN, art. 197, II, e LC 105/2001 para acesso fiscal a dados bancários."
         }
-       ]
+       ],
+       "compartilhado": "comp-114"
       },
       {
        "id": "rfb-dir-tributario-16-2",
@@ -18153,7 +18267,8 @@
          "correta": 3,
          "explicacao": "Tema 777 do STF (ADI 5.135)."
         }
-       ]
+       ],
+       "compartilhado": "comp-115"
       },
       {
        "id": "rfb-dir-tributario-16-3",
@@ -18194,7 +18309,8 @@
          "correta": 2,
          "explicacao": "CTN, art. 207: não impede cobrança de crédito posteriormente apurado, salvo dolo/fraude do funcionário."
         }
-       ]
+       ],
+       "compartilhado": "comp-116"
       },
       {
        "id": "rfb-dir-tributario-17",
@@ -29860,7 +29976,8 @@
          "correta": 1,
          "explicacao": "Crase também ocorre com demonstrativos começados por a."
         }
-       ]
+       ],
+       "compartilhado": "comp-007"
       },
       {
        "id": "sefaz-portugues-compreensao-interpretacao",
@@ -29901,7 +30018,8 @@
          "correta": 0,
          "explicacao": "Gênero jornalístico informativo relata fatos."
         }
-       ]
+       ],
+       "compartilhado": "comp-001"
       },
       {
        "id": "sefaz-portugues-contexto-historico",
@@ -29983,7 +30101,8 @@
          "correta": 2,
          "explicacao": "Sentido figurado de tolerar."
         }
-       ]
+       ],
+       "compartilhado": "comp-003"
       },
       {
        "id": "sefaz-portugues-discursos",
@@ -30270,7 +30389,8 @@
          "correta": 3,
          "explicacao": "Antecipam a lista detalhada."
         }
-       ]
+       ],
+       "compartilhado": "comp-008"
       },
       {
        "id": "sefaz-portugues-pronomes",
@@ -30352,7 +30472,8 @@
          "correta": 1,
          "explicacao": "Pode concordar com alunos (plural) ou com maioria."
         }
-       ]
+       ],
+       "compartilhado": "comp-005"
       },
       {
        "id": "sefaz-portugues-flexao",
@@ -30516,7 +30637,8 @@
          "correta": 1,
          "explicacao": "Necessidade de é a construção consagrada."
         }
-       ]
+       ],
+       "compartilhado": "comp-006"
       },
       {
        "id": "sefaz-portugues-coordenacao-subordinacao",
@@ -30557,7 +30679,8 @@
          "correta": 0,
          "explicacao": "Indica tempo."
         }
-       ]
+       ],
+       "compartilhado": "comp-004"
       },
       {
        "id": "sefaz-portugues-conectivos",
@@ -30598,7 +30721,8 @@
          "correta": 3,
          "explicacao": "Pois explicativo/causal equivale a porque aqui."
         }
-       ]
+       ],
+       "compartilhado": "comp-002"
       },
       {
        "id": "sefaz-portugues-redacao-frases",
@@ -30680,7 +30804,8 @@
          "correta": 1,
          "explicacao": "Só antes do sujeito restringe quem; antes do verbo, restringe a ação."
         }
-       ]
+       ],
+       "compartilhado": "comp-009"
       },
       {
        "id": "sefaz-portugues-redacao-equivalencia",
@@ -30721,7 +30846,8 @@
          "correta": 0,
          "explicacao": "Quase todos não é todos."
         }
-       ]
+       ],
+       "compartilhado": "comp-010"
       }
      ]
     },
@@ -31222,7 +31348,8 @@
          "correta": 0,
          "explicacao": "Amplia contraste visual."
         }
-       ]
+       ],
+       "compartilhado": "comp-012"
       },
       {
        "id": "sefaz-mat-financeira-medidas-descritivas",
@@ -31468,7 +31595,8 @@
          "correta": 2,
          "explicacao": "1/2×1/2 por independência."
         }
-       ]
+       ],
+       "compartilhado": "comp-013"
       },
       {
        "id": "sefaz-mat-financeira-variaveis-aleatorias",
@@ -31673,7 +31801,8 @@
          "correta": 1,
          "explicacao": "Seleção sem probabilidades conhecidas."
         }
-       ]
+       ],
+       "compartilhado": "comp-014"
       },
       {
        "id": "sefaz-mat-financeira-tamanho-amostra",
@@ -31796,7 +31925,8 @@
          "correta": 2,
          "explicacao": "É critério prévio de decisão."
         }
-       ]
+       ],
+       "compartilhado": "comp-015"
       },
       {
        "id": "sefaz-mat-financeira-erros-tipo-i-ii",
@@ -32962,7 +33092,8 @@
          "correta": 2,
          "explicacao": "Frase tópico resume o parágrafo."
         }
-       ]
+       ],
+       "compartilhado": "comp-011"
       },
       {
        "id": "sefaz-ingles-informacoes-especificas",
@@ -33750,7 +33881,8 @@
          "correta": 2,
          "explicacao": "Visão é o futuro desejado; missão é o propósito atual."
         }
-       ]
+       ],
+       "compartilhado": "comp-040"
       },
       {
        "id": "sefaz-adm-publica-planejamento-tatico",
@@ -33791,7 +33923,8 @@
          "correta": 1,
          "explicacao": "É plano de área, médio prazo, derivado da estratégia."
         }
-       ]
+       ],
+       "compartilhado": "comp-041"
       },
       {
        "id": "sefaz-adm-publica-planejamento-operacional",
@@ -33832,7 +33965,8 @@
          "correta": 1,
          "explicacao": "Normas e rotinas detalham a execução."
         }
-       ]
+       ],
+       "compartilhado": "comp-042"
       },
       {
        "id": "sefaz-adm-publica-administracao-por-objetivos",
@@ -34201,7 +34335,8 @@
          "correta": 1,
          "explicacao": "Unidades podem desenvolver culturas particulares."
         }
-       ]
+       ],
+       "compartilhado": "comp-043"
       },
       {
        "id": "sefaz-adm-publica-motivacao",
@@ -34283,7 +34418,8 @@
          "correta": 1,
          "explicacao": "É poder pessoal, não posicional."
         }
-       ]
+       ],
+       "compartilhado": "comp-044"
       },
       {
        "id": "sefaz-adm-publica-comunicacao-organizacional",
@@ -34324,7 +34460,8 @@
          "correta": 1,
          "explicacao": "É distorção deliberada, comum na subida hierárquica."
         }
-       ]
+       ],
+       "compartilhado": "comp-045"
       },
       {
        "id": "sefaz-adm-publica-equipes-trabalho",
@@ -34365,7 +34502,8 @@
          "correta": 1,
          "explicacao": "Identificabilidade das contribuições reduz a folga."
         }
-       ]
+       ],
+       "compartilhado": "comp-046"
       },
       {
        "id": "sefaz-adm-publica-tipos-controle",
@@ -35021,7 +35159,8 @@
          "correta": 1,
          "explicacao": "Critérios tipo SMART orientam a formulação."
         }
-       ]
+       ],
+       "compartilhado": "comp-048"
       },
       {
        "id": "sefaz-adm-publica-metodologias-avaliacao-desempenho",
@@ -35103,7 +35242,8 @@
          "correta": 1,
          "explicacao": "Liga estratégia a pessoas."
         }
-       ]
+       ],
+       "compartilhado": "comp-047"
       },
       {
        "id": "sefaz-adm-publica-gestao-qualidade-excelencia",
@@ -35390,7 +35530,8 @@
          "correta": 2,
          "explicacao": "Entradas são insumos transformados pelo processo."
         }
-       ]
+       ],
+       "compartilhado": "comp-049"
       },
       {
        "id": "sefaz-adm-publica-mapeamento-melhoria-processos",
@@ -35431,7 +35572,8 @@
          "correta": 1,
          "explicacao": "Retrabalho e esperas são desperdícios típicos."
         }
-       ]
+       ],
+       "compartilhado": "comp-050"
       },
       {
        "id": "sefaz-adm-publica-bpm",
@@ -35718,7 +35860,8 @@
          "correta": 2,
          "explicacao": "Prebenda: fonte de renda e prestígio do ocupante."
         }
-       ]
+       ],
+       "compartilhado": "comp-051"
       },
       {
        "id": "sefaz-adm-publica-modelo-burocratico",
@@ -35759,7 +35902,8 @@
          "correta": 1,
          "explicacao": "Fiscaliza-se o processo antes/durante, não só o resultado."
         }
-       ]
+       ],
+       "compartilhado": "comp-052"
       },
       {
        "id": "sefaz-adm-publica-modelo-gerencial",
@@ -35800,7 +35944,8 @@
          "correta": 1,
          "explicacao": "Flexibiliza meios e cobra resultados pactuados."
         }
-       ]
+       ],
+       "compartilhado": "comp-053"
       },
       {
        "id": "sefaz-adm-publica-estado-regulador",
@@ -37982,7 +38127,8 @@
          "correta": 1,
          "explicacao": "Lags internos e externos limitam o timing fiscal."
         }
-       ]
+       ],
+       "compartilhado": "comp-039"
       },
       {
        "id": "sefaz-economia-impostos-riqueza-patrimonio",
@@ -38310,7 +38456,8 @@
          "correta": 1,
          "explicacao": "Produzir mais a cada preço."
         }
-       ]
+       ],
+       "compartilhado": "comp-031"
       },
       {
        "id": "sefaz-economia-estatica-comparativa-alocacao-eficiente",
@@ -38392,7 +38539,8 @@
          "correta": 1,
          "explicacao": "Cruzamento geraria preferências contraditórias."
         }
-       ]
+       ],
+       "compartilhado": "comp-033"
       },
       {
        "id": "sefaz-economia-impostos-subsidios-escolha-consumidor",
@@ -38474,7 +38622,8 @@
          "correta": 1,
          "explicacao": "Preço de um sobe, demanda do outro aumenta."
         }
-       ]
+       ],
+       "compartilhado": "comp-032"
       },
       {
        "id": "sefaz-economia-bens-normais-inferiores-luxo",
@@ -39253,7 +39402,8 @@
          "correta": 1,
          "explicacao": "X-M < 0 indica déficit comercial."
         }
-       ]
+       ],
+       "compartilhado": "comp-034"
       },
       {
        "id": "sefaz-economia-produto-equilibrio-poupanca-investimento-is",
@@ -39376,7 +39526,8 @@
          "correta": 1,
          "explicacao": "1.000 × 1,05 = 1.050."
         }
-       ]
+       ],
+       "compartilhado": "comp-035"
       },
       {
        "id": "sefaz-economia-mercados-financeiros-moeda-politica-monetaria",
@@ -39581,7 +39732,8 @@
          "correta": 1,
          "explicacao": "Público absorve moeda sem queda de juros."
         }
-       ]
+       ],
+       "compartilhado": "comp-038"
       },
       {
        "id": "sefaz-economia-politica-fiscal-instrumentos",
@@ -39622,7 +39774,8 @@
          "correta": 1,
          "explicacao": "Retirar demanda esfria a economia."
         }
-       ]
+       ],
+       "compartilhado": "comp-037"
       },
       {
        "id": "sefaz-economia-politica-monetaria-instrumentos",
@@ -39663,7 +39816,8 @@
          "correta": 2,
          "explicacao": "Decisão hoje afeta preços com atraso."
         }
-       ]
+       ],
+       "compartilhado": "comp-036"
       },
       {
        "id": "sefaz-economia-regime-metas-inflacao",
@@ -40082,7 +40236,8 @@
          "correta": 0,
          "explicacao": "Art. 4º, III e IV: autodeterminação dos povos e não intervenção."
         }
-       ]
+       ],
+       "compartilhado": "comp-016"
       },
       {
        "id": "sefaz-direitos-constitucional-direitos-individuais-coletivos",
@@ -40369,7 +40524,8 @@
          "correta": 2,
          "explicacao": "Art. 37, II; exceções são cargos em comissão e contratações temporárias por excepcional interesse público."
         }
-       ]
+       ],
+       "compartilhado": "comp-017"
       },
       {
        "id": "sefaz-direitos-constitucional-servidores-publicos",
@@ -40410,7 +40566,8 @@
          "correta": 0,
          "explicacao": "Art. 37, XI, da CF."
         }
-       ]
+       ],
+       "compartilhado": "comp-018"
       },
       {
        "id": "sefaz-direitos-constitucional-poder-executivo-presidente",
@@ -40533,7 +40690,8 @@
          "correta": 2,
          "explicacao": "Art. 62, §3º e §7º: 60 dias prorrogáveis uma vez, totalizando até 120 dias."
         }
-       ]
+       ],
+       "compartilhado": "comp-020"
       },
       {
        "id": "sefaz-direitos-constitucional-fiscalizacao-contabil-financeira-orcamentaria",
@@ -40574,7 +40732,8 @@
          "correta": 0,
          "explicacao": "Art. 70, caput: legalidade, legitimidade e economicidade."
         }
-       ]
+       ],
+       "compartilhado": "comp-019"
       },
       {
        "id": "sefaz-direitos-constitucional-poder-judiciario-orgaos-competencias",
@@ -40697,7 +40856,8 @@
          "correta": 2,
          "explicacao": "Art. 131 da CF."
         }
-       ]
+       ],
+       "compartilhado": "comp-021"
       },
       {
        "id": "sefaz-direitos-constitucional-controle-difuso-concentrado-adi-acao",
@@ -40738,7 +40898,8 @@
          "correta": 0,
          "explicacao": "Art. 103 lista os legitimados, entre eles o PGR, o Presidente da República e a Mesa do Senado."
         }
-       ]
+       ],
+       "compartilhado": "comp-022"
       },
       {
        "id": "sefaz-direitos-constitucional-adi-omissao-representacao-interventiva",
@@ -41148,7 +41309,8 @@
          "correta": 1,
          "explicacao": "Cassação é extinção-sanção por descumprimento de condições pelo administrado."
         }
-       ]
+       ],
+       "compartilhado": "comp-025"
       },
       {
        "id": "sefaz-direitos-administrativo-decadencia-administrativa",
@@ -41517,7 +41679,8 @@
          "correta": 2,
          "explicacao": "Abuso de poder é ilegalidade que invalida o ato."
         }
-       ]
+       ],
+       "compartilhado": "comp-024"
       },
       {
        "id": "sefaz-direitos-administrativo-regime-juridico-principios",
@@ -41558,7 +41721,8 @@
          "correta": 0,
          "explicacao": "Lei 9.784/1999, art. 50; na CE-SP, motivação é princípio expresso (art. 111)."
         }
-       ]
+       ],
+       "compartilhado": "comp-023"
       },
       {
        "id": "sefaz-direitos-administrativo-responsabilidade-estado-comissivo-omissao",
@@ -41886,7 +42050,8 @@
          "correta": 0,
          "explicacao": "São privadas sem fins lucrativos, com fomento e controle estatal."
         }
-       ]
+       ],
+       "compartilhado": "comp-028"
       },
       {
        "id": "sefaz-direitos-administrativo-controle-interno-externo-administracao",
@@ -42009,7 +42174,8 @@
          "correta": 2,
          "explicacao": "Art. 23 da Lei 8.429/1992, com redação da Lei 14.230/2021."
         }
-       ]
+       ],
+       "compartilhado": "comp-026"
       },
       {
        "id": "sefaz-direitos-administrativo-lei-anticorrupcao",
@@ -42091,7 +42257,8 @@
          "correta": 3,
          "explicacao": "Art. 6º, XLI, e art. 29 da Lei 14.133/2021."
         }
-       ]
+       ],
+       "compartilhado": "comp-027"
       },
       {
        "id": "sefaz-direitos-administrativo-bens-publicos",
@@ -42173,7 +42340,8 @@
          "correta": 2,
          "explicacao": "Art. 24, §1º, I: ultrassecreta, 25 anos; secreta, 15; reservada, 5."
         }
-       ]
+       ],
+       "compartilhado": "comp-030"
       },
       {
        "id": "sefaz-direitos-administrativo-lgpd",
@@ -42214,7 +42382,8 @@
          "correta": 0,
          "explicacao": "Arts. 55-A e seguintes da LGPD."
         }
-       ]
+       ],
+       "compartilhado": "comp-029"
       },
       {
        "id": "sefaz-direitos-civil-lindb-vigencia-aplicacao-interpretacao-integracao",
@@ -44724,7 +44893,8 @@
          "correta": 3,
          "explicacao": "Art. 150, §1º: IR escapa da noventena, mas respeita o exercício seguinte; II/IE/IPI/IOF escapam de ambas em hipóteses próprias."
         }
-       ]
+       ],
+       "compartilhado": "comp-097"
       },
       {
        "id": "sefaz-direito-tributario-limitacoes",
@@ -45421,7 +45591,8 @@
          "correta": 0,
          "explicacao": "A criação exige lei; normas complementares têm alcance limitado."
         }
-       ]
+       ],
+       "compartilhado": "comp-099"
       },
       {
        "id": "sefaz-direito-tributario-fonte-constituicao",
@@ -45913,7 +46084,8 @@
          "correta": 0,
          "explicacao": "Imunidade não afasta, por si, obrigações instrumentais."
         }
-       ]
+       ],
+       "compartilhado": "comp-100"
       },
       {
        "id": "sefaz-direito-tributario-fato-gerador",
@@ -45954,7 +46126,8 @@
          "correta": 1,
          "explicacao": "Norma geral antielisiva, com procedimentos de lei ordinária."
         }
-       ]
+       ],
+       "compartilhado": "comp-101"
       },
       {
        "id": "sefaz-direito-tributario-sujeito-ativo",
@@ -46077,7 +46250,8 @@
          "correta": 0,
          "explicacao": "CTN, art. 125, I."
         }
-       ]
+       ],
+       "compartilhado": "comp-102"
       },
       {
        "id": "sefaz-direito-tributario-capacidade-tributaria",
@@ -46118,7 +46292,8 @@
          "correta": 1,
          "explicacao": "Independe de formalidades civis."
         }
-       ]
+       ],
+       "compartilhado": "comp-103"
       },
       {
        "id": "sefaz-direito-tributario-domicilio-tributario",
@@ -46159,7 +46334,8 @@
          "correta": 2,
          "explicacao": "CTN, art. 127, §1º."
         }
-       ]
+       ],
+       "compartilhado": "comp-104"
       },
       {
        "id": "sefaz-direito-tributario-responsabilidade-tributaria",
@@ -46241,7 +46417,8 @@
          "correta": 0,
          "explicacao": "CTN, art. 131, III; sucessores/herdeiros têm limites próprios."
         }
-       ]
+       ],
+       "compartilhado": "comp-105"
       },
       {
        "id": "sefaz-direito-tributario-responsabilidade-terceiros",
@@ -46282,7 +46459,8 @@
          "correta": 1,
          "explicacao": "Responsabilidade solidária condicionada."
         }
-       ]
+       ],
+       "compartilhado": "comp-106"
       },
       {
        "id": "sefaz-direito-tributario-responsabilidade-infracoes",
@@ -46323,7 +46501,8 @@
          "correta": 2,
          "explicacao": "Espontaneidade é afastada."
         }
-       ]
+       ],
+       "compartilhado": "comp-107"
       },
       {
        "id": "sefaz-direito-tributario-credito-constituicao",
@@ -46364,7 +46543,8 @@
          "correta": 3,
          "explicacao": "Prescrição corre da constituição definitiva."
         }
-       ]
+       ],
+       "compartilhado": "comp-108"
       },
       {
        "id": "sefaz-direito-tributario-lancamento",
@@ -46446,7 +46626,8 @@
          "correta": 1,
          "explicacao": "CTN, art. 147."
         }
-       ]
+       ],
+       "compartilhado": "comp-109"
       },
       {
        "id": "sefaz-direito-tributario-suspensao-credito",
@@ -46487,7 +46668,8 @@
          "correta": 2,
          "explicacao": "Exigibilidade suspensa (art. 151, III)."
         }
-       ]
+       ],
+       "compartilhado": "comp-110"
       },
       {
        "id": "sefaz-direito-tributario-extincao-credito",
@@ -46528,7 +46710,8 @@
          "correta": 3,
          "explicacao": "CTN, art. 162; dação em imóveis depende de lei do ente."
         }
-       ]
+       ],
+       "compartilhado": "comp-111"
       },
       {
        "id": "sefaz-direito-tributario-exclusao-credito",
@@ -46569,7 +46752,8 @@
          "correta": 0,
          "explicacao": "CTN, art. 175, parágrafo único."
         }
-       ]
+       ],
+       "compartilhado": "comp-112"
       },
       {
        "id": "sefaz-direito-tributario-garantias-privilegios",
@@ -46610,7 +46794,8 @@
          "correta": 1,
          "explicacao": "CTN, art. 187."
         }
-       ]
+       ],
+       "compartilhado": "comp-113"
       },
       {
        "id": "sefaz-direito-tributario-renuncia-receitas",
@@ -46692,7 +46877,8 @@
          "correta": 3,
          "explicacao": "CTN, art. 197 e LC 105/2001."
         }
-       ]
+       ],
+       "compartilhado": "comp-114"
       },
       {
        "id": "sefaz-direito-tributario-divida-ativa",
@@ -46733,7 +46919,8 @@
          "correta": 0,
          "explicacao": "Lei de Execução Fiscal."
         }
-       ]
+       ],
+       "compartilhado": "comp-115"
       },
       {
        "id": "sefaz-direito-tributario-certidoes-negativas",
@@ -46774,7 +46961,8 @@
          "correta": 1,
          "explicacao": "CTN, art. 193."
         }
-       ]
+       ],
+       "compartilhado": "comp-116"
       },
       {
        "id": "sefaz-direito-tributario-ctn-5172",
@@ -48186,7 +48374,8 @@
          "correta": 0,
          "explicacao": "60.000/5 = 12.000 por ano."
         }
-       ]
+       ],
+       "compartilhado": "comp-060"
       },
       {
        "id": "sefaz-contabilidade-geral-reducao-valor-recuperavel",
@@ -48227,7 +48416,8 @@
          "correta": 1,
          "explicacao": "TG 01 veda reversão para ágio."
         }
-       ]
+       ],
+       "compartilhado": "comp-058"
       },
       {
        "id": "sefaz-contabilidade-geral-provisoes-contingencias",
@@ -48268,7 +48458,8 @@
          "correta": 2,
          "explicacao": "Reconhecimento só quando praticamente certo."
         }
-       ]
+       ],
+       "compartilhado": "comp-057"
       },
       {
        "id": "sefaz-contabilidade-geral-balanco-patrimonial",
@@ -48309,7 +48500,8 @@
          "correta": 3,
          "explicacao": "Passivo = 2.000.000 - 800.000 = 1.200.000."
         }
-       ]
+       ],
+       "compartilhado": "comp-063"
       },
       {
        "id": "sefaz-contabilidade-geral-dre",
@@ -48350,7 +48542,8 @@
          "correta": 0,
          "explicacao": "Competência com contrapartida em contas a receber."
         }
-       ]
+       ],
+       "compartilhado": "comp-064"
       },
       {
        "id": "sefaz-contabilidade-geral-dra",
@@ -48391,7 +48584,8 @@
          "correta": 1,
          "explicacao": "100.000 - 30.000 = 70.000."
         }
-       ]
+       ],
+       "compartilhado": "comp-065"
       },
       {
        "id": "sefaz-contabilidade-geral-dmpl",
@@ -48432,7 +48626,8 @@
          "correta": 2,
          "explicacao": "500.000 + 80.000 - 30.000 = 550.000."
         }
-       ]
+       ],
+       "compartilhado": "comp-066"
       },
       {
        "id": "sefaz-contabilidade-geral-sped-contabil",
@@ -48564,7 +48759,8 @@
          "correta": 3,
          "explicacao": "5/50 = 10%, a projetar/avaliar conforme método."
         }
-       ]
+       ],
+       "compartilhado": "comp-069"
       },
       {
        "id": "sefaz-auditoria-testes-observancia",
@@ -48605,7 +48801,8 @@
          "correta": 0,
          "explicacao": "Reexecução testa operação do controle."
         }
-       ]
+       ],
+       "compartilhado": "comp-070"
       },
       {
        "id": "sefaz-auditoria-testes-substantivos",
@@ -48646,7 +48843,8 @@
          "correta": 1,
          "explicacao": "NBC TA 330."
         }
-       ]
+       ],
+       "compartilhado": "comp-071"
       },
       {
        "id": "sefaz-auditoria-evidencias",
@@ -48687,7 +48885,8 @@
          "correta": 2,
          "explicacao": "Deve ser corroborada."
         }
-       ]
+       ],
+       "compartilhado": "comp-073"
       },
       {
        "id": "sefaz-auditoria-procedimentos",
@@ -48728,7 +48927,8 @@
          "correta": 3,
          "explicacao": "Verificação matemática independente."
         }
-       ]
+       ],
+       "compartilhado": "comp-074"
       },
       {
        "id": "sefaz-auditoria-risco-auditoria",
@@ -48933,7 +49133,8 @@
          "correta": 0,
          "explicacao": "Formação da opinião e relatório."
         }
-       ]
+       ],
+       "compartilhado": "comp-068"
       },
       {
        "id": "sefaz-auditoria-auditoria-fiscal-integracao",
@@ -49015,7 +49216,8 @@
          "correta": 2,
          "explicacao": "Indício orienta teste, não substitui prova."
         }
-       ]
+       ],
+       "compartilhado": "comp-075"
       },
       {
        "id": "sefaz-auditoria-testes-sub-superavaliacao",
@@ -49056,7 +49258,8 @@
          "correta": 3,
          "explicacao": "CMV = EI + compras - EF; EF maior reduz CMV."
         }
-       ]
+       ],
+       "compartilhado": "comp-072"
       },
       {
        "id": "sefaz-auditoria-auditoria-ativo-circulante",
@@ -49138,7 +49341,8 @@
          "correta": 1,
          "explicacao": "Ajustes de depreciação, estoques, recebíveis etc."
         }
-       ]
+       ],
+       "compartilhado": "comp-076"
       },
       {
        "id": "sefaz-auditoria-saldo-credor-caixa",
@@ -49179,7 +49383,8 @@
          "correta": 2,
          "explicacao": "Presunção relativa, com contraditório."
         }
-       ]
+       ],
+       "compartilhado": "comp-077"
       },
       {
        "id": "sefaz-auditoria-suprimento-disponibilidades",
@@ -49220,7 +49425,8 @@
          "correta": 3,
          "explicacao": "Sem baixa/recebimento, origem é fictícia."
         }
-       ]
+       ],
+       "compartilhado": "comp-078"
       },
       {
        "id": "sefaz-auditoria-aquisicoes-nao-contabilizadas",
@@ -49261,7 +49467,8 @@
          "correta": 0,
          "explicacao": "Origem do numerário deve ser demonstrada."
         }
-       ]
+       ],
+       "compartilhado": "comp-079"
       },
       {
        "id": "sefaz-auditoria-baixa-ficticia-titulos",
@@ -49302,7 +49509,8 @@
          "correta": 1,
          "explicacao": "Recebimento não registrado."
         }
-       ]
+       ],
+       "compartilhado": "comp-080"
       },
       {
        "id": "sefaz-auditoria-cotejamento-recebiveis-receitas",
@@ -49343,7 +49551,8 @@
          "correta": 2,
          "explicacao": "Análise de relações e aging."
         }
-       ]
+       ],
+       "compartilhado": "comp-081"
       },
       {
        "id": "sefaz-auditoria-auditoria-ativo-nao-circulante",
@@ -49425,7 +49634,8 @@
          "correta": 0,
          "explicacao": "CMV = EI + compras - EF."
         }
-       ]
+       ],
+       "compartilhado": "comp-082"
       },
       {
        "id": "sefaz-auditoria-auditoria-realizavel-longo-prazo",
@@ -49630,7 +49840,8 @@
          "correta": 1,
          "explicacao": "Origem do numerário não comprovada."
         }
-       ]
+       ],
+       "compartilhado": "comp-083"
       },
       {
        "id": "sefaz-auditoria-alienacao-ficticia-bens",
@@ -49671,7 +49882,8 @@
          "correta": 2,
          "explicacao": "Trilha completa da operação."
         }
-       ]
+       ],
+       "compartilhado": "comp-084"
       },
       {
        "id": "sefaz-auditoria-auditoria-intangivel-fiscal",
@@ -49794,7 +50006,8 @@
          "correta": 1,
          "explicacao": "Cruzamento EFD x ECD."
         }
-       ]
+       ],
+       "compartilhado": "comp-085"
       },
       {
        "id": "sefaz-auditoria-passivos-ficticios",
@@ -49835,7 +50048,8 @@
          "correta": 2,
          "explicacao": "Evidência externa contrária ao registro."
         }
-       ]
+       ],
+       "compartilhado": "comp-086"
       },
       {
        "id": "sefaz-auditoria-passivos-pagos-nao-baixados",
@@ -49876,7 +50090,8 @@
          "correta": 3,
          "explicacao": "Saída de recurso extingue obrigação."
         }
-       ]
+       ],
+       "compartilhado": "comp-087"
       },
       {
        "id": "sefaz-auditoria-auditoria-passivo-nao-circulante",
@@ -49999,7 +50214,8 @@
          "correta": 2,
          "explicacao": "Indício a corroborar."
         }
-       ]
+       ],
+       "compartilhado": "comp-088"
       },
       {
        "id": "sefaz-auditoria-contabilizacao-reservas",
@@ -50040,7 +50256,8 @@
          "correta": 3,
          "explicacao": "Art. 199 da Lei 6.404/1976."
         }
-       ]
+       ],
+       "compartilhado": "comp-089"
       },
       {
        "id": "sefaz-auditoria-subvencoes",
@@ -50163,7 +50380,8 @@
          "correta": 2,
          "explicacao": "118.000 - 18.000 = 100.000."
         }
-       ]
+       ],
+       "compartilhado": "comp-090"
       },
       {
        "id": "sefaz-auditoria-ocultacao-receitas",
@@ -50204,7 +50422,8 @@
          "correta": 3,
          "explicacao": "Capacidade x faturamento."
         }
-       ]
+       ],
+       "compartilhado": "comp-091"
       },
       {
        "id": "sefaz-auditoria-superavaliacao-custos-despesas",
@@ -50245,7 +50464,8 @@
          "correta": 0,
          "explicacao": "Partes relacionadas e substância."
         }
-       ]
+       ],
+       "compartilhado": "comp-092"
       },
       {
        "id": "sefaz-auditoria-fraudes-erros-escrita-fiscal",
@@ -50778,7 +50998,8 @@
          "correta": 1,
          "explicacao": "Cruzamento aduaneiro x fiscal."
         }
-       ]
+       ],
+       "compartilhado": "comp-093"
       },
       {
        "id": "sefaz-auditoria-lc-105-auditoria",
@@ -50819,7 +51040,8 @@
          "correta": 2,
          "explicacao": "RE 601.314."
         }
-       ]
+       ],
+       "compartilhado": "comp-094"
       },
       {
        "id": "sefaz-auditoria-ajustes-sinief",
@@ -51156,7 +51378,8 @@
          "correta": 0,
          "explicacao": "A teoria pentapartite é a adotada pela Constituição e pela jurisprudência do STF."
         }
-       ]
+       ],
+       "compartilhado": "comp-098"
       },
       {
        "id": "sefaz-dta-imposto",
@@ -51402,7 +51625,8 @@
          "correta": 1,
          "explicacao": "Artigo 154, I, da Constituição: competência residual da União, com não cumulatividade e fato gerador/base distintos."
         }
-       ]
+       ],
+       "compartilhado": "comp-095"
       },
       {
        "id": "sefaz-dta-imunidade-isencao-nao-incidencia",
@@ -51443,7 +51667,8 @@
          "correta": 2,
          "explicacao": "Artigo 150, VI, c, e parágrafo 4º, da Constituição, com requisitos do artigo 14 do CTN."
         }
-       ]
+       ],
+       "compartilhado": "comp-096"
       },
       {
        "id": "sefaz-dta-fontes",
@@ -53060,7 +53285,8 @@
          "correta": 1,
          "explicacao": "CPC 23 exige relevância e representação fidedigna, com divulgação da natureza e do efeito."
         }
-       ]
+       ],
+       "compartilhado": "comp-067"
       },
       {
        "id": "sefaz-cac-valor-justo",
@@ -53101,7 +53327,8 @@
          "correta": 2,
          "explicacao": "A mensuração considera o risco de não desempenho, inclusive o risco de crédito próprio."
         }
-       ]
+       ],
+       "compartilhado": "comp-061"
       },
       {
        "id": "sefaz-cac-ajuste-valor-presente",
@@ -53183,7 +53410,8 @@
          "correta": 3,
          "explicacao": "Modelo de negociação implica valor justo com variações no resultado (CPC 48)."
         }
-       ]
+       ],
+       "compartilhado": "comp-056"
       },
       {
        "id": "sefaz-cac-propriedade-investimento",
@@ -53265,7 +53493,8 @@
          "correta": 2,
          "explicacao": "Arrendamentos de até 12 meses podem ficar fora do balanço por eleição do arrendatário."
         }
-       ]
+       ],
+       "compartilhado": "comp-059"
       },
       {
        "id": "sefaz-cac-participacoes-mep",
@@ -53470,7 +53699,8 @@
          "correta": 0,
          "explicacao": "Formas de assistência não mensuráveis com segurança são objeto de divulgação."
         }
-       ]
+       ],
+       "compartilhado": "comp-062"
       },
       {
        "id": "sefaz-cac-conversao-cambio",
@@ -54504,7 +54734,8 @@
          "correta": 3,
          "explicacao": "A pergunta certa precede a técnica."
         }
-       ]
+       ],
+       "compartilhado": "comp-055"
       },
       {
        "id": "sefaz-fd-crisp",
@@ -54750,7 +54981,8 @@
          "correta": 2,
          "explicacao": "NULL indica ausência e se testa com IS NULL, não com igualdade."
         }
-       ]
+       ],
+       "compartilhado": "comp-054"
       },
       {
        "id": "sefaz-fd-analise-dados-tendencias",
