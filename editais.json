@@ -1,5 +1,5 @@
 {
- "versaoDados": 7,
+ "versaoDados": 8,
  "atualizadoEm": "22/12/2026",
  "concursos": [
   {
@@ -43527,6 +43527,58 @@
          ],
          "correta": 0,
          "explicacao": "Art. 397, parágrafo único, do CC. Com termo certo, a mora é automática (dies interpellat pro homine)."
+        }
+       ]
+      },
+      {
+       "id": "sefaz-direitos-civil-extra-lei-14905-juros-correcao",
+       "nome": "Direito Civil — Extra: Lei nº 14.905/2024, correção pelo IPCA e taxa legal de juros",
+       "incidencia": "alta",
+       "resumo": "Extra de atualização legislativa dentro de obrigações. A Lei nº 14.905/2024 separou correção monetária e juros no Código Civil: sem índice convencionado e sem lei específica, a atualização segue a variação do IPCA/IBGE (art. 389, parágrafo único). Quando os juros não forem convencionados, forem pactuados sem taxa ou decorrerem de lei, aplica-se a taxa legal (art. 406): Selic deduzido o índice de atualização, segundo metodologia do Conselho Monetário Nacional e divulgação pelo Banco Central. Se a conta der negativa no período de referência, a taxa legal é considerada zero — não há juros negativos. A lógica é evitar contar a inflação duas vezes: o IPCA recompõe o poder de compra e a taxa legal remunera o atraso pelo componente real.",
+       "questoes": [
+        {
+         "pergunta": "Numa obrigação civil sem índice de correção convencionado e sem lei específica sobre o índice, a atualização monetária segue:",
+         "alternativas": [
+          "A taxa Selic integral, como índice único",
+          "A variação do IPCA apurado pelo IBGE",
+          "O INPC, obrigatoriamente",
+          "Nenhuma correção, por falta de cláusula"
+         ],
+         "correta": 1,
+         "explicacao": "CC, art. 389, parágrafo único, incluído pela Lei nº 14.905/2024: regra supletiva do IPCA."
+        },
+        {
+         "pergunta": "Juros não convencionados, ou convencionados sem taxa estipulada, são fixados:",
+         "alternativas": [
+          "Em 1% ao mês, sempre",
+          "Pela taxa legal: Selic deduzido o índice de atualização monetária",
+          "Pela Selic cheia somada ao IPCA",
+          "Em zero, por ausência de pacto"
+         ],
+         "correta": 1,
+         "explicacao": "CC, art. 406, caput e § 1º. Somar Selic cheia ao IPCA contaria a inflação duas vezes."
+        },
+        {
+         "pergunta": "Num período em que a dedução do IPCA da Selic resulta negativa, a taxa legal:",
+         "alternativas": [
+          "É aplicada negativa, reduzindo a dívida",
+          "É substituída por 1% ao mês",
+          "É considerada igual a zero para o cálculo dos juros",
+          "Suspende também a correção monetária"
+         ],
+         "correta": 2,
+         "explicacao": "Piso zero do art. 406, § 3º, do CC. A correção pelo IPCA continua devida."
+        },
+        {
+         "pergunta": "A metodologia de cálculo e a forma de aplicação da taxa legal são definidas por:",
+         "alternativas": [
+          "Cada tribunal, caso a caso",
+          "Conselho Monetário Nacional, com divulgação pelo Banco Central",
+          "IBGE, junto com o IPCA",
+          "Conselho Nacional de Justiça, por resolução"
+         ],
+         "correta": 1,
+         "explicacao": "CC, art. 406, § 2º: CMN define a metodologia e o Banco Central divulga a taxa."
         }
        ]
       },
